@@ -13,6 +13,387 @@
       "replays": "success",
       "discovery": "success"
     },
+    "startedAt": "2026-12-02T21:41:26Z",
+    "finishedAt": "2026-12-02T21:41:41.097Z",
+    "trigger": "schedule",
+    "runId": "46976700621",
+    "runUrl": "https://github.com/necrobiosis/chemical/actions/runs/46976700621",
+    "codeSha": "23a065b77c7dbe4f988af3830c30fb5ffb355de9",
+    "news": {
+      "updated": "2026-12-02T21:41:35.523Z",
+      "count": 240,
+      "major": 23,
+      "sourcesOk": 27,
+      "sourcesError": 0,
+      "sourcesUnconfigured": 28
+    },
+    "events": {
+      "count": 11,
+      "live": 1,
+      "replays": 9,
+      "discovered": 1,
+      "checked": 3,
+      "checkErrors": 0
+    },
+    "eventItems": [
+      {
+        "id": "ipsd-2026",
+        "title": "2026 国际过程安全日（IPSD）",
+        "originalTitle": "International Process Safety Day 2026",
+        "organizer": "CCPS · IChemE Safety Centre · MKOPSC · FABIG · EPSC",
+        "summary": "全球过程安全专家的线上论坛，讨论人工智能、资产完整性、能源转型风险与人因等议题。已开放免费注册。",
+        "topics": [
+          "过程安全",
+          "资产完整性",
+          "AI",
+          "氢能与电池"
+        ],
+        "kind": "live",
+        "start": "2026-12-02T09:00:00Z",
+        "end": "2026-12-02T17:00:00Z",
+        "timeNote": "首场 09:00–17:00 GMT；完整节目在 24 小时内轮播，其他场次以报名平台为准。",
+        "language": "英语；未见官方中文同传说明",
+        "access": "面向所有人免费；需在 vFairs 注册账号后收听",
+        "url": "https://ipsd26.vfairs.com/",
+        "replayUrl": "https://ipsd26.vfairs.com/",
+        "replayFrom": "2026-12-03T09:00:00Z",
+        "replayUntil": "2027-12-02T00:00:00Z",
+        "replayNote": "官方说明会后可点播，回放开放至 2027 年 12 月 1 日。",
+        "sourceUrl": "https://www.icheme.org/training-events/whats-on-events-directory/international-process-safety-day/",
+        "feeSourceUrl": "https://www.fabig.com/news/international-process-safety-day-ipsd-2026/",
+        "replaySourceUrl": "https://www.aiche.org/sites/default/files/docs/conferences/international_process_safety_day_2026_flyer.pdf",
+        "checkedAt": "2026-11-25"
+      },
+      {
+        "id": "icheme-battery-hazards",
+        "title": "电池储能的危险与风险建模",
+        "originalTitle": "Modelling Battery Hazards for Safer Operations",
+        "organizer": "IChemE Safety Centre · Gexcon",
+        "summary": "了解电池储能系统的主要电池类型、相关危险，以及后果与风险建模方法。适合关注储能设施防损的工程师。",
+        "topics": [
+          "储能",
+          "锂电池",
+          "风险建模"
+        ],
+        "kind": "replay",
+        "language": "英语",
+        "access": "免费公开回放；在官方页面播放，无需付费会员",
+        "url": "https://www.icheme.org/knowledge-networks/knowledge-resources/safety-centre/webinars/modelling-battery-hazards-for-safer-operations-session-4/",
+        "sourceUrl": "https://www.icheme.org/knowledge-networks/knowledge-resources/safety-centre/webinars/",
+        "checkedAt": "2026-11-25"
+      },
+      {
+        "id": "icheme-moc",
+        "title": "变更管理（MoC）：避免变更引发事故",
+        "originalTitle": "Management of Change (MoC)",
+        "organizer": "IChemE Safety Centre",
+        "summary": "围绕技术、工艺及组织变更，介绍加强变更管理的实用工具，帮助检查工厂的变更流程。",
+        "topics": [
+          "变更管理",
+          "过程安全"
+        ],
+        "kind": "replay",
+        "language": "英语",
+        "access": "免费公开回放；在官方页面播放，无需付费会员",
+        "url": "https://www.icheme.org/knowledge-networks/knowledge-resources/safety-centre/webinars/management-of-change-moc/",
+        "sourceUrl": "https://www.icheme.org/knowledge-networks/knowledge-resources/safety-centre/webinars/",
+        "checkedAt": "2026-11-25"
+      },
+      {
+        "id": "icheme-jonava",
+        "title": "Jonava 液氨储罐破裂：事故教训回顾",
+        "originalTitle": "Revisiting the Jonava Ammonia Tank Rupture 35 Years On",
+        "organizer": "IChemE Safety Centre",
+        "summary": "从液氨储罐破裂案例讨论设计缺陷、热过载与应急管理，适合关注氨储运和储罐风险的工程师。",
+        "topics": [
+          "液氨",
+          "储罐",
+          "事故复盘"
+        ],
+        "kind": "replay",
+        "language": "英语",
+        "access": "免费公开回放；在官方页面播放，无需付费会员",
+        "url": "https://www.icheme.org/knowledge-networks/knowledge-resources/safety-centre/webinars/revisiting-the-jonava-ammonia-tank-rupture-35-years-on/",
+        "sourceUrl": "https://www.icheme.org/knowledge-networks/knowledge-resources/safety-centre/webinars/",
+        "checkedAt": "2026-11-25"
+      },
+      {
+        "id": "icheme-the-danger-zone",
+        "title": "The Danger Zone",
+        "organizer": "IChemE Safety Centre",
+        "summary": "过程安全系列免费回放，可在主办方页面在线收听。",
+        "topics": [
+          "过程安全"
+        ],
+        "kind": "replay",
+        "language": "英语",
+        "access": "免费公开回放；无需付费会员",
+        "url": "https://www.icheme.org/knowledge-networks/knowledge-resources/safety-centre/webinars/the-danger-zone/",
+        "sourceUrl": "https://www.icheme.org/knowledge-networks/knowledge-resources/safety-centre/webinars/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "id": "icheme-what-could-have-gone-right-case-study-on-longford",
+        "title": "What Could Have Gone Right? Case Study On Longford",
+        "organizer": "IChemE Safety Centre",
+        "summary": "过程安全系列免费回放，可在主办方页面在线收听。",
+        "topics": [
+          "过程安全"
+        ],
+        "kind": "replay",
+        "language": "英语",
+        "access": "免费公开回放；无需付费会员",
+        "url": "https://www.icheme.org/knowledge-networks/knowledge-resources/safety-centre/webinars/what-could-have-gone-right-case-study-on-longford/",
+        "sourceUrl": "https://www.icheme.org/knowledge-networks/knowledge-resources/safety-centre/webinars/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "id": "icheme-risk-based-process-safety-rbps-leadership-and-culture-2",
+        "title": "Risk Based Process Safety (RBPS) - Leadership and Culture",
+        "organizer": "IChemE Safety Centre",
+        "summary": "过程安全系列免费回放，可在主办方页面在线收听。",
+        "topics": [
+          "过程安全"
+        ],
+        "kind": "replay",
+        "language": "英语",
+        "access": "免费公开回放；无需付费会员",
+        "url": "https://www.icheme.org/knowledge-networks/knowledge-resources/safety-centre/webinars/risk-based-process-safety-rbps-leadership-and-culture-2/",
+        "sourceUrl": "https://www.icheme.org/knowledge-networks/knowledge-resources/safety-centre/webinars/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "id": "icheme-sharing-singapore-s-safety-case-insights",
+        "title": "Sharing Singapore’s Safety Case Insights",
+        "organizer": "IChemE Safety Centre",
+        "summary": "过程安全系列免费回放，可在主办方页面在线收听。",
+        "topics": [
+          "过程安全"
+        ],
+        "kind": "replay",
+        "language": "英语",
+        "access": "免费公开回放；无需付费会员",
+        "url": "https://www.icheme.org/knowledge-networks/knowledge-resources/safety-centre/webinars/sharing-singapore-s-safety-case-insights/",
+        "sourceUrl": "https://www.icheme.org/knowledge-networks/knowledge-resources/safety-centre/webinars/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "id": "icheme-the-risk-existed-before-the-label-a-process-safety-lens-across-mining-and-refining",
+        "title": "The Risk Existed Before The Label - A Process Safety Lens Across Mining and Refining",
+        "organizer": "IChemE Safety Centre",
+        "summary": "过程安全系列免费回放，可在主办方页面在线收听。",
+        "topics": [
+          "过程安全"
+        ],
+        "kind": "replay",
+        "language": "英语",
+        "access": "免费公开回放；无需付费会员",
+        "url": "https://www.icheme.org/knowledge-networks/knowledge-resources/safety-centre/webinars/the-risk-existed-before-the-label-a-process-safety-lens-across-mining-and-refining/",
+        "sourceUrl": "https://www.icheme.org/knowledge-networks/knowledge-resources/safety-centre/webinars/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "id": "icheme-how-cybersecurity-threats-influence-control-systems-and-process-safety",
+        "title": "How Cybersecurity Threats Influence Control Systems and Process Safety",
+        "organizer": "IChemE Safety Centre",
+        "summary": "过程安全系列免费回放，可在主办方页面在线收听。",
+        "topics": [
+          "过程安全"
+        ],
+        "kind": "replay",
+        "language": "英语",
+        "access": "免费公开回放；无需付费会员",
+        "url": "https://www.icheme.org/knowledge-networks/knowledge-resources/safety-centre/webinars/how-cybersecurity-threats-influence-control-systems-and-process-safety/",
+        "sourceUrl": "https://www.icheme.org/knowledge-networks/knowledge-resources/safety-centre/webinars/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "id": "live-11-12-2026-wastewater-network-anomaly-detection-and-diagnosis",
+        "title": "Wastewater Network Anomaly Detection and Diagnosis",
+        "organizer": "IChemE · Process Management and Control",
+        "summary": "官方面向所有人的免费线上讲座。可从活动详情页进入报名；不承诺提供免费回放。",
+        "topics": [
+          "行业讲座"
+        ],
+        "kind": "live",
+        "start": "2026-12-11T09:00:00.000Z",
+        "end": "2026-12-11T10:00:00.000Z",
+        "language": "页面为英文；授课语言以主办方说明为准",
+        "access": "官方目录标注 Open to all，活动页明确免费；需免费报名",
+        "url": "https://www.icheme.org/knowledge-networks/communities/special-interest-groups/process-management-and-control/events/11-12-2026-wastewater-network-anomaly-detection-and-diagnosis/",
+        "sourceUrl": "https://www.icheme.org/knowledge-networks/communities/special-interest-groups/process-management-and-control/events/11-12-2026-wastewater-network-anomaly-detection-and-diagnosis/",
+        "feeSourceUrl": "https://www.icheme.org/training-events/whats-on-events-directory/",
+        "registrationUrl": "https://events.teams.microsoft.com/event/fcc49800-d687-4b0b-81d3-beb12efb4f55@97b66814-ba5e-4ec0-85e7-53bc897bbde6?source=copyLinkLegacyShareLinkDialog",
+        "checkedAt": "2026-12-02"
+      }
+    ],
+    "latestNews": [
+      {
+        "title": "Petrobras halts nitrogen fertilizer plant: Update",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZWtmbkhKTWtwRlNTLUxnRmxaZkdfX3JLek1yTk9MSHZKMzFCdHlhSzlldW91WHN5UTRSOTA2QzItUkN1NVNnWHFHQ1Z4czRrNFNLelFsREFBandTU2RpenNtVE0tbl9YUll2NlZNTHRiTUdYQjI0TFY0dDFCTEI3LWpxaV9SRG9sRjZmeEZaREl2VzQxb2ZBSUJXSnFON3JNS0xSZ0k4bEdNUG85YUE0ajdUMmhuLVdBX3VuUVJTTUM?oc=5",
+        "source": "Argus Media",
+        "date": "2026-12-02T21:20:23.000Z",
+        "region": "intl",
+        "sid": "argus",
+        "type": "site",
+        "tier": "B",
+        "score": 1,
+        "major": false
+      },
+      {
+        "title": "EES delivers sub-30 ppm NOx burner without flue gas recirculation in industrial boiler retrofit",
+        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOQ0pHeWQxeUtzaTNNWDk2X3lnYXlqbkxCMlNrZTdXZFhGUENLVFJCczdJLVhiUENrVkI5NGVpOXBnQk5qLXRzd3FnaTllQWRydnpuLVAydEJYWUx5elJGdEhlaXB3ZGxvYW1GdTkzTTVucWw1andtTDVEa3l0di13a3hSd1pHZGNYeHZfeUFXZVk3TG9TWTk5STdpNzZfbl9uSER6QTRXMTRRT2R1am1WazctTVJuVGZBMzNrRzNILUhZNDJqRzJNZkstcW9YNnVKOVgxUXZ1UVNuNUIyWmY0Xw?oc=5",
+        "source": "Hydrocarbon Processing",
+        "date": "2026-12-02T19:21:11.000Z",
+        "region": "intl",
+        "sid": "hp",
+        "type": "site",
+        "tier": "B",
+        "score": 1,
+        "major": false
+      },
+      {
+        "title": "univ of miami - C&EN - American Chemical Society",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNMEZpUVBKUzZRNG9KMUtRZkp2Wi1rcWxraXNxWWdBVkQ3V2RCR1p0alZ5ZWo3NXdKMTl0b0ltNmVVV05mYzhPM2RCVnRvZmllSXc5OTJzdG5EaHQxenNDd0VhWGZRTlJ3MUZxbWJsUi1zOGN5U0FaLTU3azZ3VEZNWnlDT0EzT0NfT2hSN3JUTGtoZEhaeEt1RmUyTHRKZTF0VEIwazJWS1FBajAzNnlwVDRPcmlLWVFkYV9J?oc=5",
+        "source": "C&EN",
+        "date": "2026-12-02T19:14:19.000Z",
+        "region": "intl",
+        "sid": "cen",
+        "type": "site",
+        "tier": "B",
+        "score": 1,
+        "major": false
+      },
+      {
+        "title": "Phillips 66 Bayway refinery runs at minimum rates after hydrocarbon release, source says",
+        "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQU2gyZS1hRlB3ODJuWFVqSDRpemF2bHVYbnhTcTJwWHNBV044c0x2VzMyNU82eHRSS1IwSHhaZ0R2MUQwUGFSZ3Z3blg1NEU4U1FiaXp5amZIWk9rVFZGNWk1VkVEaUhqZ0kzSVpUd29CcE1RZE5MXzY0OWl0cmRrcl85Qy1vaUFoOXZ6UkV3YkxRemVIR25lWVhveEZ2MDRybWtMVFBGZldPVGE3YXBFWlp1d2U1R2lSdXhZNmxXTktuaXRZZGpWY0dxWC1Lc0IyeWRhNzdOeFZ5cHRWcGJ4NE14eW85eWVpQzVNWjNR?oc=5",
+        "source": "TradingView",
+        "date": "2026-12-02T18:31:00.000Z",
+        "region": "intl",
+        "sid": "q-intl-incident",
+        "type": "query",
+        "tier": "C",
+        "score": 0,
+        "major": false
+      },
+      {
+        "title": "septerna - C&EN - American Chemical Society",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQM3Y4MktwODM4N09BYkdFUUlaYzk5ZUU4WGVFa2U3OG10SWU0V2RnVnZ6dlhKcUtTeE41RTVYQVNEdkh6bFc4RENtWmFMSVpwNWNBX0xvXzRIei1NZHIzX01rUU9LOVRRUXZTR2RfNFhhbzRjdzNEYk5TRXM3c19lYmJGaDB4OWJHTS1peVR2aHR5eDcxN2FDMU9hWFhWQ080MTd5a0JhMzJZTUZncDhr?oc=5",
+        "source": "C&EN",
+        "date": "2026-12-02T18:25:59.000Z",
+        "region": "intl",
+        "sid": "cen",
+        "type": "site",
+        "tier": "B",
+        "score": 1,
+        "major": false
+      },
+      {
+        "title": "Bangchak takes Phra Khanong refinery offline in wake of fatal fire",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxON1dvTzUzb2E2bVg3RUljeDZrN1JtS1JxOG9kOHhlRF9TTDFpRlFoZFM0THhsM01SMDNCNDliTXBaLTNRUEp2a2pXVFBCNldLcWFaNTlZWEVIenExMWt0R0lqZl9ZVDYxR0dFTWpMTUl3cUtWSUx6aEljdzlIZ1RRaXZZQzV0SzNfWFFBNVQ4R0g1NVA2RDNLZlBYN3ZzdWdTRjRNM2lhdmNrRkQ4YjF2MEE4RnlkRk9tYlA3aw?oc=5",
+        "source": "Oil & Gas Journal",
+        "date": "2026-12-02T18:01:42.000Z",
+        "region": "intl",
+        "sid": "q-intl-incident",
+        "type": "query",
+        "tier": "C",
+        "score": 3,
+        "major": true,
+        "link": "https://www.ogj.com/refining-processing/news/55422547/bangchak-takes-phra-khanong-refinery-offline-in-wake-of-fatal-fire",
+        "linkV": 2,
+        "descV": 1,
+        "desc": "A ruptured heat exchanger in the refinery’s hydrocracking unit is the suspected cause of the fire, but an official investigation and damage assessments remain ongoing.",
+        "imgV": 2,
+        "img": "assets/feed-img/428266bc266ff7fe.webp"
+      },
+      {
+        "title": "benjamin moore paints - C&EN - American Chemical Society",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdkFaanltRTVvQ0w1Xzk3eGx3blZEVlIyakVfR3U2UlNvQm50dmhmTnRVdlFzNHlIQktzUFB5bW5rMGNmajd3NHFVeElvV0NzaXJCZzdkaHhfUUxaVUJZS0MzclpsOG1MQ3FTR1pINlQzU2pMclJDakgyd3NFRWg1dDJRV2NLZFhkemdRMXE3NlREMnFYTjJMVUxJdHpCQmxMLUl2eEZabjBDb2JQVGQzb2EzbXkxNmEteFhhN3ZpRGM?oc=5",
+        "source": "C&EN",
+        "date": "2026-12-02T17:24:33.000Z",
+        "region": "intl",
+        "sid": "cen",
+        "type": "site",
+        "tier": "B",
+        "score": 1,
+        "major": false
+      },
+      {
+        "title": "Nigeria's Dangote refinery shares close 10% lower on second trading day after record IPO",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOWDF3S2c3dmR2c05xOWxWa3JJNEtrR1Q1aTdLamstRkFpWmY3Y1JDUHBITUE2ZFVucm10SzBPSGl5bVp3TUNsYUhObDliVUpwanVVSHdvU1N4U1ljUWwyMExVLUVVakxHTHQ5Y2dDV29yUDZMdF9mX3hKbTRqdXA3VWMzOTAySWxsZ0o2d0Q5VGNzWTdpdkt5SEI0bHdVUF9HeHdJYVYwQi1uNC04clJCdlZZTXZfZGpuVUFwWm43Q2RpcUFvSWg4?oc=5",
+        "source": "Reuters",
+        "date": "2026-12-02T17:02:09.000Z",
+        "region": "intl",
+        "sid": "reuters",
+        "type": "site",
+        "tier": "B",
+        "score": 2,
+        "major": false
+      },
+      {
+        "title": "emcure pharmaceuticals - C&EN - American Chemical Society",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUUVEYmU5OTMyVF9XTEZaalZpQVZHakY4bXh6RjVaZnhrdDRJS003cEdqZGxmMXhuWnd0OXpJb1hPak5mZFFLTlRLR1V4SkhjNmFUbEVWVXBFSXVESVQ4OVQ2MnBiTGQ4ZEpKVDhtZTN6N3dISl9JRVJ3bTRDZWUwZ2hrWEQyUFZvVFV4QUM0ZW9ZTmktQ2RGMnVUaFItVUdveXJiUkltWDNZdUY1cm5WT0lJci1BVWY1VDY5UXhYVGRPQQ?oc=5",
+        "source": "C&EN",
+        "date": "2026-12-02T16:45:19.000Z",
+        "region": "intl",
+        "sid": "cen",
+        "type": "site",
+        "tier": "B",
+        "score": 1,
+        "major": false
+      },
+      {
+        "title": "unnatural products - C&EN - American Chemical Society",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQNzlEemJnZVdKVUxwMDJCeG9TOE14dk9jckZlSWVoR0R1WUJGdVRSUUFwY3ZYOUtwQTVOMUJRX05jT2I1TVlmMVp0N2xKb05YaEYzSC1TbmctYUVxN3I2MVNVd2d6TjZjRmZfb3lKWXl6bVpOc3pKT2ZGMjRXREZYNV9FUGdPeGZSSjVXZHZUTW85VjVvd1Fna191dWUzdUltQ1VqYXlLY05VS0VRaFBhdlhIR3lOSDVpTkQzQg?oc=5",
+        "source": "C&EN",
+        "date": "2026-12-02T16:36:45.000Z",
+        "region": "intl",
+        "sid": "cen",
+        "type": "site",
+        "tier": "B",
+        "score": 1,
+        "major": false
+      },
+      {
+        "title": "Log In - C&EN - American Chemical Society",
+        "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFAxY25CQnhFQXNkNGtDSzVpcEZrWjRZOGFMOHQ5UFVhME84YnZ5OXdqMnlWWnczTnRycUZTSHo2LXdOR3pOb28wZDhB?oc=5",
+        "source": "C&EN",
+        "date": "2026-12-02T16:14:45.000Z",
+        "region": "intl",
+        "sid": "cen",
+        "type": "site",
+        "tier": "B",
+        "score": 1,
+        "major": false
+      },
+      {
+        "title": "RES opens Italy’s largest facility for chemical recycling plastics using industrial-scale pyrolysis",
+        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOR1BpbE56cmd5YWlJQmR1X1hQQ0dZNUpXcHo4VE5pcmE4MXBKRkpJN0dreDVMbGZQeUVKTVViNVFZdUpqOWI0WmtrNW10X2R6OTdHakNWbWxWU2g2UFpLUEpOS3ZwZ005anZzdGM0Nm5yd1Ezb3pfOXRiWldJSVFrNHJ4Mng2SHJfRzdhQjVmZ3Z5dTI3VUpKYW0xMTBXY2tKckV6RTRIdi1DdzY2NVhvRnU5blMyVkhQUDYtZ1lzd3J1NHpBd0l5WHZrZTlIOUdZcDdOQjItZS1lb25oZDBTOE9HVk9sQQ?oc=5",
+        "source": "Hydrocarbon Processing",
+        "date": "2026-12-02T16:04:59.000Z",
+        "region": "intl",
+        "sid": "hp",
+        "type": "site",
+        "tier": "B",
+        "score": 1,
+        "major": false
+      }
+    ]
+  },
+  {
+    "version": 1,
+    "pipeline": {
+      "id": "A",
+      "repository": "necrobiosis/chemical",
+      "schedule": "每天北京时间 08:17",
+      "mode": "新闻、配图与活动核验"
+    },
+    "status": "success",
+    "stages": {
+      "news": "success",
+      "replays": "success",
+      "discovery": "success"
+    },
     "startedAt": "2026-12-01T16:11:47Z",
     "finishedAt": "2026-12-01T16:12:09.621Z",
     "trigger": "schedule",

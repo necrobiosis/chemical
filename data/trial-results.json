@@ -12,26 +12,26 @@
     "replays": "success",
     "discovery": "success"
   },
-  "startedAt": "2026-12-01T16:11:47Z",
-  "finishedAt": "2026-12-01T16:12:09.621Z",
+  "startedAt": "2026-12-02T21:41:26Z",
+  "finishedAt": "2026-12-02T21:41:41.097Z",
   "trigger": "schedule",
-  "runId": "46688197204",
-  "runUrl": "https://github.com/necrobiosis/chemical/actions/runs/46688197204",
-  "codeSha": "35b935644d63524f9bd66f681fc405813e86508e",
+  "runId": "46976700621",
+  "runUrl": "https://github.com/necrobiosis/chemical/actions/runs/46976700621",
+  "codeSha": "23a065b77c7dbe4f988af3830c30fb5ffb355de9",
   "news": {
-    "updated": "2026-12-01T16:12:04.304Z",
+    "updated": "2026-12-02T21:41:35.523Z",
     "count": 240,
-    "major": 21,
+    "major": 23,
     "sourcesOk": 27,
     "sourcesError": 0,
     "sourcesUnconfigured": 28
   },
   "events": {
-    "count": 12,
-    "live": 3,
+    "count": 11,
+    "live": 1,
     "replays": 9,
-    "discovered": 2,
-    "checked": 4,
+    "discovered": 1,
+    "checked": 3,
     "checkErrors": 0
   },
   "eventItems": [
@@ -129,7 +129,7 @@
       "access": "免费公开回放；无需付费会员",
       "url": "https://www.icheme.org/knowledge-networks/knowledge-resources/safety-centre/webinars/the-danger-zone/",
       "sourceUrl": "https://www.icheme.org/knowledge-networks/knowledge-resources/safety-centre/webinars/",
-      "checkedAt": "2026-12-01"
+      "checkedAt": "2026-12-02"
     },
     {
       "id": "icheme-what-could-have-gone-right-case-study-on-longford",
@@ -144,7 +144,7 @@
       "access": "免费公开回放；无需付费会员",
       "url": "https://www.icheme.org/knowledge-networks/knowledge-resources/safety-centre/webinars/what-could-have-gone-right-case-study-on-longford/",
       "sourceUrl": "https://www.icheme.org/knowledge-networks/knowledge-resources/safety-centre/webinars/",
-      "checkedAt": "2026-12-01"
+      "checkedAt": "2026-12-02"
     },
     {
       "id": "icheme-risk-based-process-safety-rbps-leadership-and-culture-2",
@@ -159,7 +159,7 @@
       "access": "免费公开回放；无需付费会员",
       "url": "https://www.icheme.org/knowledge-networks/knowledge-resources/safety-centre/webinars/risk-based-process-safety-rbps-leadership-and-culture-2/",
       "sourceUrl": "https://www.icheme.org/knowledge-networks/knowledge-resources/safety-centre/webinars/",
-      "checkedAt": "2026-12-01"
+      "checkedAt": "2026-12-02"
     },
     {
       "id": "icheme-sharing-singapore-s-safety-case-insights",
@@ -174,7 +174,7 @@
       "access": "免费公开回放；无需付费会员",
       "url": "https://www.icheme.org/knowledge-networks/knowledge-resources/safety-centre/webinars/sharing-singapore-s-safety-case-insights/",
       "sourceUrl": "https://www.icheme.org/knowledge-networks/knowledge-resources/safety-centre/webinars/",
-      "checkedAt": "2026-12-01"
+      "checkedAt": "2026-12-02"
     },
     {
       "id": "icheme-the-risk-existed-before-the-label-a-process-safety-lens-across-mining-and-refining",
@@ -189,7 +189,7 @@
       "access": "免费公开回放；无需付费会员",
       "url": "https://www.icheme.org/knowledge-networks/knowledge-resources/safety-centre/webinars/the-risk-existed-before-the-label-a-process-safety-lens-across-mining-and-refining/",
       "sourceUrl": "https://www.icheme.org/knowledge-networks/knowledge-resources/safety-centre/webinars/",
-      "checkedAt": "2026-12-01"
+      "checkedAt": "2026-12-02"
     },
     {
       "id": "icheme-how-cybersecurity-threats-influence-control-systems-and-process-safety",
@@ -204,26 +204,7 @@
       "access": "免费公开回放；无需付费会员",
       "url": "https://www.icheme.org/knowledge-networks/knowledge-resources/safety-centre/webinars/how-cybersecurity-threats-influence-control-systems-and-process-safety/",
       "sourceUrl": "https://www.icheme.org/knowledge-networks/knowledge-resources/safety-centre/webinars/",
-      "checkedAt": "2026-12-01"
-    },
-    {
-      "id": "live-international-process-safety-day",
-      "title": "Virtual Event: International Process Safety Day",
-      "organizer": "IChemE · 线上活动",
-      "summary": "官方面向所有人的免费线上讲座。可从活动详情页进入报名；不承诺提供免费回放。",
-      "topics": [
-        "行业讲座"
-      ],
-      "kind": "live",
-      "start": "2026-12-02T09:00:00.000Z",
-      "end": "2026-12-02T17:00:00.000Z",
-      "language": "页面为英文；授课语言以主办方说明为准",
-      "access": "官方目录标注 Open to all，活动页明确免费；需免费报名",
-      "url": "https://www.icheme.org/training-events/whats-on-events-directory/international-process-safety-day/",
-      "sourceUrl": "https://www.icheme.org/training-events/whats-on-events-directory/international-process-safety-day/",
-      "feeSourceUrl": "https://www.icheme.org/training-events/whats-on-events-directory/",
-      "registrationUrl": "https://ipsd26.vfairs.com/en/registration-form",
-      "checkedAt": "2026-12-01"
+      "checkedAt": "2026-12-02"
     },
     {
       "id": "live-11-12-2026-wastewater-network-anomaly-detection-and-diagnosis",
@@ -242,161 +223,155 @@
       "sourceUrl": "https://www.icheme.org/knowledge-networks/communities/special-interest-groups/process-management-and-control/events/11-12-2026-wastewater-network-anomaly-detection-and-diagnosis/",
       "feeSourceUrl": "https://www.icheme.org/training-events/whats-on-events-directory/",
       "registrationUrl": "https://events.teams.microsoft.com/event/fcc49800-d687-4b0b-81d3-beb12efb4f55@97b66814-ba5e-4ec0-85e7-53bc897bbde6?source=copyLinkLegacyShareLinkDialog",
-      "checkedAt": "2026-12-01"
+      "checkedAt": "2026-12-02"
     }
   ],
   "latestNews": [
     {
-      "title": "Fire at Venezuelan refinery prompts worker evacuation",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWkZjcnNWcXVEbDVTVkxtVVNtNHZxZVgzTzBwLUIwTC1TaHVmX1NfQmZQZDZyeGI4RzhIMGZNV1VQcTVYdkFKTHBHZ2Q2R1NtQTZzeFppSVZ6R00wLUh1N3JHTUk4NEZwUGtsSElVOHkzYXUxMlB1NXZaVV9XblRLVmhiQ1JidERUTHNlN3cyXzd0aG1GMTFzemM3RGZkR0p0X0tKYlpjNzltdw?oc=5",
-      "source": "HazardEx",
-      "date": "2026-12-01T16:08:05.000Z",
+      "title": "Petrobras halts nitrogen fertilizer plant: Update",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZWtmbkhKTWtwRlNTLUxnRmxaZkdfX3JLek1yTk9MSHZKMzFCdHlhSzlldW91WHN5UTRSOTA2QzItUkN1NVNnWHFHQ1Z4czRrNFNLelFsREFBandTU2RpenNtVE0tbl9YUll2NlZNTHRiTUdYQjI0TFY0dDFCTEI3LWpxaV9SRG9sRjZmeEZaREl2VzQxb2ZBSUJXSnFON3JNS0xSZ0k4bEdNUG85YUE0ajdUMmhuLVdBX3VuUVJTTUM?oc=5",
+      "source": "Argus Media",
+      "date": "2026-12-02T21:20:23.000Z",
       "region": "intl",
-      "sid": "hazardex",
+      "sid": "argus",
       "type": "site",
       "tier": "B",
+      "score": 1,
+      "major": false
+    },
+    {
+      "title": "EES delivers sub-30 ppm NOx burner without flue gas recirculation in industrial boiler retrofit",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOQ0pHeWQxeUtzaTNNWDk2X3lnYXlqbkxCMlNrZTdXZFhGUENLVFJCczdJLVhiUENrVkI5NGVpOXBnQk5qLXRzd3FnaTllQWRydnpuLVAydEJYWUx5elJGdEhlaXB3ZGxvYW1GdTkzTTVucWw1andtTDVEa3l0di13a3hSd1pHZGNYeHZfeUFXZVk3TG9TWTk5STdpNzZfbl9uSER6QTRXMTRRT2R1am1WazctTVJuVGZBMzNrRzNILUhZNDJqRzJNZkstcW9YNnVKOVgxUXZ1UVNuNUIyWmY0Xw?oc=5",
+      "source": "Hydrocarbon Processing",
+      "date": "2026-12-02T19:21:11.000Z",
+      "region": "intl",
+      "sid": "hp",
+      "type": "site",
+      "tier": "B",
+      "score": 1,
+      "major": false
+    },
+    {
+      "title": "univ of miami - C&EN - American Chemical Society",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNMEZpUVBKUzZRNG9KMUtRZkp2Wi1rcWxraXNxWWdBVkQ3V2RCR1p0alZ5ZWo3NXdKMTl0b0ltNmVVV05mYzhPM2RCVnRvZmllSXc5OTJzdG5EaHQxenNDd0VhWGZRTlJ3MUZxbWJsUi1zOGN5U0FaLTU3azZ3VEZNWnlDT0EzT0NfT2hSN3JUTGtoZEhaeEt1RmUyTHRKZTF0VEIwazJWS1FBajAzNnlwVDRPcmlLWVFkYV9J?oc=5",
+      "source": "C&EN",
+      "date": "2026-12-02T19:14:19.000Z",
+      "region": "intl",
+      "sid": "cen",
+      "type": "site",
+      "tier": "B",
+      "score": 1,
+      "major": false
+    },
+    {
+      "title": "Phillips 66 Bayway refinery runs at minimum rates after hydrocarbon release, source says",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQU2gyZS1hRlB3ODJuWFVqSDRpemF2bHVYbnhTcTJwWHNBV044c0x2VzMyNU82eHRSS1IwSHhaZ0R2MUQwUGFSZ3Z3blg1NEU4U1FiaXp5amZIWk9rVFZGNWk1VkVEaUhqZ0kzSVpUd29CcE1RZE5MXzY0OWl0cmRrcl85Qy1vaUFoOXZ6UkV3YkxRemVIR25lWVhveEZ2MDRybWtMVFBGZldPVGE3YXBFWlp1d2U1R2lSdXhZNmxXTktuaXRZZGpWY0dxWC1Lc0IyeWRhNzdOeFZ5cHRWcGJ4NE14eW85eWVpQzVNWjNR?oc=5",
+      "source": "TradingView",
+      "date": "2026-12-02T18:31:00.000Z",
+      "region": "intl",
+      "sid": "q-intl-incident",
+      "type": "query",
+      "tier": "C",
+      "score": 0,
+      "major": false
+    },
+    {
+      "title": "septerna - C&EN - American Chemical Society",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQM3Y4MktwODM4N09BYkdFUUlaYzk5ZUU4WGVFa2U3OG10SWU0V2RnVnZ6dlhKcUtTeE41RTVYQVNEdkh6bFc4RENtWmFMSVpwNWNBX0xvXzRIei1NZHIzX01rUU9LOVRRUXZTR2RfNFhhbzRjdzNEYk5TRXM3c19lYmJGaDB4OWJHTS1peVR2aHR5eDcxN2FDMU9hWFhWQ080MTd5a0JhMzJZTUZncDhr?oc=5",
+      "source": "C&EN",
+      "date": "2026-12-02T18:25:59.000Z",
+      "region": "intl",
+      "sid": "cen",
+      "type": "site",
+      "tier": "B",
+      "score": 1,
+      "major": false
+    },
+    {
+      "title": "Bangchak takes Phra Khanong refinery offline in wake of fatal fire",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxON1dvTzUzb2E2bVg3RUljeDZrN1JtS1JxOG9kOHhlRF9TTDFpRlFoZFM0THhsM01SMDNCNDliTXBaLTNRUEp2a2pXVFBCNldLcWFaNTlZWEVIenExMWt0R0lqZl9ZVDYxR0dFTWpMTUl3cUtWSUx6aEljdzlIZ1RRaXZZQzV0SzNfWFFBNVQ4R0g1NVA2RDNLZlBYN3ZzdWdTRjRNM2lhdmNrRkQ4YjF2MEE4RnlkRk9tYlA3aw?oc=5",
+      "source": "Oil & Gas Journal",
+      "date": "2026-12-02T18:01:42.000Z",
+      "region": "intl",
+      "sid": "q-intl-incident",
+      "type": "query",
+      "tier": "C",
       "score": 3,
       "major": true,
-      "link": "https://www.hazardexonthenet.net/article/225422/Fire-at-Venezuelan-refinery-prompts-worker-evacuation.aspx",
+      "link": "https://www.ogj.com/refining-processing/news/55422547/bangchak-takes-phra-khanong-refinery-offline-in-wake-of-fatal-fire",
       "linkV": 2,
       "descV": 1,
-      "desc": "HazardEx - for safety, health and hazardous area professionals.",
+      "desc": "A ruptured heat exchanger in the refinery’s hydrocracking unit is the suspected cause of the fire, but an official investigation and damage assessments remain ongoing.",
       "imgV": 2,
-      "img": "assets/feed-img/2790a66b49126026.webp"
+      "img": "assets/feed-img/428266bc266ff7fe.webp"
     },
     {
-      "title": "Hanwha Aerospace resumes Daejeon plant operations after fatal explosion",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQN2k5RGRzaDlVNEhVZUk0Yk1peVpPemFmVVcwT2pRdnpxUS0wcS1qOXhtdlFqc25xN3FpMHV2Y1lwM1lzdlNaTWV1R0ZxRUxvOXFBME1xU2ItYWRGTWdZdkUxdEtrVGc5TnJUNGsyX016SHBac21BSExmVl92MldTakVHeWpYWkZ3ZzZuSExuUXR1QmRXLXJqOXUtd1RIS3llQUVXemZMdkIzRV9DY3E4LXpubVg0VlJsaTlzMjVBMnltZw?oc=5",
-      "source": "HazardEx",
-      "date": "2026-12-01T16:02:49.000Z",
+      "title": "benjamin moore paints - C&EN - American Chemical Society",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdkFaanltRTVvQ0w1Xzk3eGx3blZEVlIyakVfR3U2UlNvQm50dmhmTnRVdlFzNHlIQktzUFB5bW5rMGNmajd3NHFVeElvV0NzaXJCZzdkaHhfUUxaVUJZS0MzclpsOG1MQ3FTR1pINlQzU2pMclJDakgyd3NFRWg1dDJRV2NLZFhkemdRMXE3NlREMnFYTjJMVUxJdHpCQmxMLUl2eEZabjBDb2JQVGQzb2EzbXkxNmEteFhhN3ZpRGM?oc=5",
+      "source": "C&EN",
+      "date": "2026-12-02T17:24:33.000Z",
       "region": "intl",
-      "sid": "hazardex",
+      "sid": "cen",
       "type": "site",
       "tier": "B",
-      "score": 5,
-      "major": true,
-      "link": "https://www.hazardexonthenet.net/article/225421/Hanwha-Aerospace-resumes-Daejeon-plant-operations-after-fatal-explosion.aspx",
-      "linkV": 2,
-      "descV": 1,
-      "desc": "HazardEx - for safety, health and hazardous area professionals.",
-      "imgV": 2,
-      "img": "assets/feed-img/e566dee60229b25f.webp"
+      "score": 1,
+      "major": false
     },
     {
-      "title": "Fire at power station in Iraq kills four and injures 35",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQYzNDajB1M0dmVlpWSlpkTmxYUXprZGxIVEZLSXBwTGVNa2pDYlN4aWRiR0ZpSUU0aDJOa2pnUVJLbDNMb2VUUk1EV294OGcxdkhoN0Y5ZkRqdkxSWU5tQzlFQUkxQk9QLVJ0UlF1cjh3V2ROdnpkUmxxR3czeThJcjZSaUZYTVNhenQ2SWtPam04RFJRZVRSTnE4Vk5iNFhJZkNDYk1mV0ZCMlZj?oc=5",
-      "source": "HazardEx",
-      "date": "2026-12-01T15:58:03.000Z",
+      "title": "Nigeria's Dangote refinery shares close 10% lower on second trading day after record IPO",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOWDF3S2c3dmR2c05xOWxWa3JJNEtrR1Q1aTdLamstRkFpWmY3Y1JDUHBITUE2ZFVucm10SzBPSGl5bVp3TUNsYUhObDliVUpwanVVSHdvU1N4U1ljUWwyMExVLUVVakxHTHQ5Y2dDV29yUDZMdF9mX3hKbTRqdXA3VWMzOTAySWxsZ0o2d0Q5VGNzWTdpdkt5SEI0bHdVUF9HeHdJYVYwQi1uNC04clJCdlZZTXZfZGpuVUFwWm43Q2RpcUFvSWg4?oc=5",
+      "source": "Reuters",
+      "date": "2026-12-02T17:02:09.000Z",
       "region": "intl",
-      "sid": "hazardex",
+      "sid": "reuters",
       "type": "site",
       "tier": "B",
       "score": 2,
       "major": false
     },
     {
-      "title": "Gas well incident in Bangladesh injures seven workers",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQT3VNM2h5RElWZm42VE54VnU3Z3lxUlpsaGhtS0o0Q0xMUnhqSDlKb1E1Y1dUX0l6RE96Tkk3cDJ6WlJMSjVEaTRQaEVhR2xsaDdSakxYemxpRktnWnBjNTJDU2RtMGtzVHBpeEItRnRMQ0dOb1R3SVg3VFRlcEhtbE4xTjJqaGI2QnBfLXdJWnZZTFBtU3FNeWpBSVpCcUZlM1AtLS14SFp3Zw?oc=5",
-      "source": "HazardEx",
-      "date": "2026-12-01T15:47:47.000Z",
-      "region": "asia",
-      "sid": "hazardex",
+      "title": "emcure pharmaceuticals - C&EN - American Chemical Society",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUUVEYmU5OTMyVF9XTEZaalZpQVZHakY4bXh6RjVaZnhrdDRJS003cEdqZGxmMXhuWnd0OXpJb1hPak5mZFFLTlRLR1V4SkhjNmFUbEVWVXBFSXVESVQ4OVQ2MnBiTGQ4ZEpKVDhtZTN6N3dISl9JRVJ3bTRDZWUwZ2hrWEQyUFZvVFV4QUM0ZW9ZTmktQ2RGMnVUaFItVUdveXJiUkltWDNZdUY1cm5WT0lJci1BVWY1VDY5UXhYVGRPQQ?oc=5",
+      "source": "C&EN",
+      "date": "2026-12-02T16:45:19.000Z",
+      "region": "intl",
+      "sid": "cen",
       "type": "site",
       "tier": "B",
       "score": 1,
       "major": false
     },
     {
-      "title": "India's BPCL to raise $8.9 billion in debt for new Andhra refinery",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZjlLYzJXOE5CcnBpS195Y290dG90dzhNczJxY1E5dDE5SEJzOWZEaVdYSXNEMVUtbTR6MEdJaFdmcXkyS21GTUVPdndiS1ZpazJadlZHZWJxZnhTVkRvbEYyX1h3emRuWlZiRDJrZmRyTlBPdVBJRXA4UVlfU21wRjZkSTR6S0Fmc0FiakpoQWk2Tll5bzhwRWZXR2xwcEtlLXNVUk4yTWRtVGtnNF9ybEczVjJCZw?oc=5",
+      "title": "unnatural products - C&EN - American Chemical Society",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQNzlEemJnZVdKVUxwMDJCeG9TOE14dk9jckZlSWVoR0R1WUJGdVRSUUFwY3ZYOUtwQTVOMUJRX05jT2I1TVlmMVp0N2xKb05YaEYzSC1TbmctYUVxN3I2MVNVd2d6TjZjRmZfb3lKWXl6bVpOc3pKT2ZGMjRXREZYNV9FUGdPeGZSSjVXZHZUTW85VjVvd1Fna191dWUzdUltQ1VqYXlLY05VS0VRaFBhdlhIR3lOSDVpTkQzQg?oc=5",
+      "source": "C&EN",
+      "date": "2026-12-02T16:36:45.000Z",
+      "region": "intl",
+      "sid": "cen",
+      "type": "site",
+      "tier": "B",
+      "score": 1,
+      "major": false
+    },
+    {
+      "title": "Log In - C&EN - American Chemical Society",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFAxY25CQnhFQXNkNGtDSzVpcEZrWjRZOGFMOHQ5UFVhME84YnZ5OXdqMnlWWnczTnRycUZTSHo2LXdOR3pOb28wZDhB?oc=5",
+      "source": "C&EN",
+      "date": "2026-12-02T16:14:45.000Z",
+      "region": "intl",
+      "sid": "cen",
+      "type": "site",
+      "tier": "B",
+      "score": 1,
+      "major": false
+    },
+    {
+      "title": "RES opens Italy’s largest facility for chemical recycling plastics using industrial-scale pyrolysis",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOR1BpbE56cmd5YWlJQmR1X1hQQ0dZNUpXcHo4VE5pcmE4MXBKRkpJN0dreDVMbGZQeUVKTVViNVFZdUpqOWI0WmtrNW10X2R6OTdHakNWbWxWU2g2UFpLUEpOS3ZwZ005anZzdGM0Nm5yd1Ezb3pfOXRiWldJSVFrNHJ4Mng2SHJfRzdhQjVmZ3Z5dTI3VUpKYW0xMTBXY2tKckV6RTRIdi1DdzY2NVhvRnU5blMyVkhQUDYtZ1lzd3J1NHpBd0l5WHZrZTlIOUdZcDdOQjItZS1lb25oZDBTOE9HVk9sQQ?oc=5",
       "source": "Hydrocarbon Processing",
-      "date": "2026-12-01T15:26:39.000Z",
-      "region": "asia",
-      "sid": "hp",
-      "type": "site",
-      "tier": "B",
-      "score": 1,
-      "major": false
-    },
-    {
-      "title": "BPCL in talks to sell 20% stake in new Southern India refinery to Saudi Aramco",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNU0xU3BVYTluZHFNcUo0LTgtSnlxQnZTa01wTlBMdFJvaDFVQXVrTmZVcHdIdDI2bk5PeGlrVE9rOG95MkpwZ1JUc1JPTXV3WnQzVW9xVkZRZWxRc0tDQ1hWaFJZNTFUWHdGenFiUTBHZmFiOFBHREtNcllGajNxMmxlTVdPNGxWUnFDYmEtcUxnUEhBSm5LSTZURzlsOW9HOUxyUTdTU2c0b2VHQTdYYXhzYVlSNnl3R2RjLWk4Q2NNNm9jV3U4Rw?oc=5",
-      "source": "Hydrocarbon Processing",
-      "date": "2026-12-01T15:26:35.000Z",
-      "region": "asia",
-      "sid": "hp",
-      "type": "site",
-      "tier": "B",
-      "score": 1,
-      "major": false
-    },
-    {
-      "title": "Solvay nearly doubles electronic grade hydrogen peroxide production capacity in Germany",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNUW1PdThva1lyYTM3bEpUYkplZmE5YXNONWgwLS1tNUZlR2dHdkRhMDVjMXRITU80X1IwdXNMajQydjFvMWFsbFZmR2hFN1pHSEhlOFlpcm91MzUwRE5iVm9NR0Jhb2RMWEw3WENzckxMZG10X3RuY2RISXlQdDZDZC1SS0NURUFmaUpmMlN0ZHRoVV80QjVteXhyUFoxemxRU0xpMFg1TnluQ0VxMTVDWHEwQ1RNaGJZa0pfRE9GRnRZd1F3T3dQYlRwcjJxM09IYjNGRE9n?oc=5",
-      "source": "Hydrocarbon Processing",
-      "date": "2026-12-01T15:16:15.000Z",
+      "date": "2026-12-02T16:04:59.000Z",
       "region": "intl",
       "sid": "hp",
-      "type": "site",
-      "tier": "B",
-      "score": 1,
-      "major": false
-    },
-    {
-      "title": "OCP to invest $3.7bn in Ethiopian fertiliser plant",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQanZEUkdCanJaQjM5MGdISXE0dEM4VGluMGtRclhPYWlrNDZzNWJLMWlrUDNraXhZY3lRUWM4dWhRdHlBMFZYSDJhSnA0amtlSFplLXJiSHctYlhWQzZSVi1QQmF6ZHhBTFZvWkJCemMyU080bTJWMENmSk1UdkljQ3NndE9KVmx1WjEyMDJrQUlRRnRZMWt1ZmNvVmd1YUdNS19Z?oc=5",
-      "source": "Chemistry World",
-      "date": "2026-12-01T14:36:58.000Z",
-      "region": "intl",
-      "sid": "chemworld",
-      "type": "site",
-      "tier": "B",
-      "score": 1,
-      "major": false
-    },
-    {
-      "title": "Jazz Pharma buy out Celator in $1.5bn deal",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPd0Z2NHpVdVd2R0NhSnZIc1MyNExuaWEtRnptR05ZakpUeThJV3pnTmt2SE5XS2R2ZlNpXzNtbVZkRW53c0Y1cVBmT3N5WS1HOU1nMHd5LUhDTGlveDFoR1FmeFNDWldiRXVuSGdlT3I2RFVJbEhkRWJiRmh0Q1JoZjF6YlJIN2ZMWWwyVGVuM29PRC05R0RBMg?oc=5",
-      "source": "Chemistry World",
-      "date": "2026-12-01T14:36:58.000Z",
-      "region": "intl",
-      "sid": "chemworld",
-      "type": "site",
-      "tier": "B",
-      "score": 1,
-      "major": false
-    },
-    {
-      "title": "Platts excludes PIS, Cofins taxes from technical corn oil ex-works Mato Grosso assessments, Dec. 1",
-      "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNUHhEeVUwRl92dmpWUzFIUjBhZGtZcHJLalJvTmNwOUIycHZRc2w2d3lyX043cVdabFFNa0ptdlNISnlrcmt0X1B6SHhMak9fdFozam9ld1pET0MwSjJjX01Ndml0Rnd0eUlmWHRoUlQxd2U1S2xKNWxtRS16dnRNV0gyYnQwdDJWVDRYZV9qUzNuNGVCN084ZTFoV1BwdGpRYWQ1ZkJTTm1xRm12cVJvMDh4T1JxSjlnNEhWeFRqWXlNdUxkZzNHUzQ3b0tEcTVIVTNsZFM2Q0l4SUtndjFYTlRCTlp0MTRQZFNTT1VIc3BENVA5bC1vdzAzY0RDcC10OGFreDNSSmpJXzR5T0VZYmowaFFkeU45?oc=5",
-      "source": "S&P Global",
-      "date": "2026-12-01T14:02:58.000Z",
-      "region": "intl",
-      "sid": "spglobal",
-      "type": "site",
-      "tier": "B",
-      "score": 1,
-      "major": false
-    },
-    {
-      "title": "Platts proposes to discontinue 12 daily LNG Panama Canal charge assessments and modify dry bulk time charter equivalents and LNG freight route cost calculations",
-      "url": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxQRXA1bVFwMlpRZ2ZsTXFrT1BQNWozTW00TkRPcXllaTNOdU9pNjZxeWtOLTRqZkZuNmpZZFZIV3JDNnRpQUxidm5yWkdPZ2VTb2RhUWNDM01IM0xwTGhHNHpzWG9KRGl4UWllUElqRDVSS01MWUVWejZILXBpN0FfbEhQUDVOUkk0SFBob1pxb1lLNlBsUnh0aklxWFZyeWhDZENEeGZaeGVFeXgtTWo2VTlLZWxrQkZ5bE1ZRmlycGN6WWFBSnVwY0prcmNFZ25CUEhlWVZkOFZzWk02YTVKeE5nYnc3dEE2ZTJaejRzU3VDWFRvZ2xSNWVuaGpoVWg0OHBnUW90U1hMTFRjRWJRMDNlc3RSQWZSZC1nR0VzQ0htZUJYT2hVZXV3MlV1eUNGSnozbHJoSmRNT3ZDRTltWndIZWlvOXBzaXFxdVoxbzZBYnByaUxQRHRYX1N6eGd3dHRTcXBRempueVNKdkZN?oc=5",
-      "source": "S&P Global",
-      "date": "2026-12-01T14:02:58.000Z",
-      "region": "intl",
-      "sid": "spglobal",
-      "type": "site",
-      "tier": "B",
-      "score": 1,
-      "major": false
-    },
-    {
-      "title": "Europe's Butane Market: Record Highs & Rapid Retreat",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPemVrLTZnQ2ZjYlBmcnZfTC1jel9UUjBCX2J5ZWI0aUFZSk1iVVJ5Vi01SDZCbDNqM3I3WWdQV21BelFpNngtUkVzYkV2RklVQWl3WjA0QW92M1k5MnF4S3pOb3RzQXVxWF9EbkpnYjdtaXI5TG5zN2s0TnJhMWhiMjhFdjNSWnFkMlhVVmFrQjRnSVA5M3FYTlpmc0ZDUDlDS3NMWWZJcDlncnlOcUVUdVlJQzUyd21INWc?oc=5",
-      "source": "Argus Media",
-      "date": "2026-12-01T12:48:10.000Z",
-      "region": "intl",
-      "sid": "argus",
       "type": "site",
       "tier": "B",
       "score": 1,
