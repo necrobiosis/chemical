@@ -65,5 +65,59 @@ window.FREE_EVENTS = [
     "url": "https://www.icheme.org/knowledge-networks/knowledge-resources/safety-centre/webinars/revisiting-the-jonava-ammonia-tank-rupture-35-years-on/",
     "sourceUrl": "https://www.icheme.org/knowledge-networks/knowledge-resources/safety-centre/webinars/",
     "checkedAt": "2026-11-25"
+  },
+  {
+    "id": "epsc-ipsd-2025-geleen",
+    "title": "Geleen NAK2 爆炸案例",
+    "originalTitle": "Geleen NAK2 Explosion",
+    "organizer": "欧洲过程安全中心（EPSC）",
+    "summary": "Jaco Nel 在 2025 国际过程安全日的专题分享。",
+    "topics": [
+      "国际过程安全日",
+      "事故复盘"
+    ],
+    "kind": "replay",
+    "language": "英语",
+    "access": "在 EPSC 官网直接播放，无需注册",
+    "url": "https://www.epsc.be/activity/epsc-learning-videos#video1142080710",
+    "vimeoId": "1142080710",
+    "sourceUrl": "https://www.epsc.be/news-detail/2025/12/03/international-process-safety-day-videos",
+    "checkedAt": "2026-12-03"
+  },
+  {
+    "id": "epsc-ipsd-2025-walk-the-line",
+    "title": "沿线核查与流程误接事故",
+    "originalTitle": "Walk the Line Incidents",
+    "organizer": "欧洲过程安全中心（EPSC）",
+    "summary": "Andreas Scholz 在 2025 国际过程安全日的专题分享。",
+    "topics": [
+      "国际过程安全日",
+      "现场核查"
+    ],
+    "kind": "replay",
+    "language": "英语",
+    "access": "在 EPSC 官网直接播放，无需注册",
+    "url": "https://www.epsc.be/activity/epsc-learning-videos#video1142083594",
+    "vimeoId": "1142083594",
+    "sourceUrl": "https://www.epsc.be/news-detail/2025/12/03/international-process-safety-day-videos",
+    "checkedAt": "2026-12-03"
+  },
+  {
+    "id": "epsc-ipsd-2025-barriers",
+    "title": "关键安全屏障如何管理",
+    "originalTitle": "Critical Barrier Management",
+    "organizer": "欧洲过程安全中心（EPSC）",
+    "summary": "Dirk Roosendans 在 2025 国际过程安全日的专题分享。",
+    "topics": [
+      "国际过程安全日",
+      "屏障管理"
+    ],
+    "kind": "replay",
+    "language": "英语",
+    "access": "在 EPSC 官网直接播放，无需注册",
+    "url": "https://www.epsc.be/activity/epsc-learning-videos#video1142082468",
+    "vimeoId": "1142082468",
+    "sourceUrl": "https://www.epsc.be/news-detail/2025/12/03/international-process-safety-day-videos",
+    "checkedAt": "2026-12-03"
   }
 ];

@@ -15,3 +15,10 @@ test('正文必须有公开播放器；免费直播的会员回放不收录', ()
   assert.equal(publicRecording('<h1>Battery hazards</h1><p>Member-exclusive content</p>' + player), false);
   assert.equal(publicRecording('<h1>Battery hazards</h1><p>Free live webinar; recording unavailable</p>'), false);
 });
+
+test('官方合集中逐条核验指定视频，移除或变为会员专享就下架', () => {
+  const body = '<h1>Learning videos</h1><iframe src="//player.vimeo.com/video/123?h=abc"></iframe>';
+  assert.equal(publicRecording(body, '123'), true);
+  assert.equal(publicRecording(body, '12'), false);
+  assert.equal(publicRecording(body + ' Member-exclusive content', '123'), false);
+});

@@ -28,12 +28,23 @@ try {
   console.error(`免费讲座目录：${e.message}`);
 }
 const curatedUrls = new Set(curated.map(e => e.url));
+const clipIds = new Map(curated.filter(e => e.vimeoId).map(e => [e.url, e.vimeoId]));
+const galleryPages = new Map();
 const urls = [...new Set([...curated.filter(e => e.kind === "replay").map(e => e.url), ...candidates.map(e => e.url), ...items.keys()])];
 // 每批 4 页，避免给主办方服务器造成大量并发。
 for (let i = 0; i < urls.length; i += 4) {
   await Promise.all(urls.slice(i, i + 4).map(async url => {
     try {
-      const ok = publicRecording(await fetchPage(url));
+      const clipId = clipIds.get(url);
+      let html;
+      if (clipId) {
+        const gallery = url.split("#")[0];
+        if (!galleryPages.has(gallery)) galleryPages.set(gallery, fetchPage(gallery));
+        html = await galleryPages.get(gallery);
+      } else {
+        html = await fetchPage(url);
+      }
+      const ok = publicRecording(html, clipId);
       checks[url] = { state: ok ? "ok" : "unavailable", checkedAt: today };
       if (!ok) { items.delete(url); return; }
       const entry = candidates.find(e => e.url === url);

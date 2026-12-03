@@ -63,6 +63,15 @@ const atomLink = (xml) => {
 function parse(xml, src) {
   const blocks = [...xml.matchAll(/<item\b[\s\S]*?<\/item>|<entry\b[\s\S]*?<\/entry>/gi)].map((m) => m[0]);
   return blocks
+    .filter(b => {
+      if (!src.ipsdRole) return true;
+      // Site searches may return a third party mentioning the institution.
+      const publisher = src.type === "rss" ? tag(b, "link") : b.match(/<source\b[^>]*\burl=["']([^"']+)["']/i)?.[1];
+      try {
+        const host = new URL(publisher).hostname;
+        return host === src.site || host.endsWith("." + src.site);
+      } catch { return false; }
+    })
     .map((b) => {
       const isAtom = /^<entry/i.test(b);
       let title = tag(b, "title");
@@ -102,6 +111,7 @@ const relevant = (item) => !EXC.test(item.title) && !EXC_RE.some((re) => re.test
 const M = config.major;
 function score(src, title) {
   const t = title.toLowerCase();
+  if (src.ipsdRole && /\b(webinar|conference|workshop|training|course|seminar)s?\b/i.test(title)) return 0;
   let s = M.tierWeight[src.tier] || 0;
   const hit = (list, w) => list.forEach((k) => t.includes(k.toLowerCase()) && (s += w));
   hit(M.strong, 2);

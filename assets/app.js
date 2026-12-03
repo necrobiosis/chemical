@@ -744,11 +744,16 @@
 
   function viewSources() {
     const st = FEEDS.status || {};
-    const typeOrder = ["wechat", "x", "site", "query"];
+    const groupNames = { ...TYPES, expertise: "过程安全权威源" };
+    const groupOf = s => s.ipsdRole ? "expertise" : s.type;
+    const typeOrder = ["expertise", "wechat", "x", "site", "query"];
     const counts = {};
-    SRC.sources.forEach((s) => (counts[s.type] = (counts[s.type] || 0) + 1));
+    for (const s of SRC.sources) {
+      const key = groupOf(s);
+      counts[key] = (counts[key] || 0) + 1;
+    }
     const f = filters.sources;
-    const chipsHtml = chipRow("sources", SRC.sources.length, typeOrder.map((t) => [t, TYPES[t], counts[t]]));
+    const chipsHtml = chipRow("sources", SRC.sources.length, typeOrder.map((t) => [t, groupNames[t], counts[t]]));
     const stateOf = (s) => {
       const x = st[s.id];
       if (x && x.state === "ok") return `<span class="badge ok">已接入 · ${x.count} 条</span>`;
@@ -766,32 +771,33 @@
       .filter((t) => (f === "all" || f === t) && counts[t])
       .map((t) => {
         const rows = SRC.sources
-          .filter((s) => s.type === t)
+          .filter((s) => groupOf(s) === t)
           .sort((a, b) => a.tier.localeCompare(b.tier))
           .map(
             (s) =>
-              `<tr><td><strong>${esc(s.name)}</strong></td><td>${s.type === "query" ? `<span class="badge">补充检索</span>` : `<span class="badge tier-${s.tier}">${s.tier} · ${TIERS[s.tier]}</span>`}</td><td>${
+              `<tr><td><strong>${esc(s.name)}</strong>${s.ipsdRole ? `<br><small>IPSD ${esc(s.ipsdRole)}</small>` : ""}</td><td>${s.type === "query" ? `<span class="badge">补充检索</span>` : `<span class="badge tier-${s.tier}">${s.tier} · ${TIERS[s.tier]}</span>`}</td><td>${
                 REGIONS[s.region] ? regionBadge(s.region) : `<span class="badge">自动归类</span>`
               }</td><td>${esc(s.focus || s.query || "")}</td><td>${linkOf(s)}</td><td>${stateOf(s)}</td></tr>`
           )
           .join("");
-        return `<div class="section"><h2>${TYPES[t]} <small>${counts[t]} 个</small></h2><div class="table-wrap"><table><thead><tr><th>名称</th><th>级别</th><th>板块</th><th>关注点</th><th>链接</th><th>状态</th></tr></thead><tbody>${rows}</tbody></table></div></div>`;
+        const scope = t === "expertise" ? `<p>这组机构提供事故复盘、工程研究与技术讲座。个案根因、损失和赔付优先引用调查报告及当事方披露。<a href="https://www.icheme.org/training-events/whats-on-events-directory/international-process-safety-day/" target="_blank" rel="noopener">核对 IPSD 机构名单 ↗</a></p>` : "";
+        return `<div class="section"><h2>${groupNames[t]} <small>${counts[t]} 个</small></h2>${scope}<div class="table-wrap"><table><thead><tr><th>名称</th><th>级别</th><th>板块</th><th>关注点</th><th>链接</th><th>状态</th></tr></thead><tbody>${rows}</tbody></table></div></div>`;
       })
       .join("");
     return `
       <div class="page-head"><h1>信息源</h1>
         <p>实时动态${esc(SRC.schedule || "")}自动抓取（${updatedText()}）。标题命中“死亡、爆炸、不可抗力、调查报告”等关键词，并结合来源级别（官方 &gt; 专业媒体 &gt; 博主）打分，达到阈值即标记为<span class="badge major">重大</span>。精选新闻与 FM 风险视角由人工整理。</p>
       </div>
+      <div class="toolbar" style="margin-top:16px">${chipsHtml}</div>
+      ${groups}
       <div class="panel note">
         <h3>公众号与 X 博主如何接入</h3>
         <ul>
           <li><strong>公众号</strong>：微信没有公开 RSS。可自建 <a href="https://github.com/cooderl/wewe-rss" target="_blank" rel="noopener">WeWe RSS</a>（或 RSSHub 等），在 <code>data/sources.js</code> 中为对应公众号填写 <code>rss</code> 地址，服务地址可写成 <code>\${WECHAT_RSS_BASE}</code> 并在 GitHub Secrets 中配置。未配置前仅在此列出，可点击“搜狗微信搜索”手动查看。</li>
           <li><strong>X 博主</strong>：X 已关闭免费 API。部署带 X 账号认证的 <a href="https://docs.rsshub.app/" target="_blank" rel="noopener">RSSHub</a> 实例后，在 GitHub Secrets 中设置 <code>RSSHUB_BASE</code> 即自动接入。</li>
-          <li><strong>网站</strong>：通过 Google News 按站点检索，无需额外配置。</li>
+          <li><strong>网站</strong>：通过官网 RSS 或 Google News 定向检索。过程安全权威源会核对发布域名。</li>
         </ul>
-      </div>
-      <div class="toolbar" style="margin-top:16px">${chipsHtml}</div>
-      ${groups}`;
+      </div>`;
   }
 
   function viewSearch(q) {

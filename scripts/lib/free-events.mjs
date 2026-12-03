@@ -20,9 +20,13 @@ export function catalogEntries(html) {
   return [...entries.values()];
 }
 
-export function publicRecording(html) {
+export function publicRecording(html, vimeoId) {
   // 只检查正文，避免把导航中的会员广告误认为视频有会员限制。
   const body = html.slice(html.search(/<h1\b/i)).split(/Return to list/i)[0];
   if (/member.exclusive content|only available to[^<]{0,50}members|become[^<]{0,40}member to[^<]{0,80}access/i.test(decode(body))) return false;
+  if (vimeoId) {
+    const players = body.matchAll(/<iframe\b[^>]*?\bsrc=["'](?:https:)?\/\/player\.vimeo\.com\/video\/(\d+)(?:[?"'#/])/gi);
+    return Array.from(players).some(match => match[1] === vimeoId);
+  }
   return /<(?:iframe|a)\b[^>]*(?:src|href)=["']https:\/\/(?:player\.vimeo\.com\/video\/|www\.youtube(?:-nocookie)?\.com\/(?:embed\/|watch\?))/i.test(body);
 }
