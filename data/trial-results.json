@@ -12,16 +12,16 @@
     "replays": "success",
     "discovery": "success"
   },
-  "startedAt": "2026-12-03T03:39:49Z",
-  "finishedAt": "2026-12-03T03:40:03.453Z",
-  "trigger": "workflow_dispatch",
-  "runId": "47029340934",
-  "runUrl": "https://github.com/necrobiosis/chemical/actions/runs/47029340934",
-  "codeSha": "bf2f9321a6471bd79a14976565899904679d8256",
+  "startedAt": "2026-12-04T01:10:44Z",
+  "finishedAt": "2026-12-04T01:11:11.673Z",
+  "trigger": "schedule",
+  "runId": "47240965008",
+  "runUrl": "https://github.com/necrobiosis/chemical/actions/runs/47240965008",
+  "codeSha": "d6837fb994a3fabd701c61280252da421a5eacd5",
   "news": {
-    "updated": "2026-12-03T03:39:58.357Z",
+    "updated": "2026-12-04T01:11:06.219Z",
     "count": 240,
-    "major": 16,
+    "major": 18,
     "sourcesOk": 37,
     "sourcesError": 0,
     "sourcesUnconfigured": 28
@@ -183,7 +183,7 @@
       "access": "免费公开回放；无需付费会员",
       "url": "https://www.icheme.org/knowledge-networks/knowledge-resources/safety-centre/webinars/the-danger-zone/",
       "sourceUrl": "https://www.icheme.org/knowledge-networks/knowledge-resources/safety-centre/webinars/",
-      "checkedAt": "2026-12-03"
+      "checkedAt": "2026-12-04"
     },
     {
       "id": "icheme-what-could-have-gone-right-case-study-on-longford",
@@ -198,7 +198,7 @@
       "access": "免费公开回放；无需付费会员",
       "url": "https://www.icheme.org/knowledge-networks/knowledge-resources/safety-centre/webinars/what-could-have-gone-right-case-study-on-longford/",
       "sourceUrl": "https://www.icheme.org/knowledge-networks/knowledge-resources/safety-centre/webinars/",
-      "checkedAt": "2026-12-03"
+      "checkedAt": "2026-12-04"
     },
     {
       "id": "icheme-risk-based-process-safety-rbps-leadership-and-culture-2",
@@ -213,7 +213,7 @@
       "access": "免费公开回放；无需付费会员",
       "url": "https://www.icheme.org/knowledge-networks/knowledge-resources/safety-centre/webinars/risk-based-process-safety-rbps-leadership-and-culture-2/",
       "sourceUrl": "https://www.icheme.org/knowledge-networks/knowledge-resources/safety-centre/webinars/",
-      "checkedAt": "2026-12-03"
+      "checkedAt": "2026-12-04"
     },
     {
       "id": "icheme-sharing-singapore-s-safety-case-insights",
@@ -228,7 +228,7 @@
       "access": "免费公开回放；无需付费会员",
       "url": "https://www.icheme.org/knowledge-networks/knowledge-resources/safety-centre/webinars/sharing-singapore-s-safety-case-insights/",
       "sourceUrl": "https://www.icheme.org/knowledge-networks/knowledge-resources/safety-centre/webinars/",
-      "checkedAt": "2026-12-03"
+      "checkedAt": "2026-12-04"
     },
     {
       "id": "icheme-the-risk-existed-before-the-label-a-process-safety-lens-across-mining-and-refining",
@@ -243,7 +243,7 @@
       "access": "免费公开回放；无需付费会员",
       "url": "https://www.icheme.org/knowledge-networks/knowledge-resources/safety-centre/webinars/the-risk-existed-before-the-label-a-process-safety-lens-across-mining-and-refining/",
       "sourceUrl": "https://www.icheme.org/knowledge-networks/knowledge-resources/safety-centre/webinars/",
-      "checkedAt": "2026-12-03"
+      "checkedAt": "2026-12-04"
     },
     {
       "id": "icheme-how-cybersecurity-threats-influence-control-systems-and-process-safety",
@@ -258,7 +258,7 @@
       "access": "免费公开回放；无需付费会员",
       "url": "https://www.icheme.org/knowledge-networks/knowledge-resources/safety-centre/webinars/how-cybersecurity-threats-influence-control-systems-and-process-safety/",
       "sourceUrl": "https://www.icheme.org/knowledge-networks/knowledge-resources/safety-centre/webinars/",
-      "checkedAt": "2026-12-03"
+      "checkedAt": "2026-12-04"
     },
     {
       "id": "live-11-12-2026-wastewater-network-anomaly-detection-and-diagnosis",
@@ -277,27 +277,15 @@
       "sourceUrl": "https://www.icheme.org/knowledge-networks/communities/special-interest-groups/process-management-and-control/events/11-12-2026-wastewater-network-anomaly-detection-and-diagnosis/",
       "feeSourceUrl": "https://www.icheme.org/training-events/whats-on-events-directory/",
       "registrationUrl": "https://events.teams.microsoft.com/event/fcc49800-d687-4b0b-81d3-beb12efb4f55@97b66814-ba5e-4ec0-85e7-53bc897bbde6?source=copyLinkLegacyShareLinkDialog",
-      "checkedAt": "2026-12-03"
+      "checkedAt": "2026-12-04"
     }
   ],
   "latestNews": [
     {
-      "title": "国内主要浓硝酸厂家装置动态一览表（20261126）-卓创资讯",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5kNzRiektVSWt0S1l6Y3c4RVZBV1g4QTNLTllhTHFtcXgyQ3JMTWNTMUx0cVpiRnFxdkZSN0tQb0RWeF9TaGdjeHBGVi0zZW9qQzJUeWdZV3Bob1B2N3JERjlId2YxSl9LV2lXWWFMWWdQMmV4WUljSDd6ZHI1MFk?oc=5",
-      "source": "卓创资讯",
-      "date": "2026-12-03T02:23:02.000Z",
-      "region": "cn",
-      "sid": "sci99",
-      "type": "site",
-      "tier": "B",
-      "score": 1,
-      "major": false
-    },
-    {
-      "title": "最高人民法院、最高人民检察院、公安部、",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8xOG5RRm8xMFg4by1pZEhET18zNG1JYkdRWjM2ZF92eEIzcjRIRVBMUGdmQnR5T09yV1A2RjZHLWIyQkJtUW5QUEVSb0J5MVRHbU9MOHNRX1NtXy14T1BWYTFhb1ZsSHlhSVlnUWNDU2p0UTA?oc=5",
+      "title": "国务院安全生产委员会关于印发《国家消防工作“十五五”规划》的通知",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBNTlNYQXlfdkZJcEZoM0o1cGphNGUxYjNJUXpWR3o5TTBCV0h6VUlQLXVUV2JCaUFSWkt3aXZBRGFvRUNKU0dHelJnZjZMSE1HQzVRYXhaOF9fOTFTUmI3a3dMaHAwbE1Wd0pwU3pwY2Nkd3pxc1lpN3hBRk5uZw?oc=5",
       "source": "中华人民共和国应急管理部",
-      "date": "2026-12-03T02:00:00.000Z",
+      "date": "2026-12-04T01:03:24.000Z",
       "region": "cn",
       "sid": "mem",
       "type": "site",
@@ -306,10 +294,10 @@
       "major": false
     },
     {
-      "title": "安徽织密应急管理安全网",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9lY1N5aEhjd3E3Q0JxQ2FmR0kwYTVDVGVtY3lKTDZWSnhSQXliWlB3UDlka0QtS2ZEQmRCWHh1eEo1aVJCMU05aGRGMGIzSnRwajRZaTE1TFl5VXFBTjdjbmJTNGs1TDlPZjByTg?oc=5",
+      "title": "一图读懂｜国家这个五年规划让消防安全更有保障 应急救援更有力量",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1yNFg1RDVzOWtNdGVha2dTX0dtTF9yTXZwYTVHOVZvRWc1LVpOdWp5dDR3Q2hUdGotcDl6a3Zsa1RyLXpLMmlVd0gtYWttOTZMYk1xTUMyZDdxeDdfNC1YejladXFQR2k2TGs5cQ?oc=5",
       "source": "中华人民共和国应急管理部",
-      "date": "2026-12-03T01:59:00.000Z",
+      "date": "2026-12-04T00:50:00.000Z",
       "region": "cn",
       "sid": "mem",
       "type": "site",
@@ -318,94 +306,22 @@
       "major": false
     },
     {
-      "title": "《山东省低温雨雪冰冻灾害应急预案》印发实施",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5aVXVaUjlacHE3Rmg0dXdYRllKVXYwSy1fN1dSbjFMcUVIcEpFSXVBYWhkX2hNSUNuMUNwdTg4YzVZQnlPM3dVMV9tTHB0VzZKc2hNZDR4djBIUUhWRHlpVXd0czN1UTdlbFhOcg?oc=5",
-      "source": "中华人民共和国应急管理部",
-      "date": "2026-12-03T01:57:00.000Z",
-      "region": "cn",
-      "sid": "mem",
-      "type": "site",
-      "tier": "A",
-      "score": 2,
-      "major": false
-    },
-    {
-      "title": "Europe remains top destination for US LNG in Nov as winter competition persists",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOVkdKVm90am1tOUpfQVAtMzN3dmowajd0SEFfNlN4ZGJaRVV0UjZjOWRRck95a1IxZkxRamZTMUdIcF9sZDFWNmFKUjVEV0tNWU1ERHVLZ21MSlJFaklGcjFXUlAxSVI2R3dhS2lzbXN2Z2ZhdHctRmNxajRmdUhONkpIV2hWcXQxM3Y2QXJXQnk5eENkVWlhYUhFTEhQZ01kXzBvbW94eTdvUmdDOFZTajhoYW11aUR4ekJhdnFTMXVZQnBWdTdrMjd0WmhFcDk5RXMwU1ZMZmZ4VlFuQzVzWFZidFI3QQ?oc=5",
-      "source": "S&P Global",
-      "date": "2026-12-02T23:23:46.000Z",
+      "title": "ICIS news: Latest global chemical & energy news",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9aUnpCMzc4NzBOZlhtRHE4Wkc0Z29Gc3B2YWFyR0lzVUQ1RXZRbFNZRzRIcWtnZkV4QU1qT3ZGMWttbTRmRHU0bEhzNnI0RXRUS18ta2pmcmczOFYzVlRDYVRSaTBDWDNRR0RzaGwtYw?oc=5",
+      "source": "ICIS",
+      "date": "2026-12-04T00:15:22.000Z",
       "region": "intl",
-      "sid": "spglobal",
+      "sid": "icis",
       "type": "site",
       "tier": "B",
       "score": 1,
       "major": false
     },
     {
-      "title": "Emami Group to invest ₹2,000 crore in compressed biogas business across four states",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5NYzVhaVlKQ0lDcTNGWlFHUEhOYm1ad1FURVZlVm1rTXZjVGxseTM4ZW8yQ3ZxbTVRNTBmOGROYVlRaWlUT0pCUC1td29vc2hnbUJDdzBQLXFsSzREVzA1M2RRb1BYeUJtNFNoZzRpTWxGX05ydjRGU09B?oc=5",
-      "source": "The Economic Times",
-      "date": "2026-12-02T23:08:01.000Z",
-      "region": "asia",
-      "sid": "et",
-      "type": "site",
-      "tier": "B",
-      "score": 1,
-      "major": false
-    },
-    {
-      "title": "Nissan Chemical to make materials in China for local chip production",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMTZFLWp4Z0tJd2syb2NqOFg3QlE4ZHAyVkZKVWkxRnB1Z25YbUZ2NFUtY0xHS1ZTY3JEM19KS0ZGWTlMVU1tSWdIQWxVdi1ETVRvVTVOWld2M3ZnLWNmcWVtN0ROWEI4YUJCOTRqQUxtSzQ3U1hyNG5ydlItQllndGFJRWxjVUh2UFZZVU8wVTlfVXczdHhnUFBoSHMyUGl5SkZGNUVrZTZJU2FIRk9zbkRYckhBRFJJczQxTDBR?oc=5",
-      "source": "Nikkei Asia",
-      "date": "2026-12-02T22:49:00.000Z",
-      "region": "asia",
-      "sid": "nikkei",
-      "type": "site",
-      "tier": "B",
-      "score": 1,
-      "major": false
-    },
-    {
-      "title": "Japan's Rapidus to postpone mass production of high-end AI chips",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUER3STcxNlN2WkIzSEJZQWFEX0htalRhdl95d3luNEIxRHlwSWdKTzJCRmVheHNrczhyVDFKYU9uU01Jc2ZhMllyTWtvZWR5Yl8tajB6V3hsT0F0cGVqZm1TVk5DSzFHMUNLTTF3eTlJYUdhdk9UQ1JieGpwTWpET3ljbF9LRmNBZ3Zfa2JleXFCNmRLRGxTTXVVaGhtSXZlMGdCTTk5RTYwUnU0dWROZFpRYUppV0dm?oc=5",
-      "source": "Nikkei Asia",
-      "date": "2026-12-02T22:48:00.000Z",
-      "region": "asia",
-      "sid": "nikkei",
-      "type": "site",
-      "tier": "B",
-      "score": 1,
-      "major": false
-    },
-    {
-      "title": "EXCLUSIVE: Duke moves to extend life of North Carolina nuclear power plant by 20 years",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQYldOSmJKelVwWmo3aC13VE9nQjVqbHh0bk9vWEdRaHRDWFZSV04ybldEaG50bDlpSklva1I5MXVkNldweFM1UVViYzRrTEZVSzZPTDZ2dDktTW9HYUVEMUJjSlMyaUMyR3VNbE5yQ01fdjFxcHFrRkxkb1N0VTIwTGJHWl9abE1TVFlHbFlRR004bnBGLWd5cTJ3NjRURURFVmxfdTNzU1Y0MnNTalpfSUZBN1RHRUd0ZmlfSEJn?oc=5",
-      "source": "Reuters",
-      "date": "2026-12-02T21:48:00.000Z",
-      "region": "intl",
-      "sid": "reuters",
-      "type": "site",
-      "tier": "B",
-      "score": 1,
-      "major": false
-    },
-    {
-      "title": "Petrobras halts nitrogen fertilizer plant: Update",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQUY0dm54ZVZhR3p2dWsxZEpQOXpJTzFteGhZQ19lLURjcGxNTlZKTkpCbDM4SGNKTTU4TmdlWEhuSkh1VDdFSXVDeWVHZDFrdHRLRy0wZ0ZGQThMdjV4TVhzMzA5bW4tbmliVkg4Y3RXbU1xbUxrUDZQVTdBM3FXRjlFREE3RU9Yc2FHblFCZTlDVkwtSUN1WXhJTHZjelBZWndzMzlKWktjd1FuT2pEbUdfQkpPRjRPbV9vQw?oc=5",
-      "source": "Argus Media",
-      "date": "2026-12-02T21:20:23.000Z",
-      "region": "intl",
-      "sid": "argus",
-      "type": "site",
-      "tier": "B",
-      "score": 1,
-      "major": false
-    },
-    {
-      "title": "Log In - C&EN - American Chemical Society",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFAxY25CQnhFQXNkNGtDSzVpcEZrWjRZOGFMOHQ5UFVhME84YnZ5OXdqMnlWWnczTnRycUZTSHo2LXdOR3pOb28wZDhB?oc=5",
-      "source": "C&EN",
-      "date": "2026-12-02T21:16:26.000Z",
+      "title": "- Chemical & Engineering News",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE84Z2hTRmdBcnV0aWNHODFnLTJObHhfQnJhNGdLR1ZCX1p0OUJ1a2s1QjlmUTEwTzNnMkdVZnY3amVFWDZsZUJoWW5CUTNzazVzMkVaN1FPc3NITEEwT3R5QkJn?oc=5",
+      "source": "Chemical & Engineering News",
+      "date": "2026-12-03T23:12:39.000Z",
       "region": "intl",
       "sid": "cen",
       "type": "site",
@@ -414,12 +330,96 @@
       "major": false
     },
     {
-      "title": "EXCLUSIVE: Exxon inspects large Venezuela oil project in which Russia has a stake, sources say",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQd3JZNGo0VWUzYmV6U2laZEhUbFlIWXIzWnAyVDBiZXFXb1ZWaXktMjZzaEEtdEwzbGtIZzdleUF0eTkzVUFBWWhWVy1kYmo3QWJ3SGlBVzB0a01kQjdKaHE5cWpFUUhwTkk2anE2bW80VkkxdDZIS0JHeGREdVpEN1J3Qm90bmk0T25mejNqTS13T2xDa3RERGpzY1hjU2RXQXh2RnM5YVFoX0FGLTc5OTJ5eDZwQlBGeHE4OHlseWNKVE1LZXJvUw?oc=5",
+      "title": "Exclusive: Dhipaya faces claim following Bangchak’s Phra Khanong refinery explosion",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMy1CR0VSODc5RDVHVkhUSGtDMmMyVVppV0FPR2lqMW1LeXNQQ2hMOHJYZFFoNmhSNk9PMWtOQlVIM0FMdlVDcmswbzd6YjRaTmloNk5XNFVNWWJua3ZzMEVxTlNxaFlJd0dWblJGajBEQ2R1LWlwLV9SMGhUSzFSbjRlNFd2Wll3bENPaEZZZTRpR1VNNDRqMThoZkVvNUxqZVhqdg?oc=5",
+      "source": "InsuranceAsia News",
+      "date": "2026-12-03T22:02:01.000Z",
+      "region": "asia",
+      "sid": "q-asia-incident",
+      "type": "query",
+      "tier": "C",
+      "score": 2,
+      "major": false
+    },
+    {
+      "title": "Antigenic sugars identified for Chagas disease",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZ2xySDRpZUVCc2RyOGtoZW5XMjFRLXR0d2JuLUhxbXJzMjVmUnJEMXFEbjZKMVo0RmpHVWVaRFdzb21lODdtTWlZQWxrdmtndWp4MHM3bnFjQ0h1ZGFxZjNOX295LVF2VWRVRERPbC03dGVHYi0zQ1JvNjdwNmVPREJPS0ZUV1IwWFF3TmNKQkI3UnB5ZXdaVWRRZw?oc=5",
+      "source": "Chemistry World",
+      "date": "2026-12-03T22:01:36.000Z",
+      "region": "intl",
+      "sid": "chemworld",
+      "type": "site",
+      "tier": "B",
+      "score": 1,
+      "major": false
+    },
+    {
+      "title": "Fire breaks out in Argentina, engulfs part of PECOM petrochemical plant",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNQmFRR1BTS2lFY2FJUTdUajJ2Mmk0bUx1OGhLMVpGWjhRbV9taFBlOFhtT3VjV2t2UXdwQXlSVXN6aWV0bXoxdGxGeHF5WlFFUnZSNXRyRDZyNGI1aUk0RU1HYUZ0NUJMSEh0WWdCTUhvelpFNk81RmpZaVlKdFVxaEd5MlhsSlJQY2loUjgzTmhrTXBHZUd4enlCRjJDcG5rd0trYy1rbkxQVGkw?oc=5",
+      "source": "Global News",
+      "date": "2026-12-03T21:34:46.000Z",
+      "region": "intl",
+      "sid": "q-intl-incident",
+      "type": "query",
+      "tier": "C",
+      "score": 1,
+      "major": false
+    },
+    {
+      "title": "Valero Prepares Restart of Port Arthur, Texas Oil Refinery After Blast, Sources Say",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOLUhFdUp0V2RxRFNOWlpCXzFoNnNlV0lPM2JfVmtEcXRBalFldXdLNnp2WWF6N1dYNXE2SjVOSWZVcEdqem9jVjZOS3JScm50TWIxSEZCTnZseGx6YzJSdHdqQkJyWkZfRGlDdFBsM2xRaFMyMl8tYWRMYklsNFpURFhzbHl5SlZlSkxkQ3BwcWVldkJjOUZ3aHNZZTg5cjIyaXlOY1RsNFVCdFExT3hsSU93?oc=5",
+      "source": "EnergyNow.com",
+      "date": "2026-12-03T21:31:58.000Z",
+      "region": "intl",
+      "sid": "q-intl-incident",
+      "type": "query",
+      "tier": "C",
+      "score": 2,
+      "major": false
+    },
+    {
+      "title": "Oil settles $2 per barrel lower as market weighs mounting supply and Gulf tanker attacks",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUTNfYW40dGhPUWJtbjlEck5kUWRoQUFZMDFpVEFKM0oyYV9fS25DczdwUnNiNGFWeXNYX1NKelMxUWxLOVVLQ2RueHZyYWtIWVcybjNxeVA1amJxUjFudk1iQ1dlTEtUaEl0Q1VEOEYxVUtSaFgxcUc2NEpyS0F3eTMxR3gxYnRRanVYVER1VHpyeWxENHF1ZTF1UlhkckRFdkp1UXlOQnVVVHFYTGRoVmM3bFFvSzQx?oc=5",
       "source": "Reuters",
-      "date": "2026-12-02T21:09:20.000Z",
+      "date": "2026-12-03T20:39:48.000Z",
       "region": "intl",
       "sid": "reuters",
+      "type": "site",
+      "tier": "B",
+      "score": 1,
+      "major": false
+    },
+    {
+      "title": "Platts proposes to launch daily naphtha CFR China assessments",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOdnpwZjdRZ3hFSWliWVpVX1JKMVVYSjh4VE42SkNHUWJVWjBqUWdEbDZKb0JuekVaNTNIU3BreFNpMVI3a0xMQnR5T1JmWWx3U1cyd3hORW5RVkxvakF3MUNWVkU2bW1ELW84ZC1ER01vNVR0SmV1d0otV2VWSHB3am1Nek9IUXZkX2NvQ1hqd1hjMkNNRl9BU0J2NHlWRWZLYjd6U0lGcW9LbHdLU1BxaXg1ZUo5cHVRVDF3S3Z6Q1dFbUV6ZjlOOGJ3VHozX2Rpd09jVnhZU19FZE9DSlYwLUNreGViRVVsWEFN?oc=5",
+      "source": "S&P Global",
+      "date": "2026-12-03T20:33:16.000Z",
+      "region": "cn",
+      "sid": "spglobal",
+      "type": "site",
+      "tier": "B",
+      "score": 1,
+      "major": false
+    },
+    {
+      "title": "Platts proposes to discontinue crude, refined and natural gas Carbon Intensity Premiums, March 1, 2027",
+      "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxQd3AybHBNQ3F3U2ZDZDBkbTllUDZjMjdIeXdDdGxWblZqVlU1cm1oZEZTZk9YdEZxdHhRWEU1MGVWdnY5dkRwczczX3NLbTdNcmVUdHEzX0RIejdqZXNkU1dBT3d0WVBKNDhnRDJNNEp1VGxzaEFfcUtXYzVkM2lrVkljVEZSRTB4ck1oYUlGSlRVM1dmbHp4S1JoV2QtV05QNkJvUExRNlpvckp3VlM4U1Y3N0Z5bDhSdXNEU1N0OE9fSHB1d182UHhwRXk3U0JNZFpiTlV1UWYzekpuNkxTRTFVcnFUQ21Zd0gxbndwVk9DVHBPOUZhbS02RXVVXy1fTHVjLThjUHlYNGh5MUp0UGppZnhDeDVsaTBrWU1B?oc=5",
+      "source": "S&P Global",
+      "date": "2026-12-03T20:33:15.000Z",
+      "region": "intl",
+      "sid": "spglobal",
+      "type": "site",
+      "tier": "B",
+      "score": 1,
+      "major": false
+    },
+    {
+      "title": "septerna - C&EN - American Chemical Society",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQM3Y4MktwODM4N09BYkdFUUlaYzk5ZUU4WGVFa2U3OG10SWU0V2RnVnZ6dlhKcUtTeE41RTVYQVNEdkh6bFc4RENtWmFMSVpwNWNBX0xvXzRIei1NZHIzX01rUU9LOVRRUXZTR2RfNFhhbzRjdzNEYk5TRXM3c19lYmJGaDB4OWJHTS1peVR2aHR5eDcxN2FDMU9hWFhWQ080MTd5a0JhMzJZTUZncDhr?oc=5",
+      "source": "Chemical & Engineering News",
+      "date": "2026-12-03T20:30:20.000Z",
+      "region": "intl",
+      "sid": "cen",
       "type": "site",
       "tier": "B",
       "score": 1,
