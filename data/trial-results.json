@@ -12,18 +12,18 @@
     "replays": "success",
     "discovery": "success"
   },
-  "startedAt": "2026-12-05T07:55:41Z",
-  "finishedAt": "2026-12-05T07:56:04.807Z",
+  "startedAt": "2026-12-06T07:41:35Z",
+  "finishedAt": "2026-12-06T07:41:47.825Z",
   "trigger": "schedule",
-  "runId": "47496472703",
-  "runUrl": "https://github.com/necrobiosis/chemical/actions/runs/47496472703",
-  "codeSha": "e2375133262502c0b97244536b359fc56c23163d",
+  "runId": "47624088214",
+  "runUrl": "https://github.com/necrobiosis/chemical/actions/runs/47624088214",
+  "codeSha": "934f9f21b2825a796a3c3c2c0d73f7298c16d6fb",
   "news": {
-    "updated": "2026-12-05T07:56:01.189Z",
+    "updated": "2026-12-06T07:41:44.275Z",
     "count": 240,
-    "major": 22,
-    "sourcesOk": 37,
-    "sourcesError": 0,
+    "major": 24,
+    "sourcesOk": 36,
+    "sourcesError": 1,
     "sourcesUnconfigured": 28
   },
   "events": {
@@ -183,7 +183,7 @@
       "access": "免费公开回放；无需付费会员",
       "url": "https://www.icheme.org/knowledge-networks/knowledge-resources/safety-centre/webinars/the-danger-zone/",
       "sourceUrl": "https://www.icheme.org/knowledge-networks/knowledge-resources/safety-centre/webinars/",
-      "checkedAt": "2026-12-05"
+      "checkedAt": "2026-12-06"
     },
     {
       "id": "icheme-what-could-have-gone-right-case-study-on-longford",
@@ -198,7 +198,7 @@
       "access": "免费公开回放；无需付费会员",
       "url": "https://www.icheme.org/knowledge-networks/knowledge-resources/safety-centre/webinars/what-could-have-gone-right-case-study-on-longford/",
       "sourceUrl": "https://www.icheme.org/knowledge-networks/knowledge-resources/safety-centre/webinars/",
-      "checkedAt": "2026-12-05"
+      "checkedAt": "2026-12-06"
     },
     {
       "id": "icheme-risk-based-process-safety-rbps-leadership-and-culture-2",
@@ -213,7 +213,7 @@
       "access": "免费公开回放；无需付费会员",
       "url": "https://www.icheme.org/knowledge-networks/knowledge-resources/safety-centre/webinars/risk-based-process-safety-rbps-leadership-and-culture-2/",
       "sourceUrl": "https://www.icheme.org/knowledge-networks/knowledge-resources/safety-centre/webinars/",
-      "checkedAt": "2026-12-05"
+      "checkedAt": "2026-12-06"
     },
     {
       "id": "icheme-sharing-singapore-s-safety-case-insights",
@@ -228,7 +228,7 @@
       "access": "免费公开回放；无需付费会员",
       "url": "https://www.icheme.org/knowledge-networks/knowledge-resources/safety-centre/webinars/sharing-singapore-s-safety-case-insights/",
       "sourceUrl": "https://www.icheme.org/knowledge-networks/knowledge-resources/safety-centre/webinars/",
-      "checkedAt": "2026-12-05"
+      "checkedAt": "2026-12-06"
     },
     {
       "id": "icheme-the-risk-existed-before-the-label-a-process-safety-lens-across-mining-and-refining",
@@ -243,7 +243,7 @@
       "access": "免费公开回放；无需付费会员",
       "url": "https://www.icheme.org/knowledge-networks/knowledge-resources/safety-centre/webinars/the-risk-existed-before-the-label-a-process-safety-lens-across-mining-and-refining/",
       "sourceUrl": "https://www.icheme.org/knowledge-networks/knowledge-resources/safety-centre/webinars/",
-      "checkedAt": "2026-12-05"
+      "checkedAt": "2026-12-06"
     },
     {
       "id": "icheme-how-cybersecurity-threats-influence-control-systems-and-process-safety",
@@ -258,7 +258,7 @@
       "access": "免费公开回放；无需付费会员",
       "url": "https://www.icheme.org/knowledge-networks/knowledge-resources/safety-centre/webinars/how-cybersecurity-threats-influence-control-systems-and-process-safety/",
       "sourceUrl": "https://www.icheme.org/knowledge-networks/knowledge-resources/safety-centre/webinars/",
-      "checkedAt": "2026-12-05"
+      "checkedAt": "2026-12-06"
     },
     {
       "id": "live-11-12-2026-wastewater-network-anomaly-detection-and-diagnosis",
@@ -277,51 +277,51 @@
       "sourceUrl": "https://www.icheme.org/knowledge-networks/communities/special-interest-groups/process-management-and-control/events/11-12-2026-wastewater-network-anomaly-detection-and-diagnosis/",
       "feeSourceUrl": "https://www.icheme.org/training-events/whats-on-events-directory/",
       "registrationUrl": "https://events.teams.microsoft.com/event/fcc49800-d687-4b0b-81d3-beb12efb4f55@97b66814-ba5e-4ec0-85e7-53bc897bbde6?source=copyLinkLegacyShareLinkDialog",
-      "checkedAt": "2026-12-05"
+      "checkedAt": "2026-12-06"
     }
   ],
   "latestNews": [
     {
-      "title": "Who is the chief behind Korea's capital market reform drive?",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE12OHZOcVYxVXJucGM4S3pwcWRIdktpNC0tT2s3cTV1QnJacFFzT2VBUGlGLVRtZi1QR0JHTk9JVnBQSTlFT3p0dVgzRzNHUlRybFlxMWQ5cw?oc=5",
-      "source": "The Korea Herald",
-      "date": "2026-12-05T07:00:00.000Z",
-      "region": "asia",
-      "sid": "koreaherald",
+      "title": "Netherlands terminal reports fire involving industrial storage tank",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOUTZabEs5c3JYWS1HNnNPRGVLMmlDaGJFZ0RuWkVxbkVaQjczMGY1cFIwaWFsVFVRNTRQSWFDM0hpUGJBWGVsMkYzOW5UWHF3V29HNThZaXY4eVp4a3lQVHlybHVCbGtKY2lhaGYxQU9QQklZV3lWNW03a1o4NTBXcmg5TUg5RVF2c3dLRnQ5aE9iRUhqbmJLdTI4b0Z5aWxXSC1QTzBQc2FNTTE0SkVfQkJVSEk2elZoQXBDUg?oc=5",
+      "source": "HazardEx",
+      "date": "2026-12-06T05:53:36.000Z",
+      "region": "intl",
+      "sid": "hazardex",
+      "type": "site",
+      "tier": "B",
+      "score": 2,
+      "major": false
+    },
+    {
+      "title": "- Chemical & Engineering News",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUTBVUnFFN3QzZS1DVnhGV1JnaDBrUG9iYnJUS3hhNU00bFFDczdrUXQwa0tSMEhaOTBVdEdNREJxcExrbzAtanN0WHBoOElydTFsUzhmdnVlR0Z6Tl9aTk5pSkcySFhyQ1VkREZBdkYwV1lSQTRpTlA1Q1JlSVNubEFmRkZoTU9KRVZBTjY0LXdYXzNXUTBXX3o4cUhOekZ2RlY3bEVpeGJDZ3BvczRlSHZZbThSRGdLRlVRT3RydFVuMDRkeUpiUmRB?oc=5",
+      "source": "Chemical & Engineering News",
+      "date": "2026-12-06T05:11:54.000Z",
+      "region": "intl",
+      "sid": "cen",
       "type": "site",
       "tier": "B",
       "score": 1,
       "major": false
     },
     {
-      "title": "Fire News: Greater Noida Chemical Factory Blaze Kills One, Over 150 Shanties Gutted in Noida",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNYlZWT3JDS3k0cXdiN1NYbDRSc0s0UU9rU1l0ZllXeEJMamFGaThoZWNlSFoxZ0RjYmVORjdibFJHOXU0UEJmR2gyNEthUnNSdXFTblAtLUpOWS1aN3FzZTl2a3Q5RVpYOFJwenIySVVPVmlxNkNJQzNoOUdFM21wXzZDaDQ4SWtuQjFVaE1fWFlVZEEwOW1Kd2h5MXNuSUd4VGtUWUZwNGFvSFJjM0xtelR4WmZVa194LTRQTnpyVDN3cEZWSFBEMjl6TmVvMldqNnZuVE1jcUjSAd4BQVVfeXFMTmdZUXc5NWVEak85UzVJNkdiaXVaSEw1M0hJa2lMQThXOE1NNFo1cFNLWWt1NDhRZGdlRnFJVldZaGlwVkROVnhIajlXQkNXNW9qYzhIMnloS0dPbU5BTnA2RU45RnN3bHdLcm5ORkkySnRkTTg3dzFDWlZMNnNJYk9lRS1wRTIxNl9ndUktSmV5REpKZHVBTHByWnc4b0lvRFZLYWVYcm83ejRZR1k4VE03Wmc3cWFwaVlhT0VUb2VfUUtmMUpncWhfTjRiSUVSd3BIZWV4bHJBZXRGcmln?oc=5",
-      "source": "ABP Live English",
-      "date": "2026-12-05T06:36:12.000Z",
-      "region": "asia",
-      "sid": "q-asia-incident",
-      "type": "query",
-      "tier": "C",
+      "title": "glaxo smithkline - C&EN - American Chemical Society",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbDQwTjZoQTdqU2hjZGpIcFRaS2RCbzc2VmxkcUZUVzk1NnF1WjlMMHJ5ZmVHOEhiNjNyWkNPd01IUEVvWlBtV1pheTJ0M3dCN0pSVldIZTl2VFk4VDQyNHBtb0UyTll6dEpOM1haNGFwcXp5YWQ3TkRsU1NCVGVQN2JVUTk2MldrME9KMlk5enlhQkYxc1BYeEFGalVFZENOUEJzWHlPeGhnaktYeDNsVWp5LUlwVnpGdVE?oc=5",
+      "source": "Chemical & Engineering News",
+      "date": "2026-12-06T04:36:05.000Z",
+      "region": "intl",
+      "sid": "cen",
+      "type": "site",
+      "tier": "B",
       "score": 1,
       "major": false
     },
     {
-      "title": "福建沈海高速隧道火灾致26死 逃生者在隧道内百米狂奔(图)",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE16RnpDTUs0c3huSFJfdnRGRzhWVzhYVzFTTENzS19ObGFDYkNXRkpDaUZINlRmVF9Ba0JEcHp3UFUxVVZhNGxqVGVlQ0tBc1ZSVm1mVzF6aXFGMEsyOVNOdFRlRGNZbmpkVjV6YQ?oc=5",
-      "source": "看中国网",
-      "date": "2026-12-05T06:15:00.000Z",
-      "region": "cn",
-      "sid": "q-cn-incident",
-      "type": "query",
-      "tier": "C",
-      "score": 1,
-      "major": false
-    },
-    {
-      "title": "国务院安委办召开视频会议",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1DSy1HT3lNRmVNbTIzVzNIRjk1OE1SbnNMTXFxN1BWUXhJdDd5WEZTckdVNWZ4TnFqcVl0MXh4ZWdjcU5rWUViTWhNSVJRQzFabHR0SkRRN05rbFNLeFdET0tHTk40TThNRnM0Ng?oc=5",
+      "title": "国务院安委会办公室对福建省泉州市、山西省太原市开展安全生产约谈",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1NdDRGd3laWlE2MzFoNzNLMWJ6WGZlcDZpYmVmZkNWbDJ2b2NTSS1VdU5LX1RaMFdlM3RNQk1WM1RmQjlWei1JMHlfclhKUUMxSEdBc3JPLTEwdmdiSWl6VzFhWHpMN0VyOElWdjBMMUZPYUE?oc=5",
       "source": "中华人民共和国应急管理部",
-      "date": "2026-12-05T06:12:00.000Z",
+      "date": "2026-12-06T04:36:00.000Z",
       "region": "cn",
       "sid": "mem",
       "type": "site",
@@ -330,52 +330,22 @@
       "major": false
     },
     {
-      "title": "- Chemical & Engineering News",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPR2lqQ0pEbU50RnZwUGtaYlVVT0IyMzNLNjE5OGdQMHliME9veU5hV2dHUlZnYjFwSkIzeTViN3VDeldDWVl0V0laVnpmN1RJYXVWX0tBbGFjVldMTnZyYjJXVGNibk5ZYmduODRKR2FmbWF3ck1ERWstSzd3NVhtN1gwTWFQeU50R2EwNXJJTU9ZYm9kdklBQVpPR3V4VVM1Z3N2cG5JNWYyQlRPZ09OSm1hamRScTNCWVE?oc=5",
-      "source": "Chemical & Engineering News",
-      "date": "2026-12-05T05:28:41.000Z",
-      "region": "intl",
-      "sid": "cen",
-      "type": "site",
-      "tier": "B",
-      "score": 1,
-      "major": false
-    },
-    {
-      "title": "福建瀋海高速公路隧道起火 至少26死亡",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBFVnNUamo4MGotQ0VPalZacGdvNVp1ZGhST1g5S19qdmlQM1N4M1pkZS1PX3V1MHFkVVFDT3A1ZUhwUTg1X3lYTFdkMk5pM2RTc25aNEwweUE3QVJ2dlBnetIBZkFVX3lxTE42LXEwMDk2c2pQcThqdFJJcDVJSThUaWNHX3ZOV0VRZExZNEdtdFNzdGl6MEhOYTdZMS1uZGVnMnJzTDkwUzJxbWJnY0hhZWNXcnNaZnRfZng4bVZuQjU1NHhWWjJ3QQ?oc=5",
-      "source": "大紀元",
-      "date": "2026-12-05T04:52:30.000Z",
+      "title": "国家防灾减灾救灾委员会办公室应急管理部发布2026年12月全国自然灾害风险形势",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0yWkk2V2V6a09DSHVxRG1ZSXBPOE5PRkxjN3V1b3JQZ1hCeEhaWXJ4VGxyQnNoQml0bFM1YlhYWDBWcHJoNDNzT0RWU0NWak1tc1NiOFpCdWNLcG1vNVd1TlM0Ty1Gcy16ZE1FZ3g3eWI3bTg?oc=5",
+      "source": "中华人民共和国应急管理部",
+      "date": "2026-12-06T04:35:00.000Z",
       "region": "cn",
-      "sid": "q-cn-incident",
-      "type": "query",
-      "tier": "C",
-      "score": 3,
-      "major": true,
-      "link": "https://www.epochtimes.com/gb/26/12/5/n14901389.htm",
-      "linkV": 2,
-      "descV": 1,
-      "desc": "福建省宁德市境内的沈海高速公路一处隧道发生货车起火事故，导致后方汽车及人员被困，目前已造成26人死亡。",
-      "imgV": 2,
-      "img": "assets/feed-img/b38082a0a1bd62c4.webp"
-    },
-    {
-      "title": "Worker dies, three injured as fire engulfs chemical factory in Surajpur",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOVFEwWmYzRi1IV0RzckRqLTI2RXFTdjczbEhyQTR2clBoaHNhamdkdjJXbkJHMEFZZU8wQnVjbTNPN3ZKRXo2enZEamtCenBOdG5ROGtfMXRwV1BCWkp2bWFINlc4bzVVOTlXd1NESGNtVExfY2NIbHpXTnJBQkN1YnBMWWEtZnhicE9aYnFobEhSNEljWUlSTWp1VWU2c2tMUXBGNDZHRllfMXF2clh0MXFKNnY3aDNGQlNWV3Zpd0JVdFFqZUhSTkJZSWhDaWFwa1ZINXl5eVZ0N2vSAeABQVVfeXFMUFVMQkZaX0c5amJub3VIRkI4ZzR1VTliT2RFZkxwYkpMZGY2c1hTandySk1pUEUxZFpPdHdfN29DdFFvSzVIRGFfUXljWGV0QmM1aEp5UlBuT2RFU3pIc3VEV0c3U3JLQjBIb2MyblY2NG5PczhwU3R5VDlXUU5LR1REWWxTVTUtZ3pxRWVJQ3JlTHVkZTZkdGhRTWpfdHk2RWJoMUFSanN0N1FvalZqTnVXczR2cXREQXNQZVZIMHJUTW5fM3BfNU5Pa3d1eU42RGRkdjdNX05jOTZNeXl6VFU?oc=5",
-      "source": "The Times of India",
-      "date": "2026-12-05T04:19:00.000Z",
-      "region": "asia",
-      "sid": "q-asia-incident",
-      "type": "query",
-      "tier": "C",
-      "score": 1,
+      "sid": "mem",
+      "type": "site",
+      "tier": "A",
+      "score": 2,
       "major": false
     },
     {
       "title": "univ of miami - C&EN - American Chemical Society",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNMEZpUVBKUzZRNG9KMUtRZkp2Wi1rcWxraXNxWWdBVkQ3V2RCR1p0alZ5ZWo3NXdKMTl0b0ltNmVVV05mYzhPM2RCVnRvZmllSXc5OTJzdG5EaHQxenNDd0VhWGZRTlJ3MUZxbWJsUi1zOGN5U0FaLTU3azZ3VEZNWnlDT0EzT0NfT2hSN3JUTGtoZEhaeEt1RmUyTHRKZTF0VEIwazJWS1FBajAzNnlwVDRPcmlLWVFkYV9J?oc=5",
       "source": "Chemical & Engineering News",
-      "date": "2026-12-05T03:11:03.000Z",
+      "date": "2026-12-06T04:24:30.000Z",
       "region": "intl",
       "sid": "cen",
       "type": "site",
@@ -384,28 +354,63 @@
       "major": false
     },
     {
-      "title": "Blast inside Russia's main nuclear research centre kills 5, with officials saying no radiation leak",
-      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxObkh3TXY5NGtFN0dpM2VVOUFvVEExd0I5cTl5RENwRGtPNWhCVU91anEyWHZ4ZG1uOFFnN2lQa0V2TDBMWFpYTVJxbmY4WFZDVzBraUw0aElNc2sxNUZkamI2M0Z6d1FpcDlWN0xkaWNWT1J0UEkzcHcycXh6RW1tSlVzOVQ0UnhpMVd1aHNzS3B5TTRVVWc0UDREWDRvaW45V3RPUFVja25BS0hJWUViVDFlZl9IWmg3ZkQzY3lxOUgzcjdkWno2b0tIQ3VydzE5NDRaZkZTdllpZk1NNERjR0pxNTBNUVF2ZTVEU2wwLTJ4MG1pcU9PQ2130gH6AUFVX3lxTE5uSHdNdjk0a0U3R2kzZVU5QW9UQTF3QjlxOXlEQ3BEa081aEJVT3VqcTJYdnhkbW44UWc3aVBrRXZMMExYWlhNUnFuZjhYVkNXMGtpTDRoSU1zazE1RmRqYjYzRnp3UWlwOVY3TGRpY1ZPUnRQSTNwdzJxeHpFbW1KVXM5VDRSeGkxV3Voc3NLcHlNNFVVZzRQNERYNG9pbjlXdE9QVWNrbkFLSElZRWJUMWVmX0haaDdmRDNjeXE5SDNyN2RaejZvS0hDdXJ3MTk0NFpmRlN2WWlmTU00RGNHSnE1ME1RUXZlNURTbDAtMngwbWlxT09DbXc?oc=5",
-      "source": "ET EnergyWorld",
-      "date": "2026-12-05T03:01:31.000Z",
-      "region": "asia",
-      "sid": "et",
+      "title": "cogent biosciences - C&EN - American Chemical Society",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOb0otS2F5b2c4dUJuS293YjN0X1VHczk5NnY3Zmx6M2FndS1JelFacFVhcTlmS01xaTFWN1o1YlBnV0FmNUlQRm9jM1BnX0RMYTFYZ2hFZnprdnotUng2Ti1vbVgxV191WEJESmdEWVRuTmRheGU3dmJWM19DZnYwOXBxTXF4Z3FvN0xhaXNHWmZ1SElUSEpEVkpsSERGWjBYb0lvYjhrSWowOUlXLXJ5bnlMLXpHTzJHZDkycg?oc=5",
+      "source": "Chemical & Engineering News",
+      "date": "2026-12-06T03:40:33.000Z",
+      "region": "intl",
+      "sid": "cen",
       "type": "site",
       "tier": "B",
+      "score": 1,
+      "major": false
+    },
+    {
+      "title": "enliven therapeutics - C&EN - American Chemical Society",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaFlZTzZSY3kzRldoRmFZTXQyVXlnaGRxdVVQTWZYTkxOLW80aU83SkNKNktjT1QzTWRwR3d6OEtWMEk1cVF1VkZxZDRFcHRkekxHU0RVeTE2b2g4VjNKMWhpZ183YVY3dHlUTXUxU3lraGFTZVM5Q3JzQ0JSOENzOVpPSTFVWGhzeDBDbjVWMzQwMEp5ZS0xNnhpc3JQUFJDZGdyWFozNGQ3QlU2ZTcwQVlzTGpoTjRqdkZKcVJYMA?oc=5",
+      "source": "Chemical & Engineering News",
+      "date": "2026-12-06T02:49:48.000Z",
+      "region": "intl",
+      "sid": "cen",
+      "type": "site",
+      "tier": "B",
+      "score": 1,
+      "major": false
+    },
+    {
+      "title": "- U.S. Chemical Safety and Hazard Investigation Board | CSB (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSDdQNjZXUWw1VFd6OVhhLXZyc29tR3FTOEp0Q3M1T2xxQjFyTDNvZDk4S3JLQnhNUlVkOUZHd3Jlb2M1ckM5SXdSNTMyQ2JiV2NjVDJBdjdqd1JyMEU1dGxtanA5QnZOU0RWX1YxM003UFhQaHpSdmlMNlV1MS1QTDd2TFBub1RyXzF6MjhPR2lQUWdmMUJ6SGV5S0lBQ1hfbXpkSFlOZldMaXJWaXI2ekdQZGdNd0hvNXd1MlBTODZVSnc?oc=5",
+      "source": "U.S. Chemical Safety and Hazard Investigation Board | CSB (.gov)",
+      "date": "2026-12-06T02:46:13.000Z",
+      "region": "intl",
+      "sid": "csb",
+      "type": "site",
+      "tier": "A",
       "score": 4,
       "major": true,
-      "link": "https://energy.economictimes.indiatimes.com/amp/news/power/blast-inside-russias-main-nuclear-research-centre-kills-5-with-officials-saying-no-radiation-leak/136469532",
+      "link": "https://www.csb.gov/one-year-after-catastrophic-accident-at-the-tesoro-refinery-csb-releases-video-safety-message-calls-on-industry-to-invest-in-preventive-maintenance/?id=3731&F_All=y&print=y",
       "linkV": 2,
-      "descV": 1,
-      "desc": "A devastating explosion at Russia's main nuclear research facility in Sarov has resulted in the deaths of five individuals. Authorities declare it an accident tied to munitions production, ensuring no radiation was released.",
+      "img": "assets/feed-img/5d3a8d9a86632610.webp",
       "imgV": 2,
-      "img": "assets/feed-img/75671745afdfef7c.webp"
+      "descV": 1
     },
     {
-      "title": "PQ CORP - C&EN - American Chemical Society",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMldVVDMzalFZRTJtSnZUN1hHSlFkelZPbENIcDA5TTVfbVA5T1FCMzYwSnpLYzk2NHVQZkdQMDNXMEtkY1lrUlk3TG9JTndGaVJ1ejhQR1lGRzEwMzMxS2tTTXN3WUhuVS1BdjZMRmlicjRsa05JNUpyU1BzdW1rUV9NcWcwRFphdTRlbUsyR01GSjdUd3huVnQzVFc4UkJpVm5pWkV2a2tPWHkzRkE?oc=5",
+      "title": "Massive fire erupts at an Argentina petrochemical plant",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdXdRV3lzVVByY2RSRXFvYlg2TjdZM0wxNGM5VWFWRHJiQ0ZjRDdNcW1pWjdxajdXNUhId0JoT1ZmZ01XNzMtMHVhQkpwQ3BwZTFQUGJqM01HdEJ4SzBFYXdfX0tBTS1HOTVPR2hkODJVZnh2dlpYdUNxT05CVkUxM1ZIbG5lWWF0QW9kLWZ5T1cwQkdaVXlMNWh5aUV0dXFvWTRjZ2ZzWmc?oc=5",
+      "source": "NBC News",
+      "date": "2026-12-06T02:44:42.000Z",
+      "region": "intl",
+      "sid": "q-intl-incident",
+      "type": "query",
+      "tier": "C",
+      "score": 1,
+      "major": false
+    },
+    {
+      "title": "werfen - C&EN - American Chemical Society",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUm1EUlZuT2JoT2hIbFVOaHgwbmtTemJYTlZVdEgwYmhKeGo3cld0VEhkb05BVEVtZWJYekhiZ1YxUy1lV3NnY2FadS0zalhkLXNJY0diMzItY2VRNWptQW9DdkdqVFVZRXRVdjk4SXlLdTJKR200UEM3NzhKZ2ZwNlhGT0x2UThTMnpEYUZZck03MkR1ZzRZN05IUmQ4TTVPdC1LcmNBTUJKcFBl?oc=5",
       "source": "Chemical & Engineering News",
-      "date": "2026-12-05T02:58:34.000Z",
+      "date": "2026-12-06T02:23:29.000Z",
       "region": "intl",
       "sid": "cen",
       "type": "site",
@@ -414,24 +419,12 @@
       "major": false
     },
     {
-      "title": "Egypt signs Baker Hughes agreement to increase output from 100 oil wells",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVEZnb3NFay1EMkRwTXlSUVJzRHF4c0hxNW1mUk1RR1Z4VktqN3JVWnp5M0V2VmJwOEZkRVBmcHl5S0wwOE54YzZvTktBd09LVDBqUVl1YWZ0R1lsOUFyTEFyV0h5Q0hNOHIxNEF3VmlUUzZQdzkzTGQySE45b2xsRXYzbzY0WUwxSlZPRVhWTVAtMWJqb1RlVWQ4a0xYRHRzUGJjRXZ6MGw3M1JSOFN0SkVKaDRsblJkS1J3T1l1VkpPdjQ?oc=5",
-      "source": "HazardEx",
-      "date": "2026-12-05T02:11:22.000Z",
+      "title": "sudoc - C&EN - American Chemical Society",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQaE1fRjlLbFZ1N3FHR1hvaHFneFdfNGc0eEh1a0t1ZEEtcDNBMXNEc0tjVG1OT0pvUXlzd0ZXZWY3aXZ3aWxLUzA2QXV2SGtIT01yLXNuclVST0ItQVQ2LWVISk9ldUVYb0FZREJNOWVGb0QxUmJ2MjJuZGlhVGpwdVRQUUVjQUYxUkFBdlBRLUdXZnlmUWJHTERCaTRVczMyTFM0V0FJZ0NYa1k?oc=5",
+      "source": "Chemical & Engineering News",
+      "date": "2026-12-06T02:09:26.000Z",
       "region": "intl",
-      "sid": "hazardex",
-      "type": "site",
-      "tier": "B",
-      "score": 1,
-      "major": false
-    },
-    {
-      "title": "Energy security reshapes global oil, gas markets amid geopolitical conflicts: ETRI",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQam9fM1BqQnQ0cko5T01nUV8zUXhpUzI0dUk4cTd3YmdhalphQ0dpVzM2QUdCWEtNcm9JcDc5Vm1GQngxRTBqQUxyU3pHTkx1V0VONVNwWVkyLTFSR3BEMW1PNkF3YU9LNHRuTHEwN3V2WDFUXy1KeDZOTl9DeUhreUk0bVg1VTFVVnBHWDZjUGhFVDRtZVJkSzhyNld1M0xPWHcxX1J1by1CZUVfYzZGeDVuN25jQnBZWTlCdzdjZkhPUTRZQ3NlNzdjOG82amVrQlpPeEVGZ2xQZUZkWFZPQjBrVmU5YUxiVEcwUk93?oc=5",
-      "source": "S&P Global",
-      "date": "2026-12-05T01:51:33.000Z",
-      "region": "intl",
-      "sid": "spglobal",
+      "sid": "cen",
       "type": "site",
       "tier": "B",
       "score": 1,
