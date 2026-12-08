@@ -1,20 +1,20 @@
 // 自动发现并核验的免费线上直播，失败时保留上次已核实记录。
 window.DISCOVERED_EVENTS = {
-  "updated": "2026-12-07T08:24:08.680Z",
-  "attemptedAt": "2026-12-07T08:24:06.584Z",
+  "updated": "2026-12-08T10:59:02.766Z",
+  "attemptedAt": "2026-12-08T10:59:00.832Z",
   "source": "https://www.icheme.org/training-events/whats-on-events-directory/",
   "scanned": 2,
   "error": null,
   "checks": [
     {
-      "url": "https://www.icheme.org/training-events/whats-on-events-directory/24-2-2027-webinar-icheme-professional-process-safety-engineer-information-session/",
-      "state": "rejected",
-      "reason": "不是明确的线上活动"
-    },
-    {
       "url": "https://www.icheme.org/knowledge-networks/communities/special-interest-groups/process-management-and-control/events/11-12-2026-wastewater-network-anomaly-detection-and-diagnosis/",
       "state": "verified",
       "reason": null
+    },
+    {
+      "url": "https://www.icheme.org/training-events/whats-on-events-directory/24-2-2027-webinar-icheme-professional-process-safety-engineer-information-session/",
+      "state": "rejected",
+      "reason": "不是明确的线上活动"
     }
   ],
   "items": [
@@ -35,7 +35,7 @@ window.DISCOVERED_EVENTS = {
       "sourceUrl": "https://www.icheme.org/knowledge-networks/communities/special-interest-groups/process-management-and-control/events/11-12-2026-wastewater-network-anomaly-detection-and-diagnosis/",
       "feeSourceUrl": "https://www.icheme.org/training-events/whats-on-events-directory/",
       "registrationUrl": "https://events.teams.microsoft.com/event/fcc49800-d687-4b0b-81d3-beb12efb4f55@97b66814-ba5e-4ec0-85e7-53bc897bbde6?source=copyLinkLegacyShareLinkDialog",
-      "checkedAt": "2026-12-07"
+      "checkedAt": "2026-12-08"
     }
   ]
 };
