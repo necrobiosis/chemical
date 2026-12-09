@@ -1,7 +1,7 @@
 // 自动发现并核验的免费线上直播，失败时保留上次已核实记录。
 window.DISCOVERED_EVENTS = {
-  "updated": "2026-12-08T10:59:02.766Z",
-  "attemptedAt": "2026-12-08T10:59:00.832Z",
+  "updated": "2026-12-09T11:35:03.922Z",
+  "attemptedAt": "2026-12-09T11:35:01.823Z",
   "source": "https://www.icheme.org/training-events/whats-on-events-directory/",
   "scanned": 2,
   "error": null,
@@ -35,7 +35,7 @@ window.DISCOVERED_EVENTS = {
       "sourceUrl": "https://www.icheme.org/knowledge-networks/communities/special-interest-groups/process-management-and-control/events/11-12-2026-wastewater-network-anomaly-detection-and-diagnosis/",
       "feeSourceUrl": "https://www.icheme.org/training-events/whats-on-events-directory/",
       "registrationUrl": "https://events.teams.microsoft.com/event/fcc49800-d687-4b0b-81d3-beb12efb4f55@97b66814-ba5e-4ec0-85e7-53bc897bbde6?source=copyLinkLegacyShareLinkDialog",
-      "checkedAt": "2026-12-08"
+      "checkedAt": "2026-12-09"
     }
   ]
 };
