@@ -12,25 +12,25 @@
     "replays": "success",
     "discovery": "success"
   },
-  "startedAt": "2026-12-10T14:32:42Z",
-  "finishedAt": "2026-12-10T14:33:14.529Z",
+  "startedAt": "2026-12-11T15:15:49Z",
+  "finishedAt": "2026-12-11T15:16:21.777Z",
   "trigger": "schedule",
-  "runId": "48569054563",
-  "runUrl": "https://github.com/necrobiosis/chemical/actions/runs/48569054563",
-  "codeSha": "4a7991ac7d279975a86c1df478a2a6195211ecca",
+  "runId": "48811502586",
+  "runUrl": "https://github.com/necrobiosis/chemical/actions/runs/48811502586",
+  "codeSha": "3267cf75b0dc41be375010bc45d0fcfecb87e571",
   "news": {
-    "updated": "2026-12-10T14:33:09.570Z",
+    "updated": "2026-12-11T15:16:16.045Z",
     "count": 240,
-    "major": 17,
+    "major": 14,
     "sourcesOk": 37,
     "sourcesError": 0,
     "sourcesUnconfigured": 28
   },
   "events": {
-    "count": 14,
-    "live": 1,
+    "count": 13,
+    "live": 0,
     "replays": 12,
-    "discovered": 1,
+    "discovered": 0,
     "checked": 2,
     "checkErrors": 0
   },
@@ -183,7 +183,7 @@
       "access": "免费公开回放；无需付费会员",
       "url": "https://www.icheme.org/knowledge-networks/knowledge-resources/safety-centre/webinars/the-danger-zone/",
       "sourceUrl": "https://www.icheme.org/knowledge-networks/knowledge-resources/safety-centre/webinars/",
-      "checkedAt": "2026-12-10"
+      "checkedAt": "2026-12-11"
     },
     {
       "id": "icheme-what-could-have-gone-right-case-study-on-longford",
@@ -198,7 +198,7 @@
       "access": "免费公开回放；无需付费会员",
       "url": "https://www.icheme.org/knowledge-networks/knowledge-resources/safety-centre/webinars/what-could-have-gone-right-case-study-on-longford/",
       "sourceUrl": "https://www.icheme.org/knowledge-networks/knowledge-resources/safety-centre/webinars/",
-      "checkedAt": "2026-12-10"
+      "checkedAt": "2026-12-11"
     },
     {
       "id": "icheme-risk-based-process-safety-rbps-leadership-and-culture-2",
@@ -213,7 +213,7 @@
       "access": "免费公开回放；无需付费会员",
       "url": "https://www.icheme.org/knowledge-networks/knowledge-resources/safety-centre/webinars/risk-based-process-safety-rbps-leadership-and-culture-2/",
       "sourceUrl": "https://www.icheme.org/knowledge-networks/knowledge-resources/safety-centre/webinars/",
-      "checkedAt": "2026-12-10"
+      "checkedAt": "2026-12-11"
     },
     {
       "id": "icheme-sharing-singapore-s-safety-case-insights",
@@ -228,7 +228,7 @@
       "access": "免费公开回放；无需付费会员",
       "url": "https://www.icheme.org/knowledge-networks/knowledge-resources/safety-centre/webinars/sharing-singapore-s-safety-case-insights/",
       "sourceUrl": "https://www.icheme.org/knowledge-networks/knowledge-resources/safety-centre/webinars/",
-      "checkedAt": "2026-12-10"
+      "checkedAt": "2026-12-11"
     },
     {
       "id": "icheme-the-risk-existed-before-the-label-a-process-safety-lens-across-mining-and-refining",
@@ -243,7 +243,7 @@
       "access": "免费公开回放；无需付费会员",
       "url": "https://www.icheme.org/knowledge-networks/knowledge-resources/safety-centre/webinars/the-risk-existed-before-the-label-a-process-safety-lens-across-mining-and-refining/",
       "sourceUrl": "https://www.icheme.org/knowledge-networks/knowledge-resources/safety-centre/webinars/",
-      "checkedAt": "2026-12-10"
+      "checkedAt": "2026-12-11"
     },
     {
       "id": "icheme-how-cybersecurity-threats-influence-control-systems-and-process-safety",
@@ -258,46 +258,99 @@
       "access": "免费公开回放；无需付费会员",
       "url": "https://www.icheme.org/knowledge-networks/knowledge-resources/safety-centre/webinars/how-cybersecurity-threats-influence-control-systems-and-process-safety/",
       "sourceUrl": "https://www.icheme.org/knowledge-networks/knowledge-resources/safety-centre/webinars/",
-      "checkedAt": "2026-12-10"
-    },
-    {
-      "id": "live-11-12-2026-wastewater-network-anomaly-detection-and-diagnosis",
-      "title": "Wastewater Network Anomaly Detection and Diagnosis",
-      "organizer": "IChemE · Process Management and Control",
-      "summary": "官方面向所有人的免费线上讲座。可从活动详情页进入报名；不承诺提供免费回放。",
-      "topics": [
-        "行业讲座"
-      ],
-      "kind": "live",
-      "start": "2026-12-11T09:00:00.000Z",
-      "end": "2026-12-11T10:00:00.000Z",
-      "language": "页面为英文；授课语言以主办方说明为准",
-      "access": "官方目录标注 Open to all，活动页明确免费；需免费报名",
-      "url": "https://www.icheme.org/knowledge-networks/communities/special-interest-groups/process-management-and-control/events/11-12-2026-wastewater-network-anomaly-detection-and-diagnosis/",
-      "sourceUrl": "https://www.icheme.org/knowledge-networks/communities/special-interest-groups/process-management-and-control/events/11-12-2026-wastewater-network-anomaly-detection-and-diagnosis/",
-      "feeSourceUrl": "https://www.icheme.org/training-events/whats-on-events-directory/",
-      "registrationUrl": "https://events.teams.microsoft.com/event/fcc49800-d687-4b0b-81d3-beb12efb4f55@97b66814-ba5e-4ec0-85e7-53bc897bbde6?source=copyLinkLegacyShareLinkDialog",
-      "checkedAt": "2026-12-10"
+      "checkedAt": "2026-12-11"
     }
   ],
   "latestNews": [
     {
-      "title": "散装液体储罐市场2035年预测：化工扩张与能源转型推动增长- 新闻和统计",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQOVFPcG1HbFdJTlkwaVR1dmxIYXloWFJHQW1HZnNDeXFWSTJDRzVJNHhnaEVhY2dpZGhJOUIzTVhoRnB2dlItT2pMU0JrUEdVcGdBSWpZSXVJNTNkWmo5a3JqMnd4aGlvZFNzSml4ZHl0Tk4tZXh5TDBlNmFJYW00aENJQ2FUMUttYVZNY1A0d0l3NHNidW9famRYbnIwREJLQ2tfLThGS1NxTks5NzNtd3laRlVHMUNLZEdKUnZySU5EUTJaYjA1YjU5eUxiTC16MTR3U0NIT193TFlUY19OWldlTnI?oc=5",
-      "source": "IndexBox",
-      "date": "2026-12-10T13:51:14.000Z",
-      "region": "cn",
-      "sid": "q-cn-incident",
+      "title": "EU subsidy and additional investment enables Perpetual Next to double biomethanol production in Estonia",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQM1I5VldpMjdCTHRpRlRzOGdlQ1lxMmdnano2VU05SGVpMGdadzlnWW01Rkplb2J1cDBRb29paVJvS3dkV0RjWS1XR2FPSEVXQkxCR1Vab3RTeDVPRUp3SEJPdU9zX25QbXRIcThqZThJajcyV1VGbG1TNUQwcDNjYlZ5eEdZNjlGQ0Vjb3M2LS1sT1JVTlN0ckk3MFFwdkFtWU1GaHIyZ3RhX2xMT001RmdQMFk5cGZ2amJob2cxalpHOU9CZDdyV0hrYS10NFJLVEtucDM4R1FvOEVrRmdVTkV2ajVzUUxadmFR?oc=5",
+      "source": "Hydrocarbon Processing",
+      "date": "2026-12-11T15:05:35.000Z",
+      "region": "intl",
+      "sid": "hp",
+      "type": "site",
+      "tier": "B",
+      "score": 1,
+      "major": false
+    },
+    {
+      "title": "Ukraine confirms strike on oil refinery at Russia's Ust-Luga port",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOaU5LdG1mVll5TVRpNFdQaTRHM2RiUFp5d3VBY0VBN2VfTEFSbWZQYkNJN0RxdmlKNUphdXYxME1LdUNHWDB1YWd6RkxTZ3pJSFlfNVNvckZ5RkY3OEVSbnVFUWFkdDFIeU9VREIzb1pXLTB1YXNZcng0QlFmMktTaFJvc1BsY0hVeURUSjZQay1TNDYy?oc=5",
+      "source": "RBC-Ukraine",
+      "date": "2026-12-11T14:50:43.000Z",
+      "region": "intl",
+      "sid": "q-intl-incident",
       "type": "query",
       "tier": "C",
       "score": 0,
       "major": false
     },
     {
-      "title": "ADNOC Trading Ltd to join EMEA Atlantic LNG - Paper MOC",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQODE3NHplMFdPQXpoUHlRR0pZbktkOVNqZmlCME4xSjhSem92bFg4SnhOTENPNVduNERETU1UbXRyQ3dUZmVBY3dHNEhWNkc1UnhxaGVscWlZR0JXUVAyLWxENTd4WEJZa0VubUZ5SnBfcFNhMUgwaFc2eXY5c01xR0dZZFFDSFZjT0NvZEg4dGVmbnFSWFpGbk9vb2wtX1d3ZFpMc2JzRVg5d19mSGxvZnRkNzFER0tCZWlzSlZzRnFrU0JqX3JlN3V3NWx1aGNpQWF2aFROb044dFBTZU9fTjNYZw?oc=5",
+      "title": "应急管理部召开党委会议",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBsYTVqenNoRkM1Y01PQjV1LUJ4azBTb3djMHd3VlFZelVjTko0anBQSGZLdm9renNkUVpNejdmVy00MnVGdnNrdHd2amN2dS04NlNuN3Y3Z3VxemFrSEtBb0ZEckFkY21BbFhxMg?oc=5",
+      "source": "中华人民共和国应急管理部",
+      "date": "2026-12-11T14:46:00.000Z",
+      "region": "cn",
+      "sid": "mem",
+      "type": "site",
+      "tier": "A",
+      "score": 2,
+      "major": false
+    },
+    {
+      "title": "Iran war brings forward global oil demand peak: Sinopec",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxORk1OeXVETW1lQlotbUYySnhJWVBQX1pPOE5POWNBQkFXbHNKWFJ0UDZveEZTeHhGM1R0N1ZOTnBYZmszazVSUG5ROGNZcWVfM2Q1alF2X1I4bmZjUzduQTM5bUNieVpibWF4TmNpVzJxV01CenVUcmhGRV9ILVpjZUszMTNld2NLeHBYaEEzbHU0OFFrTnNEa0hBX1o4VkZBZERJQXBvMlFkQkRiYVJZaHV0bG5qVXpONmhSMmxXdUFoWjdzWDNzSQ?oc=5",
+      "source": "Argus Media",
+      "date": "2026-12-11T14:30:11.000Z",
+      "region": "cn",
+      "sid": "argus",
+      "type": "site",
+      "tier": "B",
+      "score": 1,
+      "major": false
+    },
+    {
+      "title": "Rajasthan: Chemical Tanker Catches Fire As It Overturns On National Highway, Driver Burned To Death",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQbk9sVWVVZ09rMGdzZ08xcGpqeEpXdEZxclpWX0huNEJuU1VuLW16MTFoZnNQaG5jcjIwNHVaRGVVUnNCUUhET1pRSXgxVTBtanZyYlNWMVZPMXdobzVUSXBEM3ZVU2pXd1o3ZGtWSkNYQUZQWlRaaV9SMkFzWjRCamhOcXh3b3BKblZraDAtZWFuamwtOXcwMEwyemhTOEYxd045SnB1c2pNcmtnbXdUamhYVXc5ZTJkMmhNcm91VFZjNVlhR0ZBQ9IBzgFBVV95cUxNWE1uZTZNbnJuUVJvQVJLeExiZFRYaFYxcXpvSG8tZlhMNjg5MkZtd0VHb0tzenBHVXN3UzRZay1tY1FWZmJBZm0tN3E4MTNqQ0pCSHVaNVZGWlJtOXhHR3lWWWpYeTJfTGV1cnhaNzFMOG9DNWp0dXNoNEh2R0NiS25FZlZVazFocnNvTWxLcGV3c19YY1ppVUQtSHBnalR4QmE0MENUdjBVZ0psaWtCOEkzbTdFOEtDNnN3ZFJUX1had2xidVlUYWJseW9iZw?oc=5",
+      "source": "ETV Bharat",
+      "date": "2026-12-11T14:22:33.000Z",
+      "region": "asia",
+      "sid": "q-asia-incident",
+      "type": "query",
+      "tier": "C",
+      "score": 1,
+      "major": false
+    },
+    {
+      "title": "Chemicals feedstocks to underpin global oil demand recovery in 2027 – IEA",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPZ2ZnMFhRa0JtTG01Z3ozeGE1b0p5TXY5MUhzUTEwX1pKMThPaUFWYUFxX2tiYlc2UUw0TnYxd2k2UFZCeU5sRXBKaU05ZEpYYlNLMTJUN3Z0aE9ZaHFQUFBwbHhqWXdUd2VVOEtVajQzYkRkZVVNamtZbl9MbkJkQmpicjhzZ3R4WGcxNFdzbnRsaTE3NTJIaGVKODh6M0dQbzhVVTdCb1I0azhBME00SjBkZU1SWUd3SVlVOWFhY3VBVnBNbzhkcUVTRFdyRXdj?oc=5",
+      "source": "ICIS",
+      "date": "2026-12-11T14:01:51.000Z",
+      "region": "intl",
+      "sid": "icis",
+      "type": "site",
+      "tier": "B",
+      "score": 1,
+      "major": false
+    },
+    {
+      "title": "Drones attack port of Ust-Luga and \"Acron\" Chemical Plant in russia: fires broke out at facilities",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNSmlmVHFjajZGTjQ4WU9ta1JYanB2Y2RFcnJ1LWpadTVOZy1DN2hIZFkzZHdzS3JVRzRsbHhwUXZqVjFEVFhPT084bnNRWEczdTJxd3BvaERJS2tLWW1CNzF6WE1rSUg4QmhwQ2VLYW5nZlJxeGZGM1NXZS1tM25jR2tlN1g4SklRLVpnZnQyd0JqcWEtRlN0UmxZYkxxTVBpQ3d6a2t5SndZaW96OHN3THRXVExzal93aFFKVDZRVXg1TWNISHBfSDBSWTF5OXhh0gHWAUFVX3lxTE9BS0dlN3NDVHVELW1oRkxZTVI4WE5CdkdjeWZ4a1JkLWFFVU5fV0ZWZWVpQnRubDFha0t2OTJqeFVEUUlscmx0TjB2S2dsd2VtekhLU3AyWTVyS3FJb1lVX3h4Slg1VGl3VmtvV1M3azVtUGZkeGRYaHNoTTFuR3ZGMmhNaDdkSlFxQ1ZySzJhOGYydENMdXBFRTRnZVZ4bXBDa3dOVFkxRGw5TTFJOE9EMWp5dDE0WFdQSkZoc1dkckpwMGplSUtUM2hYOWFwaDlMckJSeFE?oc=5",
+      "source": "Ukranews",
+      "date": "2026-12-11T13:29:22.000Z",
+      "region": "intl",
+      "sid": "q-intl-incident",
+      "type": "query",
+      "tier": "C",
+      "score": 1,
+      "major": false
+    },
+    {
+      "title": "Oil prices soared. Why didn't US drilling follow?",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQcHM4bG5MNnBIemhGcHNodFFHUHBwdWZzaTRsVC1OcnN3ams3a2k2N2dnenljakxXVDdNS2pza3ZQUE53d1VZRUlhbVA0U3RGSHhMWHUtQ0NTQ0xkd0FNLTZ1eXBJVGw3QS1uZlZ0TnF0WUdTWE1fTGRIMXIwcjR6cEcyVk1OUmZJVzF0WlFBa2d4T3FUMzdSTFN0VUZ0NWI5S2U0cHdjOGpVa1NaSjg4NTJjb0pyang4LUotRGdhV18?oc=5",
       "source": "S&P Global",
-      "date": "2026-12-10T12:24:20.000Z",
+      "date": "2026-12-11T12:52:45.000Z",
       "region": "intl",
       "sid": "spglobal",
       "type": "site",
@@ -306,59 +359,23 @@
       "major": false
     },
     {
-      "title": "自动感应封口机市场展望2035：制药防篡改需求驱动增长 - 新闻和统计",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPQ0pQWTFUYlJtUk52eUlYTHk5Z3IwNVRhZGpydnRzZ3hoMTNrNVpJSHF1V1pRVlVTc1B4aFFueVRjaFhxLVNjXzd2OWdzakluNXpNRjZiR25ON3Y5NExHRGhCdWstbDVHUWpxQk9iRXV3ZmtfZ3JKQmxGdlFTSkxCVTVqcGp2bDBPV2ZBS0pPMFdJNkpVOGNlQlZuYmUxVHItWEJjNlBkMzVBOU4zMUZRTU5aMGV1eFJDZEdmRDZ4SHVlaXpwZWhMNDBGWlVvNUI1SEhv?oc=5",
-      "source": "IndexBox",
-      "date": "2026-12-10T12:06:18.000Z",
-      "region": "cn",
-      "sid": "q-cn-incident",
-      "type": "query",
-      "tier": "C",
-      "score": 0,
-      "major": false
-    },
-    {
-      "title": "GCC petrochemical makers deepen China ties despite supply chain strain – GPCA",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOUDY5RjNUR3pQVE1uQUZKaEhRb2p3WXMtV2FtQnBUMzdNNjRnbDhNcll0RW45bGEtX0ZmdzVvMUZpTFkxQmhZcldNX3pjRFBRX1h2eXVRelpkbnVWNURpekpxSnpMbWQxM05wbDhRZGxWNkM1SFprSGJITmlGQnFzOVlpNWVPc1hwS3hSYzdxeEFra1BKX0lvRmdBcmxsVmVLc3ZEYThoV3RTdmNud28wdW9NMzhDbDU1b2RhOXFDcndRR3BBcm5qUXg5MWNDa3hLUDFoVHN3?oc=5",
-      "source": "ICIS",
-      "date": "2026-12-10T11:29:20.000Z",
-      "region": "cn",
-      "sid": "icis",
+      "title": "Europe gas eases on rising Middle East exports despite storage draws",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOajFRWVJWaElFckF6SVZlVUtZYllkTDdnRkpRQjgyN3BodWljZ010Sjd2UHBnZW9kVndyRHRLcnhkbHJLamhvMFlfb0FSeVp2QkFwbHI4a0VKaXY0X3QtbFVMSXZDTzBjaVI1eEtMcHR2X0habFdkem9xZUpUY3I1S0xVNE5SaFlySmF1ZkdYaV9UdVloT1JWOHF2NkNFZGhPTk55TUxwQ0E0Szd5WjlIaC1lMWZhMjVXaUswdTJuWDY3UkJPcDdRdVlZOTNWb0E1SGg4cnc3Z2pCd1E?oc=5",
+      "source": "S&P Global",
+      "date": "2026-12-11T12:45:58.000Z",
+      "region": "intl",
+      "sid": "spglobal",
       "type": "site",
       "tier": "B",
       "score": 1,
       "major": false
     },
     {
-      "title": "Lithium-Ion Battery Safety After India’s Black Mass Ban",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0yVWNlNEdPZ1BNbjlKOVJtWDFBYUJSQk44b3M4TDA4UXMtc2U4bUtTU2NnSm1vek1JZVZST0c2Z1ZncGhsbkJzZDR5cGN5bDFLY251Vl93VlBtLTdjODJ5UVdFMl9zYWhReVVZak1LSWVEdUxKbGxWQmlR?oc=5",
-      "source": "urbanacres.in",
-      "date": "2026-12-10T11:06:48.000Z",
-      "region": "asia",
-      "sid": "q-asia-incident",
-      "type": "query",
-      "tier": "C",
-      "score": 0,
-      "major": false
-    },
-    {
-      "title": "Explosion-Proof Equipment Market to Reach USD 15.76 Billion",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRHdvWmtTcHRkNkktdFdLZHVHQ2VtMHFJeDhELW9PWDNzblQtSWE3MkRBbFR4M0pGNFcweTN0ZTJXZFN0ZGRzQ3FhSXd6OUpvdjZoMDFuSU83WGszczV4QzJ0SG5RdW8tNlJEbkxDV3hFN2NrSDFHdjhDeC0ycFVsOHU2Xy00Z214M2xjeC1QV09LcloxcUNCQUJJWQ?oc=5",
-      "source": "openPR.com",
-      "date": "2026-12-10T10:41:32.000Z",
-      "region": "asia",
-      "sid": "q-asia-incident",
-      "type": "query",
-      "tier": "C",
-      "score": 2,
-      "major": false
-    },
-    {
-      "title": "Japan deepens Middle East oil ties despite Iran war risks",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSEtkbUlQa2NseEFUNnJxNGhfWHlSMjMyampIZFp3d054dWxyX09kd1UzUnRfWlQybzRtTHQxX21Vc3pydkJodUhXVUhMbk9UTWtnR045ZE1VTnlvRXp5cUZkWjRpQ2V2X2RLM0R5Z2tEZkxIWUxKZXJTOEl4ZUdmZ1JRNmV2dXJLT2JTVDllbk1MbVdheUFsLUhoNi12SWFtZ2lGZF9uMlUxdGMyelE?oc=5",
+      "title": "World oil market to see smaller surplus in 2027, IEA says",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQR0UycGtKSjY2T0NyQUdxQW5vdnA0TGdrbnl1ZmVFNWpSTEYySjVHUFNGN3ROZ1VjdWRDT21naDg1RFo0cUZvQzFubHpadTcwcno3My1JbVFoeUpVaFFRM0tFSVdiMWwxVU9lVUpNaFl6akNKUTVHTFF6dGhLTUdsOFdqd0FGTnhOR1JzYzk0cXpWb1ZPNGhSY1d4M0pPZHVmZWIxUA?oc=5",
       "source": "Reuters",
-      "date": "2026-12-10T09:57:27.000Z",
-      "region": "asia",
+      "date": "2026-12-11T12:43:17.000Z",
+      "region": "intl",
       "sid": "reuters",
       "type": "site",
       "tier": "B",
@@ -366,63 +383,27 @@
       "major": false
     },
     {
-      "title": "Asia petrochemical trades slow down on seasonal demand lull, easing crude prices",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQSllVZkJUdmJIWjlWV2VVcENzY0QxSlNqdjIwZklWRTlXSlZLZDFBTTNSSnpTUXZZdzMydjB2U1RuMGpGRkpIbm5QbTFTdlJFXy1tN2l4NHBmN0RiaFBBX295dlRrZHpjMmJuSGN3Q09JbG83cVRrZmdxWG1oWlJIVTdVQ2FfcGVIQVNYSC1vM0lBbWUwSG0ySDI5ZTl4U2RvT2l6SUE3bFRxd1ZnTWI3Um85Z1VCRVNRelN6OGxKZ180bmM5RllMUXAwRkdoYW9oc1JYUFpOWFlOUGs?oc=5",
-      "source": "ICIS",
-      "date": "2026-12-10T07:19:18.000Z",
+      "title": "Oil falls over 5% after US House vote to curb Iran war, Netanyahu ouster",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYzdESk9pZUNLZ0JCMVBVLTNXQ2VyOTBCdFFyUEdZRkZseV95S2U2UFhtTjhKelp5aDF1ejVjeXFEXzlhMTB2VEVnbkZweGQ5bDcxbWZYdm53UWQ1eGZPT1F4YjJQSmJiNHlnOWYtUm5yZDBaejRRSWlsT3ZqSWNiMDhPTGlQMTRKSGxwTHBTZDUzNXJpX2ZiUFRDY3M1UWI1eGYtdDRKS3l2S0Vsc1hiZ0xvaHA?oc=5",
+      "source": "Reuters",
+      "date": "2026-12-11T12:39:56.000Z",
       "region": "intl",
-      "sid": "icis",
+      "sid": "reuters",
       "type": "site",
       "tier": "B",
       "score": 1,
       "major": false
     },
     {
-      "title": "AI驱动，智策防救！2027石油化工消防科技创新和发展论坛将于1月在杭州召开",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5qR21DMWF5Q3oya1pXdkhYV1VmeXkwSUlHRld0dWMtZUpLNmtzcWFhVTdXZ25pSmt3cFJ6WGM2V2VkWFFCVXd1MkFkaHFLQnZmWlllRzFrbUxZQUE?oc=5",
-      "source": "能源界",
-      "date": "2026-12-10T07:12:00.000Z",
-      "region": "cn",
-      "sid": "q-cn-incident",
-      "type": "query",
-      "tier": "C",
-      "score": 0,
-      "major": false
-    },
-    {
-      "title": "Japan industrial gas supplier Air Water to get $600m investment from Itochu",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUXdBSXZHWm82eDBBajFIenBQNUZlUVlveG8tRU1xd0NTZllIc09vdTZ0WUpTUzZaWGFwVnR3bFNuTFlqZlczQ1ZKRUNFcVREeW9OTTJrMUNRcGlRelhaT0N4emxQZG1uZzFEM3B2R2pJUXhiMUpPNWt0RjRmdTRsVWhkNG11R0FUVVNCTjYtMnNITURvOHgzWXJac0tWTFRObGtHaUNaWU40bnE0c3BGTWxaQnpPeG9RYmZldTd5bw?oc=5",
-      "source": "Nikkei Asia",
-      "date": "2026-12-10T06:33:00.000Z",
+      "title": "Reliance to pay $1.8 billion to settle gas dispute with India",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPOTVGNFJtM25RdFRtWFE5MlgwSmNCODVGX005ME50cnpIa0V5MFBISW5WYThTM01vZzZtZmZ1eGVfRkhmUUZyYm9xcm1RSUpuT1BNTS1uSmV4ZEtXZDNBSHBESTRuOFg4cExEajFwZnd6ODczb0EzUlpUQVctejJOTDBNdEhvSkhzb3ZZWlFPQnBqZ3pNOUZkcmpKOV9wSE1NSnBnVElYWHB1c1BrMms0RThRa1g?oc=5",
+      "source": "Reuters",
+      "date": "2026-12-11T12:33:25.000Z",
       "region": "asia",
-      "sid": "nikkei",
+      "sid": "reuters",
       "type": "site",
       "tier": "B",
       "score": 1,
-      "major": false
-    },
-    {
-      "title": "Japan industrial gas supplier Air Water to get $620m investment from Itochu",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOakJNLWZfSVdTU0piUUZKcUVYTWsxdUlzLTVtdDRNWkxUWklwUFJvbXcyYTFhMnhnbENhaFhTSkFuY3pUd0xRQUx1cDFzSHpRb2d4WG9xQVZJRG1OQVNTQXFwUm5EZTlvUWFXbTNoZDFVYkx2SzRWZDhFUGNmVUROUjZ3WnRsNDZvMVYyZURlZ01qalVFeEdpRHJ5dHJhYm1jUmhHMnlTTmxRaWRlTWFVZHQ5a3UxanpOZWpPN0hGNA?oc=5",
-      "source": "Nikkei Asia",
-      "date": "2026-12-10T06:33:00.000Z",
-      "region": "asia",
-      "sid": "nikkei",
-      "type": "site",
-      "tier": "B",
-      "score": 1,
-      "major": false
-    },
-    {
-      "title": "Bangkok drivers suffer fuel crisis before Christmas after last month’s refinery explosion in the capital",
-      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNTVJhZWQzUXp6OERLTmtfVm9tVmJGcUFPa01UUWctd1pQVVZSOERFOUtUQWRsd2c4aHdJNkhReDg1OWUwUThiLXJZTFZ4OTdoRHBjekFnTUZQTkVUQjVzMFZFTFFybUI4OG1jQUQ0RVl6V2dubzQ4b0tiYnZwVERBWGFxeHV2cDFSd0NtN1dWblFPXzlFR1pNUFNXV3JMSnY3MUpEal9hUVpXN3VPNGlHVWNYSjhUMUVBRmNhM3h1ejlHbnNjTnd1WTRRUDhHV2lyelRMX1FVSndNQUdFeVNoclZTRUZLYVR5d19lblNacEdlM2kycEZBUg?oc=5",
-      "source": "Thai Examiner",
-      "date": "2026-12-10T06:32:37.000Z",
-      "region": "asia",
-      "sid": "q-asia-incident",
-      "type": "query",
-      "tier": "C",
-      "score": 2,
       "major": false
     }
   ]
