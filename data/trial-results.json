@@ -12,16 +12,16 @@
     "replays": "success",
     "discovery": "success"
   },
-  "startedAt": "2026-12-11T15:15:49Z",
-  "finishedAt": "2026-12-11T15:16:21.777Z",
+  "startedAt": "2026-12-12T14:52:40Z",
+  "finishedAt": "2026-12-12T14:53:51.280Z",
   "trigger": "schedule",
-  "runId": "48811502586",
-  "runUrl": "https://github.com/necrobiosis/chemical/actions/runs/48811502586",
-  "codeSha": "3267cf75b0dc41be375010bc45d0fcfecb87e571",
+  "runId": "48987974180",
+  "runUrl": "https://github.com/necrobiosis/chemical/actions/runs/48987974180",
+  "codeSha": "2174b991e612a47d8aa2cdfac32576c0fb6df0ca",
   "news": {
-    "updated": "2026-12-11T15:16:16.045Z",
+    "updated": "2026-12-12T14:53:46.517Z",
     "count": 240,
-    "major": 14,
+    "major": 36,
     "sourcesOk": 37,
     "sourcesError": 0,
     "sourcesUnconfigured": 28
@@ -31,7 +31,7 @@
     "live": 0,
     "replays": 12,
     "discovered": 0,
-    "checked": 2,
+    "checked": 1,
     "checkErrors": 0
   },
   "eventItems": [
@@ -183,7 +183,7 @@
       "access": "免费公开回放；无需付费会员",
       "url": "https://www.icheme.org/knowledge-networks/knowledge-resources/safety-centre/webinars/the-danger-zone/",
       "sourceUrl": "https://www.icheme.org/knowledge-networks/knowledge-resources/safety-centre/webinars/",
-      "checkedAt": "2026-12-11"
+      "checkedAt": "2026-12-12"
     },
     {
       "id": "icheme-what-could-have-gone-right-case-study-on-longford",
@@ -198,7 +198,7 @@
       "access": "免费公开回放；无需付费会员",
       "url": "https://www.icheme.org/knowledge-networks/knowledge-resources/safety-centre/webinars/what-could-have-gone-right-case-study-on-longford/",
       "sourceUrl": "https://www.icheme.org/knowledge-networks/knowledge-resources/safety-centre/webinars/",
-      "checkedAt": "2026-12-11"
+      "checkedAt": "2026-12-12"
     },
     {
       "id": "icheme-risk-based-process-safety-rbps-leadership-and-culture-2",
@@ -213,7 +213,7 @@
       "access": "免费公开回放；无需付费会员",
       "url": "https://www.icheme.org/knowledge-networks/knowledge-resources/safety-centre/webinars/risk-based-process-safety-rbps-leadership-and-culture-2/",
       "sourceUrl": "https://www.icheme.org/knowledge-networks/knowledge-resources/safety-centre/webinars/",
-      "checkedAt": "2026-12-11"
+      "checkedAt": "2026-12-12"
     },
     {
       "id": "icheme-sharing-singapore-s-safety-case-insights",
@@ -228,7 +228,7 @@
       "access": "免费公开回放；无需付费会员",
       "url": "https://www.icheme.org/knowledge-networks/knowledge-resources/safety-centre/webinars/sharing-singapore-s-safety-case-insights/",
       "sourceUrl": "https://www.icheme.org/knowledge-networks/knowledge-resources/safety-centre/webinars/",
-      "checkedAt": "2026-12-11"
+      "checkedAt": "2026-12-12"
     },
     {
       "id": "icheme-the-risk-existed-before-the-label-a-process-safety-lens-across-mining-and-refining",
@@ -243,7 +243,7 @@
       "access": "免费公开回放；无需付费会员",
       "url": "https://www.icheme.org/knowledge-networks/knowledge-resources/safety-centre/webinars/the-risk-existed-before-the-label-a-process-safety-lens-across-mining-and-refining/",
       "sourceUrl": "https://www.icheme.org/knowledge-networks/knowledge-resources/safety-centre/webinars/",
-      "checkedAt": "2026-12-11"
+      "checkedAt": "2026-12-12"
     },
     {
       "id": "icheme-how-cybersecurity-threats-influence-control-systems-and-process-safety",
@@ -258,39 +258,48 @@
       "access": "免费公开回放；无需付费会员",
       "url": "https://www.icheme.org/knowledge-networks/knowledge-resources/safety-centre/webinars/how-cybersecurity-threats-influence-control-systems-and-process-safety/",
       "sourceUrl": "https://www.icheme.org/knowledge-networks/knowledge-resources/safety-centre/webinars/",
-      "checkedAt": "2026-12-11"
+      "checkedAt": "2026-12-12"
     }
   ],
   "latestNews": [
     {
-      "title": "EU subsidy and additional investment enables Perpetual Next to double biomethanol production in Estonia",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQM1I5VldpMjdCTHRpRlRzOGdlQ1lxMmdnano2VU05SGVpMGdadzlnWW01Rkplb2J1cDBRb29paVJvS3dkV0RjWS1XR2FPSEVXQkxCR1Vab3RTeDVPRUp3SEJPdU9zX25QbXRIcThqZThJajcyV1VGbG1TNUQwcDNjYlZ5eEdZNjlGQ0Vjb3M2LS1sT1JVTlN0ckk3MFFwdkFtWU1GaHIyZ3RhX2xMT001RmdQMFk5cGZ2amJob2cxalpHOU9CZDdyV0hrYS10NFJLVEtucDM4R1FvOEVrRmdVTkV2ajVzUUxadmFR?oc=5",
-      "source": "Hydrocarbon Processing",
-      "date": "2026-12-11T15:05:35.000Z",
-      "region": "intl",
-      "sid": "hp",
-      "type": "site",
-      "tier": "B",
-      "score": 1,
-      "major": false
-    },
-    {
-      "title": "Ukraine confirms strike on oil refinery at Russia's Ust-Luga port",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOaU5LdG1mVll5TVRpNFdQaTRHM2RiUFp5d3VBY0VBN2VfTEFSbWZQYkNJN0RxdmlKNUphdXYxME1LdUNHWDB1YWd6RkxTZ3pJSFlfNVNvckZ5RkY3OEVSbnVFUWFkdDFIeU9VREIzb1pXLTB1YXNZcng0QlFmMktTaFJvc1BsY0hVeURUSjZQay1TNDYy?oc=5",
-      "source": "RBC-Ukraine",
-      "date": "2026-12-11T14:50:43.000Z",
-      "region": "intl",
-      "sid": "q-intl-incident",
+      "title": "塞尔维亚首都郊区发生爆炸，700多人受伤、多人死亡；爆炸的是一家国防和化工制造企业",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5jcFBZN2VDQkZZdXFJSlF0UktfV0lFYWgwOGVFQVdkTE1YTDZrM3hGd1o0SFZFTXVxUUdtNXMyb1JOYTRrMGNEQWNRbWNsazloMkNNWGZB?oc=5",
+      "source": "yeeyi",
+      "date": "2026-12-12T14:33:28.000Z",
+      "region": "cn",
+      "sid": "q-cn-incident",
       "type": "query",
       "tier": "C",
-      "score": 0,
-      "major": false
+      "score": 4,
+      "major": true,
+      "link": "https://www.yeeyi.com/news/details/3310537/",
+      "linkV": 2,
+      "descV": 1,
+      "imgV": 2
     },
     {
-      "title": "应急管理部召开党委会议",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBsYTVqenNoRkM1Y01PQjV1LUJ4azBTb3djMHd3VlFZelVjTko0anBQSGZLdm9renNkUVpNejdmVy00MnVGdnNrdHd2amN2dS04NlNuN3Y3Z3VxemFrSEtBb0ZEckFkY21BbFhxMg?oc=5",
+      "title": "Five workers dead after gas leak at Maharashtra chemical unit; probe on, says minister",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZEtTQ3lHbzBPc1RzRmdiMEVhclBCai03MmFScHctRnNpWEw3OWVhTTNxczB1ZXl3QzRtSE03VXh3clRUY0RLSFdaeGl2TUFJWUNucU5adWJaZjB4VGw3a0k3LUQtUHBQdjZNYWl4QUNtN0NXZXA5ZmlyQlRFTjc1bkZCLTNYdWRBUnRhUzd0STJsYURxbnNuQ0NNVlRlSy1UZ3h0WWZyLWpIX18tY0dOXzE4YWdCV0RpcmdBLUlreHpvVUVtYVZCMmNYWTVwU0Ja0gHWAUFVX3lxTE1LSUJNVFpWUWdVaTZEWWdEbzJkb0xIY2pDTERqOUw0MW1WM0ZUNUk3ZTRaTVd5c2lfVEZxX0c1UEF4RUZJYVo5Yndja3dNQ0hRNl9GVXRQS0ZsVU9YM280dXphaGVzREFvUW96ckxUYXo3cEFLOERveTFCQ1gySk1xYy1aLUtPQ1lXb28yZU9iNzhfOGRKd2dVVWFmbjl0bG5XRS03Z3NGRHZ5VWtSNkx4T1lnR2lrTEZPVEJIOVdDX1pab0lkZ3hQeV84LWlRMGNYNUVJLUE?oc=5",
+      "source": "The Hans India",
+      "date": "2026-12-12T14:27:00.000Z",
+      "region": "asia",
+      "sid": "q-asia-incident",
+      "type": "query",
+      "tier": "C",
+      "score": 3,
+      "major": true,
+      "link": "https://www.thehansindia.com/news/national/five-workers-dead-after-gas-leak-at-maharashtra-chemical-unit-probe-on-says-minister-1150892",
+      "linkV": 2,
+      "descV": 1,
+      "desc": "The accident occurred at 9 am at Harman Finochem Limited, which manufactures active pharmaceutical ingredients (APIs) and other chemical products used in the pharmaceutical industry.",
+      "imgV": 2
+    },
+    {
+      "title": "[央视]新闻联播｜国家防减救灾委办公室 应急管理部部署防范应对低温雨雪冰冻灾害",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5pb3ZrWXhnQzdyNTUtdGMxN0JPUjhmMHlFN1RBSlU4ejVsOU1sTWNzaVktVWdrUjFCX0RiZWt3QmlOb3NzdV82M0VCYTlCVTc5NmZreFJ5UFZvcFFvOFdlM0dIZDZ1S1Nya3VQWg?oc=5",
       "source": "中华人民共和国应急管理部",
-      "date": "2026-12-11T14:46:00.000Z",
+      "date": "2026-12-12T13:50:00.000Z",
       "region": "cn",
       "sid": "mem",
       "type": "site",
@@ -299,22 +308,81 @@
       "major": false
     },
     {
-      "title": "Iran war brings forward global oil demand peak: Sinopec",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxORk1OeXVETW1lQlotbUYySnhJWVBQX1pPOE5POWNBQkFXbHNKWFJ0UDZveEZTeHhGM1R0N1ZOTnBYZmszazVSUG5ROGNZcWVfM2Q1alF2X1I4bmZjUzduQTM5bUNieVpibWF4TmNpVzJxV01CenVUcmhGRV9ILVpjZUszMTNld2NLeHBYaEEzbHU0OFFrTnNEa0hBX1o4VkZBZERJQXBvMlFkQkRiYVJZaHV0bG5qVXpONmhSMmxXdUFoWjdzWDNzSQ?oc=5",
-      "source": "Argus Media",
-      "date": "2026-12-11T14:30:11.000Z",
-      "region": "cn",
-      "sid": "argus",
+      "title": "'It's a catastrophe': Drone footage shows scene of powerful explosion in Serbia - The Economic Times Video | ET Tv",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOd0pnTS0xV050aDdsSHVQQTJPQUpKM1ctZ3ctdUk1YzdLRUlxaHVIMzNHVThld0FkQktpNjJYazF2c0FrT0RpcFJiUlA4c0hFUi1NVEh4ZXltSzFwZ1V5emFoTlcxNFNBWnRaRFFpQWcxM2ZNS0pVZGN2V1RUbENfelkxNW42VzV5VXFFWmgtc0hFNnIxUWZvRllJZUMzX2NfVjhXWUpmOFlWbWcyQlppRmEtLXJ5eGFra2FOa1ZlRVpCd3V2dkpwZ21IMHBua2Z5UlllRUtuT2dkQk5oZTFtNnNn?oc=5",
+      "source": "The Economic Times",
+      "date": "2026-12-12T13:31:00.000Z",
+      "region": "asia",
+      "sid": "et",
       "type": "site",
       "tier": "B",
-      "score": 1,
+      "score": 3,
+      "major": true,
+      "link": "https://economictimes.indiatimes.com/news/videos/its-a-catastrophe-drone-footage-shows-scene-of-powerful-explosion-in-serbia/videoshow/136681945.cms",
+      "linkV": 2,
+      "descV": 1,
+      "imgV": 2,
+      "img": "assets/feed-img/e430e51be849c663.webp"
+    },
+    {
+      "title": "塞尔维亚化工厂猛烈爆炸引发大火 逾千人伤七人丧命",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB5ZFNOVFFXRFVOQ1Fod3BFcG02TXRSS09pNnVJQy1QUTYtQmpXSnFYLVhhUzlqYW1zSlJYTWZxbW5HOXRyazA3Wk9GQ0RhLThlT0dET0dVamhaM0V0VTRCbUJQNA?oc=5",
+      "source": "8world",
+      "date": "2026-12-12T13:00:43.000Z",
+      "region": "cn",
+      "sid": "q-cn-incident",
+      "type": "query",
+      "tier": "C",
+      "score": 2,
       "major": false
     },
     {
-      "title": "Rajasthan: Chemical Tanker Catches Fire As It Overturns On National Highway, Driver Burned To Death",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQbk9sVWVVZ09rMGdzZ08xcGpqeEpXdEZxclpWX0huNEJuU1VuLW16MTFoZnNQaG5jcjIwNHVaRGVVUnNCUUhET1pRSXgxVTBtanZyYlNWMVZPMXdobzVUSXBEM3ZVU2pXd1o3ZGtWSkNYQUZQWlRaaV9SMkFzWjRCamhOcXh3b3BKblZraDAtZWFuamwtOXcwMEwyemhTOEYxd045SnB1c2pNcmtnbXdUamhYVXc5ZTJkMmhNcm91VFZjNVlhR0ZBQ9IBzgFBVV95cUxNWE1uZTZNbnJuUVJvQVJLeExiZFRYaFYxcXpvSG8tZlhMNjg5MkZtd0VHb0tzenBHVXN3UzRZay1tY1FWZmJBZm0tN3E4MTNqQ0pCSHVaNVZGWlJtOXhHR3lWWWpYeTJfTGV1cnhaNzFMOG9DNWp0dXNoNEh2R0NiS25FZlZVazFocnNvTWxLcGV3c19YY1ppVUQtSHBnalR4QmE0MENUdjBVZ0psaWtCOEkzbTdFOEtDNnN3ZFJUX1had2xidVlUYWJseW9iZw?oc=5",
-      "source": "ETV Bharat",
-      "date": "2026-12-11T14:22:33.000Z",
+      "title": "【新聞直擊】突發！軍火庫大爆炸 首都重大死傷 川普喊卡核能協議！",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE02WklzaUZIQmdvaDRFTFRUbzZsN2RHSUljOHNXbC1LRkRGYmkxX2IzczZ1c2xOem1qQW5qakRjUW5uWm5SS2tTcldLTVZqckFZelF0M0hyRkhmMnJZWk8zUNIBZkFVX3lxTE5SNW9jMElsZzQweWZqRlktVU9uQ2M4LVlBR2FsNDIxLTBYTms5N21pa2tQdE9hRVBVbHJLUWtkYjd2YnRZNkNWWXU1X1U3S2pUY21DRFBIUGM4a0hWQ09pbFB4UWY5dw?oc=5",
+      "source": "新唐人電視台",
+      "date": "2026-12-12T12:57:37.000Z",
+      "region": "cn",
+      "sid": "q-cn-incident",
+      "type": "query",
+      "tier": "C",
+      "score": 2,
+      "major": false
+    },
+    {
+      "title": "起底塞尔维亚爆炸军工厂：曾遭北约轰炸，重建后由武契奇亲自揭幕",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1wR2dkYXZTUlEwZTlNU3J4VnlEaDkyRU1Od2VOYTB3RHVfYTBGbk5ZbDZZOFZvS2tta2FueEZVSG1EbjRCMThWNXhaMnJZWm4xVWc?oc=5",
+      "source": "凤凰网",
+      "date": "2026-12-12T12:51:07.000Z",
+      "region": "cn",
+      "sid": "q-cn-incident",
+      "type": "query",
+      "tier": "C",
+      "score": 2,
+      "major": false
+    },
+    {
+      "title": "塞尔维亚一家工厂发生爆炸：700人受伤，多人被疏散。",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObEU3S1ZuUTBXaGI2S0NXeU1qVGpreUotYjhCZU9CQWg3UFI4ak1mWmEtck56LTFEM1otWnJtdlc5aHZRMDI5NlV0ZWZ3ZHJkaE1xLVl3TGxlZ05nRERtcUgyUUl5UW9PWmwtUjkyZHNsSlpIQ3JTd2syUmxtQkFoblJEWlIzYVZndVU4Z1lqWENMZmtTckdZ?oc=5",
+      "source": "Vietnam.vn",
+      "date": "2026-12-12T12:37:15.000Z",
+      "region": "cn",
+      "sid": "q-cn-incident",
+      "type": "query",
+      "tier": "C",
+      "score": 3,
+      "major": true,
+      "link": "https://www.vietnam.vn/zh-cn/no-nha-may-o-serbia-700-nguoi-bi-thuong-nhieu-nguoi-phai-so-tan",
+      "linkV": 2,
+      "descV": 1,
+      "desc": "12月12日，塞尔维亚首都贝尔格莱德附近的一家炸药厂发生大规模爆炸，造成至少700人受伤，其中包括儿童，多人死亡，爆炸造成大范围破坏，迫使当地政府疏散居民。",
+      "imgV": 2,
+      "img": "assets/feed-img/965c2299ff22f893.webp"
+    },
+    {
+      "title": "Chemical plant leak claims five lives in Maharashtra",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPMFpWLU5uZU5pTmp5eGZFb19lV095X1pRVXZQQnVyZUdMZWZ6dHlzazUxMFZrazVNRDl4VGdqeXhCZWN5ek1RV0JFN0pDbEd0SWluT0l0YW5lTUZmTXBCaEhnM1p1ODk1RHpaNFBzMXBXUGR5SXlCZGswcXZZc2FCbzdKbnFyQ3B6VWh2bnRPdjM?oc=5",
+      "source": "Daily Times",
+      "date": "2026-12-12T12:12:48.000Z",
       "region": "asia",
       "sid": "q-asia-incident",
       "type": "query",
@@ -323,87 +391,39 @@
       "major": false
     },
     {
-      "title": "Chemicals feedstocks to underpin global oil demand recovery in 2027 – IEA",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPZ2ZnMFhRa0JtTG01Z3ozeGE1b0p5TXY5MUhzUTEwX1pKMThPaUFWYUFxX2tiYlc2UUw0TnYxd2k2UFZCeU5sRXBKaU05ZEpYYlNLMTJUN3Z0aE9ZaHFQUFBwbHhqWXdUd2VVOEtVajQzYkRkZVVNamtZbl9MbkJkQmpicjhzZ3R4WGcxNFdzbnRsaTE3NTJIaGVKODh6M0dQbzhVVTdCb1I0azhBME00SjBkZU1SWUd3SVlVOWFhY3VBVnBNbzhkcUVTRFdyRXdj?oc=5",
-      "source": "ICIS",
-      "date": "2026-12-11T14:01:51.000Z",
-      "region": "intl",
-      "sid": "icis",
-      "type": "site",
-      "tier": "B",
-      "score": 1,
-      "major": false
-    },
-    {
-      "title": "Drones attack port of Ust-Luga and \"Acron\" Chemical Plant in russia: fires broke out at facilities",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNSmlmVHFjajZGTjQ4WU9ta1JYanB2Y2RFcnJ1LWpadTVOZy1DN2hIZFkzZHdzS3JVRzRsbHhwUXZqVjFEVFhPT084bnNRWEczdTJxd3BvaERJS2tLWW1CNzF6WE1rSUg4QmhwQ2VLYW5nZlJxeGZGM1NXZS1tM25jR2tlN1g4SklRLVpnZnQyd0JqcWEtRlN0UmxZYkxxTVBpQ3d6a2t5SndZaW96OHN3THRXVExzal93aFFKVDZRVXg1TWNISHBfSDBSWTF5OXhh0gHWAUFVX3lxTE9BS0dlN3NDVHVELW1oRkxZTVI4WE5CdkdjeWZ4a1JkLWFFVU5fV0ZWZWVpQnRubDFha0t2OTJqeFVEUUlscmx0TjB2S2dsd2VtekhLU3AyWTVyS3FJb1lVX3h4Slg1VGl3VmtvV1M3azVtUGZkeGRYaHNoTTFuR3ZGMmhNaDdkSlFxQ1ZySzJhOGYydENMdXBFRTRnZVZ4bXBDa3dOVFkxRGw5TTFJOE9EMWp5dDE0WFdQSkZoc1dkckpwMGplSUtUM2hYOWFwaDlMckJSeFE?oc=5",
-      "source": "Ukranews",
-      "date": "2026-12-11T13:29:22.000Z",
-      "region": "intl",
-      "sid": "q-intl-incident",
+      "title": "Nitric Acid leak at India chemical plant kills five, injures eight",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQXzhaSXA5UjI1QXFDOXVmc3dtU2U1VkhqaXBUaEpIbGdteWNWa0pGQ252RnJGLVNOazBZTUZVdC1wWnJvdGd0TnZEZ25LU1U4TkpnOGZaRWpNY1hFak9pUGc0aU5sREtUWFZOUFpuclQ5TERsZ2VYd2ZEOUxSLXVabE5LSkYtR0NaWWQ3MVpOX0hCQVNwcTZRYWVuSHlYOWliZGdF?oc=5",
+      "source": "Minute Mirror",
+      "date": "2026-12-12T12:04:05.000Z",
+      "region": "asia",
+      "sid": "q-asia-incident",
       "type": "query",
       "tier": "C",
       "score": 1,
       "major": false
     },
     {
-      "title": "Oil prices soared. Why didn't US drilling follow?",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQcHM4bG5MNnBIemhGcHNodFFHUHBwdWZzaTRsVC1OcnN3ams3a2k2N2dnenljakxXVDdNS2pza3ZQUE53d1VZRUlhbVA0U3RGSHhMWHUtQ0NTQ0xkd0FNLTZ1eXBJVGw3QS1uZlZ0TnF0WUdTWE1fTGRIMXIwcjR6cEcyVk1OUmZJVzF0WlFBa2d4T3FUMzdSTFN0VUZ0NWI5S2U0cHdjOGpVa1NaSjg4NTJjb0pyang4LUotRGdhV18?oc=5",
-      "source": "S&P Global",
-      "date": "2026-12-11T12:52:45.000Z",
-      "region": "intl",
-      "sid": "spglobal",
-      "type": "site",
-      "tier": "B",
-      "score": 1,
+      "title": "職安署攜手台塑 聚焦AI科技 強化石化工安",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1fVGdYZE91c1pybm02amlFYTF3ZUdBRzA1X3kwQXBoaVdZWVJUXzU2WklPdXNtVU5IMWtXbTlucGR6bHJMN3FDYVZPamVTVVNnZmtDa3ZhOGIyTkJOdXpGRUtn0gFnQVVfeXFMTTFabXFpQXkyRVo5RzRtREttMEJDVzRYa0tSUHhOVmp5dHJXZXViUzdYQ19FQVhzSjZKUHZEYjRNZzlOTDNnMHRxQkdJNnlpVmJKOXRLcjRNVkNMTXJZOTRTS3FZbGF3UQ?oc=5",
+      "source": "大紀元",
+      "date": "2026-12-12T11:40:00.000Z",
+      "region": "cn",
+      "sid": "q-cn-incident",
+      "type": "query",
+      "tier": "C",
+      "score": 0,
       "major": false
     },
     {
-      "title": "Europe gas eases on rising Middle East exports despite storage draws",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOajFRWVJWaElFckF6SVZlVUtZYllkTDdnRkpRQjgyN3BodWljZ010Sjd2UHBnZW9kVndyRHRLcnhkbHJLamhvMFlfb0FSeVp2QkFwbHI4a0VKaXY0X3QtbFVMSXZDTzBjaVI1eEtMcHR2X0habFdkem9xZUpUY3I1S0xVNE5SaFlySmF1ZkdYaV9UdVloT1JWOHF2NkNFZGhPTk55TUxwQ0E0Szd5WjlIaC1lMWZhMjVXaUswdTJuWDY3UkJPcDdRdVlZOTNWb0E1SGg4cnc3Z2pCd1E?oc=5",
-      "source": "S&P Global",
-      "date": "2026-12-11T12:45:58.000Z",
-      "region": "intl",
-      "sid": "spglobal",
-      "type": "site",
-      "tier": "B",
-      "score": 1,
-      "major": false
-    },
-    {
-      "title": "World oil market to see smaller surplus in 2027, IEA says",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQR0UycGtKSjY2T0NyQUdxQW5vdnA0TGdrbnl1ZmVFNWpSTEYySjVHUFNGN3ROZ1VjdWRDT21naDg1RFo0cUZvQzFubHpadTcwcno3My1JbVFoeUpVaFFRM0tFSVdiMWwxVU9lVUpNaFl6akNKUTVHTFF6dGhLTUdsOFdqd0FGTnhOR1JzYzk0cXpWb1ZPNGhSY1d4M0pPZHVmZWIxUA?oc=5",
-      "source": "Reuters",
-      "date": "2026-12-11T12:43:17.000Z",
-      "region": "intl",
-      "sid": "reuters",
-      "type": "site",
-      "tier": "B",
-      "score": 1,
-      "major": false
-    },
-    {
-      "title": "Oil falls over 5% after US House vote to curb Iran war, Netanyahu ouster",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYzdESk9pZUNLZ0JCMVBVLTNXQ2VyOTBCdFFyUEdZRkZseV95S2U2UFhtTjhKelp5aDF1ejVjeXFEXzlhMTB2VEVnbkZweGQ5bDcxbWZYdm53UWQ1eGZPT1F4YjJQSmJiNHlnOWYtUm5yZDBaejRRSWlsT3ZqSWNiMDhPTGlQMTRKSGxwTHBTZDUzNXJpX2ZiUFRDY3M1UWI1eGYtdDRKS3l2S0Vsc1hiZ0xvaHA?oc=5",
-      "source": "Reuters",
-      "date": "2026-12-11T12:39:56.000Z",
-      "region": "intl",
-      "sid": "reuters",
-      "type": "site",
-      "tier": "B",
-      "score": 1,
-      "major": false
-    },
-    {
-      "title": "Reliance to pay $1.8 billion to settle gas dispute with India",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPOTVGNFJtM25RdFRtWFE5MlgwSmNCODVGX005ME50cnpIa0V5MFBISW5WYThTM01vZzZtZmZ1eGVfRkhmUUZyYm9xcm1RSUpuT1BNTS1uSmV4ZEtXZDNBSHBESTRuOFg4cExEajFwZnd6ODczb0EzUlpUQVctejJOTDBNdEhvSkhzb3ZZWlFPQnBqZ3pNOUZkcmpKOV9wSE1NSnBnVElYWHB1c1BrMms0RThRa1g?oc=5",
-      "source": "Reuters",
-      "date": "2026-12-11T12:33:25.000Z",
-      "region": "asia",
-      "sid": "reuters",
-      "type": "site",
-      "tier": "B",
-      "score": 1,
+      "title": "塞尔维亚化工厂猛烈爆炸引发大火 逾千人伤多人死",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE50NzQ0ZnFxQ0tCVVZvSGZUTWhTVGRmNzN4aHV1RzRFU3JrcFJqRnN5aVRnM2JsdGM5LWhxSkZtUVJOZmhUZ3Q2aFZndXYyZjYxb0NXQWszQWUxc1NSWWhfOWpvMEhXZw?oc=5",
+      "source": "vibes by 8world",
+      "date": "2026-12-12T11:39:43.000Z",
+      "region": "cn",
+      "sid": "q-cn-incident",
+      "type": "query",
+      "tier": "C",
+      "score": 2,
       "major": false
     }
   ]
