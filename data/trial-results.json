@@ -12,16 +12,16 @@
     "replays": "success",
     "discovery": "success"
   },
-  "startedAt": "2026-12-13T13:32:54Z",
-  "finishedAt": "2026-12-13T13:33:48.925Z",
+  "startedAt": "2026-12-14T14:19:27Z",
+  "finishedAt": "2026-12-14T14:19:46.685Z",
   "trigger": "schedule",
-  "runId": "49115912034",
-  "runUrl": "https://github.com/necrobiosis/chemical/actions/runs/49115912034",
-  "codeSha": "7676b883c56c18fe7dc55aad6446cb10dccdae16",
+  "runId": "49307367741",
+  "runUrl": "https://github.com/necrobiosis/chemical/actions/runs/49307367741",
+  "codeSha": "5a285249fc213d125d21ce47434d9937f1b9c85a",
   "news": {
-    "updated": "2026-12-13T13:33:42.394Z",
+    "updated": "2026-12-14T14:19:41.618Z",
     "count": 240,
-    "major": 44,
+    "major": 36,
     "sourcesOk": 37,
     "sourcesError": 0,
     "sourcesUnconfigured": 28
@@ -183,7 +183,7 @@
       "access": "免费公开回放；无需付费会员",
       "url": "https://www.icheme.org/knowledge-networks/knowledge-resources/safety-centre/webinars/the-danger-zone/",
       "sourceUrl": "https://www.icheme.org/knowledge-networks/knowledge-resources/safety-centre/webinars/",
-      "checkedAt": "2026-12-13"
+      "checkedAt": "2026-12-14"
     },
     {
       "id": "icheme-what-could-have-gone-right-case-study-on-longford",
@@ -198,7 +198,7 @@
       "access": "免费公开回放；无需付费会员",
       "url": "https://www.icheme.org/knowledge-networks/knowledge-resources/safety-centre/webinars/what-could-have-gone-right-case-study-on-longford/",
       "sourceUrl": "https://www.icheme.org/knowledge-networks/knowledge-resources/safety-centre/webinars/",
-      "checkedAt": "2026-12-13"
+      "checkedAt": "2026-12-14"
     },
     {
       "id": "icheme-risk-based-process-safety-rbps-leadership-and-culture-2",
@@ -213,7 +213,7 @@
       "access": "免费公开回放；无需付费会员",
       "url": "https://www.icheme.org/knowledge-networks/knowledge-resources/safety-centre/webinars/risk-based-process-safety-rbps-leadership-and-culture-2/",
       "sourceUrl": "https://www.icheme.org/knowledge-networks/knowledge-resources/safety-centre/webinars/",
-      "checkedAt": "2026-12-13"
+      "checkedAt": "2026-12-14"
     },
     {
       "id": "icheme-sharing-singapore-s-safety-case-insights",
@@ -228,7 +228,7 @@
       "access": "免费公开回放；无需付费会员",
       "url": "https://www.icheme.org/knowledge-networks/knowledge-resources/safety-centre/webinars/sharing-singapore-s-safety-case-insights/",
       "sourceUrl": "https://www.icheme.org/knowledge-networks/knowledge-resources/safety-centre/webinars/",
-      "checkedAt": "2026-12-13"
+      "checkedAt": "2026-12-14"
     },
     {
       "id": "icheme-the-risk-existed-before-the-label-a-process-safety-lens-across-mining-and-refining",
@@ -243,7 +243,7 @@
       "access": "免费公开回放；无需付费会员",
       "url": "https://www.icheme.org/knowledge-networks/knowledge-resources/safety-centre/webinars/the-risk-existed-before-the-label-a-process-safety-lens-across-mining-and-refining/",
       "sourceUrl": "https://www.icheme.org/knowledge-networks/knowledge-resources/safety-centre/webinars/",
-      "checkedAt": "2026-12-13"
+      "checkedAt": "2026-12-14"
     },
     {
       "id": "icheme-how-cybersecurity-threats-influence-control-systems-and-process-safety",
@@ -258,57 +258,15 @@
       "access": "免费公开回放；无需付费会员",
       "url": "https://www.icheme.org/knowledge-networks/knowledge-resources/safety-centre/webinars/how-cybersecurity-threats-influence-control-systems-and-process-safety/",
       "sourceUrl": "https://www.icheme.org/knowledge-networks/knowledge-resources/safety-centre/webinars/",
-      "checkedAt": "2026-12-13"
+      "checkedAt": "2026-12-14"
     }
   ],
   "latestNews": [
     {
-      "title": "Death toll from Serbian blasts rises to 13, government seeks cause",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8yZDIxV1JmbnUzRlR5SnVRTXplY0RjeHJPR1B0anZsSDRKXzBUUWlRdExRSG9xMDFYY0NXVVdtSlJwMDRIR3VfNmRoMXRFdEdXaWZFUXpudw?oc=5",
-      "source": "The Korea Herald",
-      "date": "2026-12-13T12:13:40.000Z",
-      "region": "asia",
-      "sid": "koreaherald",
-      "type": "site",
-      "tier": "B",
-      "score": 3,
-      "major": true,
-      "link": "https://www.koreaherald.com/article/10967986",
-      "linkV": 2,
-      "descV": 1,
-      "desc": "BARIC, Serbia -- Serbian authorities were investigating on Sunday the cause of a series of blasts at an explosives factory in a Belgrade suburb that killed 13 p",
-      "imgV": 2,
-      "img": "assets/feed-img/3c87b2de9dfa2ac0.webp"
-    },
-    {
-      "title": "塞尔维亚爆炸致重大伤亡总统竞选活动取消| MNewsTV",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE83b08zTDU3dDhaQmVuTFdsb3BIV1lPb05hSTllbUlYc0JnRFBZMTZLZzMzXy1lSTUtdW15WE40dXVnWThBRHY2MzFJeE81X3JIVlE?oc=5",
-      "source": "MNewsTV",
-      "date": "2026-12-13T12:00:10.000Z",
-      "region": "cn",
-      "sid": "q-cn-incident",
-      "type": "query",
-      "tier": "C",
-      "score": 2,
-      "major": false
-    },
-    {
-      "title": "给 衡阳市鸿源化工有限公司 的询盘",
-      "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNZ2RCUnZHUTd3dDdIZnB2UEhkTFFIMkxnbWlQMG1IQlNIUWFRX2VQc042Q05PTnlQU0d4aHlqTEdXRkx6NlVlWHB0RWROS2FKSUZNVUVCSWpWVTBvSFNkWjF6dUNYOVRlSTV3REREN3p4emxyWDhMeXRqSUJLOWduQkVtVVZRaFJFU2ozdzU1YncyZzM1TEE4dDlDeDN3R3pVNTREV3RFbFZjM1ZFdU9MU2FndGh0RElBbmdHZHM1azU0VlcyTXk2UHJmQXBTcmg4WFN1OXRjdXlmbUFOamdaX0l5UWlneFJTcHVjQ1FTZllMb3RzblhlZnFuM3gxTU43dkJ2Ny1qOU55eVpJOTBRVXBR?oc=5",
-      "source": "化工网",
-      "date": "2026-12-13T10:26:10.000Z",
-      "region": "cn",
-      "sid": "chemnet",
-      "type": "site",
-      "tier": "B",
-      "score": 1,
-      "major": false
-    },
-    {
-      "title": "国家防减救灾委办公室、应急管理部会商调度重点地区重点领域低温雨雪冰冻灾害防范应对工作",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBUUDVoaF92dDY3UXBTVV9rdFRPQVNhTUJtQzAwZWFacWNMMS0wZlNxdXFSQmRIeWN5WjQ5NFdNb0tQY2ExY0RPbTBQMDhYbW5qZ3VrMnJONGdFRExBSW84b1NHbFBDaDNmYTdNaw?oc=5",
+      "title": "1.3万件中央救灾物资运抵甘肃、宁夏地震灾区",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1Xek1WbW5qSlR2cjZsX2xMdkNyNm16QTZwOGM4Zm1CUnBSZGVyeWdocVk1ckJ3WTdsYVpYQ3ZZWDVvN3JjZzJZTXFteVNxcmV4R000Ty1la3BwQm81cnRoS2h5STI3WG1ZUzFBTXNYcmpzU28?oc=5",
       "source": "中华人民共和国应急管理部",
-      "date": "2026-12-13T10:18:00.000Z",
+      "date": "2026-12-14T13:58:00.000Z",
       "region": "cn",
       "sid": "mem",
       "type": "site",
@@ -317,64 +275,104 @@
       "major": false
     },
     {
-      "title": "塞尔维亚巴里奇军工厂爆炸 当局疏散全镇居民",
-      "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPYTBfSnlkbmxIU1lsakkwR2VQRThZQ0VLd3dOR1k3WDVHNXBmNHBVbmpqLWtVa01ldC0xdUhmaTJRcnFadFBreXVQREdMb1NNUnNERjRuWlBONmRBemtockJGX0dCUGVVeGRyZURpNFBxYnBSVFJhVmVNUVQ3NnNxd1ltc0JWUHd1NE1IUGlHS2p4cnlCeVlKcVp1U3RPd1owZHZ2WkxRLVN0MkNxUG8yUU9tVFR4c3RWSmR2WXlEZnR0VEFZQ2g5Y0NMbVRGQVRoM3dlMHlieFhzc2dNZVpaUXU2ckFraDRRU0wwOUxTaHp4bVRnS0dhaHB3d0JlSWdPMWYwc2RyWk5vWGVfanJqNjl4ZVNXQ0ltb0I0OWRMd9IBnwJBVV95cUxNR000Ql9INmtGY28xZ1k4cUpzNzdKbXZXNWJOdEFtVmQwdEx5UHlMbjRNQWpZSVhoSkZ6WjkweFlWb0xHVllobW5KMENHMXg1UG8wTmtkY1hoeFZqa3J4SGxNVDU2WW5hcHRHdDZaUERYbnJzTjRqTmpQVHVzVjBXM1FHUnhKN2c3cmo4em5ZR1pmdnJQMlZWNHZZcGZrZk1VbjlobGk2WHlpM3dPNkczWTZkRjI5NDVQZUJyRFNOYk1rTGxsNXhrWFRRZEVrWnI1cHRBLWJteVFCMUM4ZGRuLUE5RmpqZWZyZF9uNEVQc3BRcnB5UmdyN2hUQXZyYXpEaWpsN0toTGdfQXZQSEFobkJXSG5EeDQ0QUF4TUp5VQ?oc=5",
-      "source": "DW.com",
-      "date": "2026-12-13T09:26:11.000Z",
-      "region": "cn",
-      "sid": "q-cn-incident",
-      "type": "query",
-      "tier": "C",
-      "score": 3,
+      "title": "14 dead in devastating Serbian munitions factory explosion",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcjlxMFJ0X2FqT2tSbEF6Sk9HNzhkVjZmNGRkWGFKUmlGZGpZdGRrWGsyU3o3eHNOMjZjV3M2c0hWcGp2Vy0wLUxYRXk5LXVVNURmVlFMWGI1b1NQNHhxUnVxTWpaNUtrRG96NXNVQXhLUVpWOXE1amVCS1FWUFdNUTM5cGxvaWpCSFhXenowdzJqMTBEdDlOUWlHcU8yalBDM1hUNTdCbEcwa1R5SGlN?oc=5",
+      "source": "Chemistry World",
+      "date": "2026-12-14T13:41:15.000Z",
+      "region": "intl",
+      "sid": "chemworld",
+      "type": "site",
+      "tier": "B",
+      "score": 5,
       "major": true,
-      "link": "https://www.dw.com/zh/%E5%A1%9E%E5%B0%94%E7%BB%B4%E4%BA%9A%E7%82%B8%E8%8D%AF%E5%8E%82%E4%B8%A5%E9%87%8D%E7%88%86%E7%82%B8-%E8%87%B3%E5%B0%9111%E6%AD%BB-%E9%80%BE1700%E4%BA%BA%E4%BC%A4/a-80209004",
+      "link": "https://www.chemistryworld.com/news/14-dead-in-devastating-serbian-munitions-factory-explosion/4024683.article",
       "linkV": 2,
       "descV": 1,
-      "desc": "塞尔维亚首都贝尔格莱德西南约30公里的巴里奇镇一家炸药厂周六凌晨发生连环爆炸，迄今已证实至少13人死亡、1800多人受伤。有14名中国公民留院治疗。当局宣布紧急状态，疏散全镇居民，并宣布举行为期三天的全国哀悼。目前，爆炸原因仍在调查中，当局表示不排除蓄意破坏的可能性。",
-      "imgV": 2,
-      "img": "assets/feed-img/418324be905c0bf9.webp"
+      "imgV": 2
     },
     {
-      "title": "给 济南琳盛化工有限公司 的询盘",
-      "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPSVhkUndWNHdCekNrMjlfcGpPY3JXWHYwTFA2TjJCbXpobG80OE5kWlNQWTNfNnNBdVBGZlFDM3Q1el9vb0JybmtCdEZUbjNMS3JiNEFXLTN5VnU2ZVlqSDVlUkVadGp6dG92cS1XY3V0ZWc5ZUJIWnNHbkVvMzdjTXI4ejMzckhuOTIyMUVGYThZY2RmeWFJNm5uNVVCMzRmTXBJdXY4dEE0cDg4Vk1kN2ExRmFQYURQeFQ2bzJ3Z1Fycmt6SVdpRGVqZUl5U3laQlFaY3BoRVc4TkdlZVM1QWdWYU5nODdlRzlFWmJVZW9NYXNLTldyaU8zY21sSXBrVXd1S2ZWMER0QWViR0RaMjR3?oc=5",
-      "source": "化工网",
-      "date": "2026-12-13T08:12:46.000Z",
-      "region": "cn",
-      "sid": "chemnet",
-      "type": "site",
-      "tier": "B",
-      "score": 1,
-      "major": false
-    },
-    {
-      "title": "给 潍坊达康化工有限公司 的询盘",
-      "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNdmlNUmszdzBybm1NZE9ST19FZ0RHR1l3SHFHMkJNQ0todmJkQ0lUQmt6MVpVQ0JYQ3l5b0lLaExUZTRSUkgyV01KQXppTlg5T1BNVGs2UTBfWUNCdnNPN3doWXpUNExEalFSU1ZURTBpbHlPenFvUlBtdDh5ckVNWWZYU1ZBOW0ybDRpQkVIVDhiNU1VMGJud1BLbE9SRkVrOFVzMlB0c0dnT2twclM0bWY2QktqNkVCZm4yVDZGd1RoUHRtclJvSnhCMm9NWHNqX05XbnU3S1hPOGRIU3FvMnl4MWRHQWV1N29SaXRUSEdfTV90TlRraXlLcnlhRE1haXF1SVZzeDl3WkFUbmpseEFnYXdfeWllV2p1ZUhjZw?oc=5",
-      "source": "化工网",
-      "date": "2026-12-13T08:12:25.000Z",
-      "region": "cn",
-      "sid": "chemnet",
-      "type": "site",
-      "tier": "B",
-      "score": 1,
-      "major": false
-    },
-    {
-      "title": "塞尔维亚炸药厂连环爆炸致1800人死伤……俄罗斯破坏活动幕后说法升温",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1oWVBrNElyUWg5X2RUYXppQlZkLUpWR3Nta0gzWnVUa2s2Z2oxZVB6Ykh5NUc0VTBhb3FIOXB4V1luWUx1djE5aGUtdmhZZUk?oc=5",
-      "source": "매일경제",
-      "date": "2026-12-13T07:28:54.000Z",
-      "region": "cn",
-      "sid": "q-cn-incident",
+      "title": "Three injured in massive fire at chemical warehouse in Thailand",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTWxFcnBaSWdMU2l2UWVHdzhUbjFQR0U1YWRqMFdDQmxESFkybUZ3bHFtQUt1RmY3UFRscGxuOVB1Z09ic24zRF9FMzd2Mm5NMEtFeEZ6ci04RDQ0LTVUdTZvbDdVTUtIMGhnaEFoYnhPR1hhRms5dHk3dUE4Ql95a3NKT1diY3Zad2FVNGxSSHpLQdIBnwFBVV95cUxQRmpMeTB6TkhlVTgtYzQ4dnBTdjE1QnpOVzVCZHVMcGU4RjZMakxrYzlUYWxkdWZuNDRKZkhSdXBKWFk3cVd1SC1SS0huOW84RUFjMzZFX250Z2c0YU5iN0l5cTNfR3djSUc1SjFiSVNzNUxTNWF5Z2RkcUNOc2JqM2V6SWRCbnFGZUlvYmRFQkp1emR4RVJPRnNzMjJIVnc?oc=5",
+      "source": "The Pioneer",
+      "date": "2026-12-14T13:40:59.000Z",
+      "region": "asia",
+      "sid": "q-asia-incident",
       "type": "query",
       "tier": "C",
+      "score": 1,
+      "major": false
+    },
+    {
+      "title": "Platts clarifies CBAM cost inclusion in the UK hot-rolled coil assessment",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNN3hCRFNSZ1NLRGkwb002YWZaS3NkZ2xEYmZYS0ZCQzFSbTZOR2FtQUJqZl9wMl9PdDBrdXVwTVpLM1doNW94ZHc2OGdjd21jTk5tZVRCRmlwNERKc0FOdjRvT29HM29pN3lXWi15TFJNLThKVDhKOTczalB1eUZNY2RXSlpUSGpLWlA3Z0xDU3VfNVR2bTZtdFpuV1hmVFNFNDJxekg3cFQyQkZhbnVybGR4TlNRTUF6MW0wQ2JHelBDY2x1ZjFqZzRmQ3B4c20td1BHRlRoSHVkTVR2RUlJLWltRHBweUNOVVUwUzhVU3l6SHV1M1FlUG1RSQ?oc=5",
+      "source": "S&P Global",
+      "date": "2026-12-14T12:31:58.000Z",
+      "region": "intl",
+      "sid": "spglobal",
+      "type": "site",
+      "tier": "B",
+      "score": 1,
+      "major": false
+    },
+    {
+      "title": "Methanol Supply Disruptions, Pricing & Low-Carbon Demand",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNXc5N25ncVVfT3FMUGxiOHBwNmdhdTZrSXJGZi1WMHBqX2ZlNjdQbzZMaFVLM09vd1JqWlJRZUJHNmRFTXJia3JJS0owZE9qY2pnY05LbDA5ZkZKcl9KeVNMYzhMMERhZ0xaSW9pa3ZhbWNnUXl3enZnb1lpNnI2TE5UalB1bHJKMGh4QzJuN3ZEYWJ3RnFGZTc1RWpfR3JnNVctSkM3N181LU9EUVlNUTB3?oc=5",
+      "source": "Argus Media",
+      "date": "2026-12-14T12:07:55.000Z",
+      "region": "intl",
+      "sid": "argus",
+      "type": "site",
+      "tier": "B",
+      "score": 1,
+      "major": false
+    },
+    {
+      "title": "[央视]新闻联播｜刘国中赶赴甘肃、宁夏指导抗震救灾工作",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE45TEQ4WjBGQ1BlSFZHZEtjM0lwZTg4MWFBNzJfbUxwVFV6akZKcFZ1cnhDaS03M0YwcjM3eGFlcm5nVVR6Y2hlU0hvMFk0c0RjUXBDMEdTNGE1Y2dIYkwtMnY1ME9yYWxKM01yNw?oc=5",
+      "source": "中华人民共和国应急管理部",
+      "date": "2026-12-14T11:58:00.000Z",
+      "region": "cn",
+      "sid": "mem",
+      "type": "site",
+      "tier": "A",
       "score": 2,
       "major": false
     },
     {
-      "title": "- Chemical & Engineering News",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNa0NpNmRTUU1HcjlDcS11MmlzZjJvQ2RUVUpMYkpXaXd4TW5NMk9nSlhCZlJZZmxJXzRmTDB0c0dnVFZKZUNyVl9QVkpEOTZ1OEduYmJIU0YwUlpYZzdYMjNOSUZ1NXVKVFhPQkY2ZnRmVU5uYkx3MmhKRFNHcnlhZWhKaFRrbDVHSmJZUFFrcUVhWGV0bERTWUVMQTNnSlQ0LWFhUTZaNTFkdDRmUDJF?oc=5",
+      "title": "In Voronezh, drones attacked chemical plant, causing massive fire at facility",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaktOUm1CeGZmb1VsRzJGSDRiQkNHLUJESWJnMy1kdDJPUTFTWUxTY0hKaTlkMzFWa3Z6bEttYU9mSkJlbHMxZzJZTjg1bkYyWlpMLXVoVHphR3BBMXNOcEk5Z2FCcHcwZGs0dGRNNVZPdUp4VExyby0tZUd4aThrM0NHelh4Sk9tZVhkNk5MWHN2OThmYkJOSmxvTmxQR2hPc0Y0MUx2NlBicURhSDZKaEhmUm0zU3oyYUV6eTFOLU8tZ9IBwgFBVV95cUxQaktOUm1CeGZmb1VsRzJGSDRiQkNHLUJESWJnMy1kdDJPUTFTWUxTY0hKaTlkMzFWa3Z6bEttYU9mSkJlbHMxZzJZTjg1bkYyWlpMLXVoVHphR3BBMXNOcEk5Z2FCcHcwZGs0dGRNNVZPdUp4VExyby0tZUd4aThrM0NHelh4Sk9tZVhkNk5MWHN2OThmYkJOSmxvTmxQR2hPc0Y0MUx2NlBicURhSDZKaEhmUm0zU3oyYUV6eTFOLU8tZw?oc=5",
+      "source": "Ukranews",
+      "date": "2026-12-14T11:53:26.000Z",
+      "region": "intl",
+      "sid": "q-intl-incident",
+      "type": "query",
+      "tier": "C",
+      "score": 1,
+      "major": false
+    },
+    {
+      "title": "Massive fire breaks out at chemical warehouse in Thailand, multiple explosions reported; 3 injured",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPZDlPY0pjSm5jNjJiZ1EtYmtacW8xeVhjQ1B3OHlyM0YybThmX25FbDVsQ3JPRTJZWEhHelg1aXNlS0tXaHB0b083VzBsdmFoUkY3dURKeUpMWEpmaW1RbU1jN0lDSTcyYm1tTVlMTkkxS3dtc0J1WXpVb1AteUVacHJBcUtKVjVHQVhFMGhHT0IxZEhUTTIzOFpBYzhCNXBVdU9vdlFCcmk1VEkxcUdRa2NvbHBVN3JDZ2s3YlRHeUFTb3NZd1c5V1k5MVZPNHg4UGF1bm5VME5EQUpwd3Btd3lCRU9heURj0gHuAUFVX3lxTE1VblJlVUR0eW51MjRkUWtEYWw1bkxfYlY1Qjl3S2JGb2xjXzMtT05tSF90WF9kMVRkWlJONHZSaDNVMWc2dkJYX1dmOXktTTd6TV91WXhkSExZNlRHdURVcVdkbndRZnZGMW9SVms4clkzT0VKaEFNVmVoR1l4dllEV2x3N25TOTlqVi1lXzVCNmhBNlJSN3B1bHJNaWRnRnhaMHV1eURfMW01MkdWd3AzM1JPTUI3Zk9CU2NWM25yemtCMHhHcUwtZmtsRWRrdmFqMGZ2MDZFb1EtTVJycFlnbEU1eHF2WU51WVZFSXc?oc=5",
+      "source": "Moneycontrol.com",
+      "date": "2026-12-14T10:38:07.000Z",
+      "region": "asia",
+      "sid": "q-asia-incident",
+      "type": "query",
+      "tier": "C",
+      "score": 3,
+      "major": true,
+      "link": "https://www.moneycontrol.com/world/massive-fire-breaks-out-at-chemical-warehouse-in-thailand-multiple-explosions-reported-3-injured-article-14103445.html",
+      "linkV": 2,
+      "descV": 1,
+      "desc": "A fire at a chemical warehouse in Thailand's Chachoengsao province triggered multiple explosions, injured three people and damaged two of the facility's three warehouses.",
+      "imgV": 2,
+      "img": "assets/feed-img/76120a8f9645cba0.webp"
+    },
+    {
+      "title": "Log In - C&EN - American Chemical Society",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFAxY25CQnhFQXNkNGtDSzVpcEZrWjRZOGFMOHQ5UFVhME84YnZ5OXdqMnlWWnczTnRycUZTSHo2LXdOR3pOb28wZDhB?oc=5",
       "source": "Chemical & Engineering News",
-      "date": "2026-12-13T06:58:50.000Z",
+      "date": "2026-12-14T10:33:39.000Z",
       "region": "intl",
       "sid": "cen",
       "type": "site",
@@ -383,10 +381,22 @@
       "major": false
     },
     {
-      "title": "支持河南、湖北、 湖南妥善做好低温雨雪冰冻救灾救助工作",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB4LUZaN1dZcmwyNUtDWGU2bV8xc1ZpZzNFemF3ajdHNzBIOVdRRml4VGs4SF91OF9NcTZIUUFVMm1aaVFBdEluazdyWXRoVWptTFNRdTVMdmoxenZ0VG9FaUNfZGtsU0R3TTFFX2dDdHdVTnM?oc=5",
+      "title": "BLOG: Oil market calm hides major risks under the surface",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQcUU5clo3ek1IRkQtNko0YUtHOHZIWGg4b3M0eHNXYzBDNzJ2RXNNZHV0bThRQ2F4ZUt6THJqSi1OV1BuQUdZbjdpVm1HaXYzUE5oaURONU5LQl9neWFoMW1MSkU1V19qN3AtY2Zxc1BydUZRWFpoZTBmRDVXVXdFZHpoNWI3bW5UWlI0UmFIaC1pSkNsMjJRV2JFVFl2QnZRblJYZ0RhaVRGcWp6cEFYRy1ZaFFocEFCZ0VVYw?oc=5",
+      "source": "ICIS",
+      "date": "2026-12-14T10:28:30.000Z",
+      "region": "intl",
+      "sid": "icis",
+      "type": "site",
+      "tier": "B",
+      "score": 1,
+      "major": false
+    },
+    {
+      "title": "应急管理部调派中央企业工程救援力量驰援甘肃会宁地震抢险救援",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0tclhqUWcwZVZiVGxxYTdUa0M4ZHhFM1lQM0s4Njc3b19MVEhrWmpaaVpPOTU5NkhnMHp5YURmM1JjMWVremlsdEVwWm0wOVUyeUNKSDN0RDdzOE43NEtleHpPV1BWZEE4VGszcXFvN2dxeXc?oc=5",
       "source": "中华人民共和国应急管理部",
-      "date": "2026-12-13T06:20:00.000Z",
+      "date": "2026-12-14T10:06:00.000Z",
       "region": "cn",
       "sid": "mem",
       "type": "site",
@@ -395,27 +405,15 @@
       "major": false
     },
     {
-      "title": "郑州银钺化工有限公司",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9CVGh0c1NKbzFwblZrLU9mS0dNNW5wNmdnVUExN3B6RDRxeDVRX3JUaUFzQ1hzQWxxTjhsdGdsOVhfdHhGX19JSnluSU1NT3V5aVdDZHUyY3V1VVBhVGx1QjFTTFZ5ZXRNQTRN?oc=5",
-      "source": "ChemNet",
-      "date": "2026-12-13T06:11:37.000Z",
+      "title": "视频 | 泰国一化工厂大火 滚滚浓烟冲天际 - 国际 - 即时国际",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB4T0dkU0g2V1g3eERQWUlrVWJFMDBGM0ZvNE5BRjdZendNd2RmckhmRk5vRjNXbjRnN3NvbHZ0V3FsY0o1M04ybmJvSlJuLVg4b2pocDg5M0c2ZHNnWVdXQXBQSjdMVUowaC1aYXU2bw?oc=5",
+      "source": "Sin Chew Daily",
+      "date": "2026-12-14T09:55:00.000Z",
       "region": "cn",
-      "sid": "chemnet",
-      "type": "site",
-      "tier": "B",
-      "score": 1,
-      "major": false
-    },
-    {
-      "title": "Director, Chemicals Consulting – Americas in Houston, Texas",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5TWnpXRHFaS05mUEhNaTRDR1JjRm9Obk40QWRJcWhwM1pvcXBlZFdZLVdlZHl0SkJKdG1yVEZaUEl1ZGpWckFSS0JXWHpKNFhoOFRTLWpMMFo1QzdXXzRFbA?oc=5",
-      "source": "S&P Global",
-      "date": "2026-12-13T05:37:44.000Z",
-      "region": "intl",
-      "sid": "spglobal",
-      "type": "site",
-      "tier": "B",
-      "score": 1,
+      "sid": "q-cn-incident",
+      "type": "query",
+      "tier": "C",
+      "score": 0,
       "major": false
     }
   ]
