@@ -12,18 +12,18 @@
     "replays": "success",
     "discovery": "success"
   },
-  "startedAt": "2026-12-15T19:36:37Z",
-  "finishedAt": "2026-12-15T19:37:00.176Z",
+  "startedAt": "2026-12-16T11:46:16Z",
+  "finishedAt": "2026-12-16T11:46:32.917Z",
   "trigger": "schedule",
-  "runId": "49629269294",
-  "runUrl": "https://github.com/necrobiosis/chemical/actions/runs/49629269294",
-  "codeSha": "3f1fa004bdd37d4ddeb18a762ca5a62d5d3dadf8",
+  "runId": "49789104772",
+  "runUrl": "https://github.com/necrobiosis/chemical/actions/runs/49789104772",
+  "codeSha": "675f35fd1e22f938869b3f37ad2732850534c57a",
   "news": {
-    "updated": "2026-12-15T19:36:54.977Z",
+    "updated": "2026-12-16T11:46:28.604Z",
     "count": 240,
-    "major": 45,
-    "sourcesOk": 37,
-    "sourcesError": 0,
+    "major": 50,
+    "sourcesOk": 35,
+    "sourcesError": 2,
     "sourcesUnconfigured": 28
   },
   "events": {
@@ -183,7 +183,7 @@
       "access": "免费公开回放；无需付费会员",
       "url": "https://www.icheme.org/knowledge-networks/knowledge-resources/safety-centre/webinars/the-danger-zone/",
       "sourceUrl": "https://www.icheme.org/knowledge-networks/knowledge-resources/safety-centre/webinars/",
-      "checkedAt": "2026-12-15"
+      "checkedAt": "2026-12-16"
     },
     {
       "id": "icheme-what-could-have-gone-right-case-study-on-longford",
@@ -198,7 +198,7 @@
       "access": "免费公开回放；无需付费会员",
       "url": "https://www.icheme.org/knowledge-networks/knowledge-resources/safety-centre/webinars/what-could-have-gone-right-case-study-on-longford/",
       "sourceUrl": "https://www.icheme.org/knowledge-networks/knowledge-resources/safety-centre/webinars/",
-      "checkedAt": "2026-12-15"
+      "checkedAt": "2026-12-16"
     },
     {
       "id": "icheme-risk-based-process-safety-rbps-leadership-and-culture-2",
@@ -213,7 +213,7 @@
       "access": "免费公开回放；无需付费会员",
       "url": "https://www.icheme.org/knowledge-networks/knowledge-resources/safety-centre/webinars/risk-based-process-safety-rbps-leadership-and-culture-2/",
       "sourceUrl": "https://www.icheme.org/knowledge-networks/knowledge-resources/safety-centre/webinars/",
-      "checkedAt": "2026-12-15"
+      "checkedAt": "2026-12-16"
     },
     {
       "id": "icheme-sharing-singapore-s-safety-case-insights",
@@ -228,7 +228,7 @@
       "access": "免费公开回放；无需付费会员",
       "url": "https://www.icheme.org/knowledge-networks/knowledge-resources/safety-centre/webinars/sharing-singapore-s-safety-case-insights/",
       "sourceUrl": "https://www.icheme.org/knowledge-networks/knowledge-resources/safety-centre/webinars/",
-      "checkedAt": "2026-12-15"
+      "checkedAt": "2026-12-16"
     },
     {
       "id": "icheme-the-risk-existed-before-the-label-a-process-safety-lens-across-mining-and-refining",
@@ -243,7 +243,7 @@
       "access": "免费公开回放；无需付费会员",
       "url": "https://www.icheme.org/knowledge-networks/knowledge-resources/safety-centre/webinars/the-risk-existed-before-the-label-a-process-safety-lens-across-mining-and-refining/",
       "sourceUrl": "https://www.icheme.org/knowledge-networks/knowledge-resources/safety-centre/webinars/",
-      "checkedAt": "2026-12-15"
+      "checkedAt": "2026-12-16"
     },
     {
       "id": "icheme-how-cybersecurity-threats-influence-control-systems-and-process-safety",
@@ -258,27 +258,117 @@
       "access": "免费公开回放；无需付费会员",
       "url": "https://www.icheme.org/knowledge-networks/knowledge-resources/safety-centre/webinars/how-cybersecurity-threats-influence-control-systems-and-process-safety/",
       "sourceUrl": "https://www.icheme.org/knowledge-networks/knowledge-resources/safety-centre/webinars/",
-      "checkedAt": "2026-12-15"
+      "checkedAt": "2026-12-16"
     }
   ],
   "latestNews": [
     {
-      "title": "ExxonMobil submits plans to demolish Fife ethylene plant in Scotland",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSUc5Smtmdlp4eW1ZaXQ3ejVzQnd6UWdvVG5pWFljakFpNS1UVUlzaDZyX2NSZHZCTDRWRjJlT0VDcFZ5d2hZTlVUWnhaakR3bkx0WEZTYjFTaVRMZm5ESjUtMXE2VERNY1N2ZEtkUlJXSTZ6Y3hnTXJvb25UY094cDFfQjlYLWFmQWwybnFrUml2dmJ3UGJvbXcwaTZTamY5dTNfN2pHQ1FGbjEzSks2WTVyQnpTSmYwYWRONQ?oc=5",
-      "source": "Hydrocarbon Processing",
-      "date": "2026-12-15T19:04:17.000Z",
+      "title": "国家防减救灾委办公室、应急管理部会同国家粮食和",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5Rdlp5X2U2YzRkQ3ZTeHJfTXNMVFMweVIyS2lPRWVWZGVKTGp5QVpYbzdVOXpuMzVNY01NTHhWWG1Iazd6Qjg5M1hWbVFIdDZNZmNyTUg5Q2szbUI5R3prX2pzWkRodGpDQ0U3N3ZLS1NRYm8?oc=5",
+      "source": "中华人民共和国应急管理部",
+      "date": "2026-12-16T11:01:00.000Z",
+      "region": "cn",
+      "sid": "mem",
+      "type": "site",
+      "tier": "A",
+      "score": 2,
+      "major": false
+    },
+    {
+      "title": "Oil rebounds slightly but remains near four-month lows",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRzFmcW5ReEdUZGVLa0lmQ2M3VkdBNVNMbWRFbElVdU5kSVlJODcwbjdEUElyWm9QT3FkUktsQ0JGUXl1UTVfaGdtVEY1Z3JfbXVhVm9lQWhTVTVGdm9zYlFLUjJuWjRGRTBUQllzSEFUbm5fN0hMNHk1cmRtX1dnNVdyX1QzYUw3UW11elRILUkxS3hlX21V?oc=5",
+      "source": "Reuters",
+      "date": "2026-12-16T10:50:58.000Z",
       "region": "intl",
-      "sid": "hp",
+      "sid": "reuters",
       "type": "site",
       "tier": "B",
       "score": 1,
+      "major": false
+    },
+    {
+      "title": "习近平就塞尔维亚军工厂爆炸事故向塞代总统致慰问电",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9uMUFoNVNySFJvQzNoZWEtU2tvbUlkamxpMzNIQ3VzdUpLcklnNENWc0NPTmpDWml3T3ZrMzEwQkd6NEFGZTVKajkwLV90aFJ5dEhNcGkyLXdEUm1WQm1zUnJObEZvUE1qVUd3?oc=5",
+      "source": "联合早报",
+      "date": "2026-12-16T10:46:27.000Z",
+      "region": "cn",
+      "sid": "q-cn-incident",
+      "type": "query",
+      "tier": "C",
+      "score": 3,
+      "major": true,
+      "link": "https://www.zaobao.com.sg/news/china/story20261216-10164443",
+      "linkV": 2,
+      "descV": 1,
+      "desc": "中国国家主席习近平就塞尔维亚爆炸事故，向塞尔维亚代总统丘皮奇致慰问电。",
+      "imgV": 2,
+      "img": "assets/feed-img/61908a1de9009938.webp"
+    },
+    {
+      "title": "抗震救灾系列海报",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1SS21fWnNSWkNWcHYwV0NMVWIxV2RWZnBsTFZ6SUwxQnZJQ2toNllsMzQzaU52RVpxeGZYWTZpdHQxQ2VFQThLSmZWVXNkUlJIc2ZFakUtdmJvaEFmQnEtbHM1QUQ0Zk55LUNMVGhZNGRHeEU?oc=5",
+      "source": "中华人民共和国应急管理部",
+      "date": "2026-12-16T10:35:00.000Z",
+      "region": "cn",
+      "sid": "mem",
+      "type": "site",
+      "tier": "A",
+      "score": 2,
+      "major": false
+    },
+    {
+      "title": "15 Injured in Major Boiler Explosion at Chemical Factory in Ranipet",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNc0Y0VU9FTFMxY1c4R2NtVk1aUDE5R1czOEZCQ2xDbkRibU9nbFUxanpqQm92QTB2N1lieXFJQ3cxMG9MTlhLQVg4TjBHWWRLZ2NrRkN2YUJwOGNyd1c1eFBhbTkwSnkzSHhNR1Uzb1c5MXdJLVJRTHRhYjhCcjdWc0V6S0haajc2YU5KcTlpNnpFREVGbjdpMWQyaW5QOHM0eU50NEZ1SFlsYVMtWDE1Y09PcEJNeFZDcGtZaENxNEhGU1Rh0gHKAUFVX3lxTE9PdksyVVZkOEIzT1lXdGo4ZXFUNFZZZUtPc09jcUV3UjZFTXZyNVk2SGhmSWpBMVRMNUU3T09YQ3EwZlhabGwxTWJkRFFTR1FkS1ZxZndLREQ5bjRCS29rS0dMaEFFNDVQRl84b2R1cWk2U2M1T0ZQbk1mSmwyNGMzV2ozb1JaOXNPV1lBM1Nyckx6ZFh6TVNYUGxMdzR5Q2xCM3ZaNkI3bDc0dWwxOVNoRUpjZDhtcUVhU0R6WTllUG5jVjJLVjdhOVE?oc=5",
+      "source": "Asianet Newsable",
+      "date": "2026-12-16T09:00:02.000Z",
+      "region": "asia",
+      "sid": "q-asia-incident",
+      "type": "query",
+      "tier": "C",
+      "score": 2,
+      "major": false
+    },
+    {
+      "title": "Christmas, New Year's Day publishing schedules for Singapore, Penang agriculture, fertilizers",
+      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNdHhzMVF3QW5lalFEOHJDTHhrSjB1MjlpUnAwSmpxYm5XcmxKbTdFSTQwdzRRcHZKTlBodG5rOUZIQWVlQlcyQ19FZTFOS3RjRXJ3WWs4Z1QxUmRhXy1lVmJBYTdOdjFVeHRmeS1mVnFWc0wyQ1FpSU0wdUJJUUxQOHlLeGVUb251LUZjNWpJVXhDOFk2LVA5OUVPRnpOUFBWU09jZWJYOFlORXBJdEl4YzBtVmlNS25RZ1pDajlEaGdEUFd1RTVoanF5WTh4ZG9PbTR3YS1BajFPaDd0dW96X1dpU0w4Y1FoY1RodUQySXJ1VHFkeWxfM2ZWTXFsek5jRk14a3VkRE1PN3RNMUdyLQ?oc=5",
+      "source": "S&P Global",
+      "date": "2026-12-16T08:05:14.000Z",
+      "region": "asia",
+      "sid": "spglobal",
+      "type": "site",
+      "tier": "B",
+      "score": 1,
+      "major": false
+    },
+    {
+      "title": "Platts amends calculation for global LNG arbitrage matrix Dec. 16",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPS1JINXJXcUtxb181Qm9IUXpIelhWdDIzZkZTZ0hQczVfR0s5UWVkODBoS1NzOWJvckhPWVpPS0lJOVlSTS1XY3RpRUVBTU82Rk1GRWtKTTFmdkdMWmhpeHk1aVJRUVMycVlQdGRiN2dVZDludXd4X28ya091VXVrcXJBcjFWcFpPQ1VOWkx0cEVIX29nZnRBbkgzaUtOTTZjeDlOOFpmLVN1SHdJVURfZFNPN1lKbWJlNWZzdC1wLXBpamVuSFNuS3lNTEp1U0NSeGxSMUxzNmVYQ0FwVFQ2ODZXY2Y4MldQZnlXYXluSQ?oc=5",
+      "source": "S&P Global",
+      "date": "2026-12-16T08:05:14.000Z",
+      "region": "intl",
+      "sid": "spglobal",
+      "type": "site",
+      "tier": "B",
+      "score": 1,
+      "major": false
+    },
+    {
+      "title": "应急管理部公布一批“厂中厂”“园中园”严格执法典型案例",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5oNVJVNThpYlYyTmlVMmsxVVR0bUZhbThjTG1xZWNLS2o2YVFxcXpPY0FnQTBFajJhSk5qQ3hlRlh3Q00xQ0EtOF9iV0JYaExRQ0dvbERQdGM4cGxBblVBUHp6akVLVnB4dEV2SGJ6WTlJRlE?oc=5",
+      "source": "中华人民共和国应急管理部",
+      "date": "2026-12-16T07:25:00.000Z",
+      "region": "cn",
+      "sid": "mem",
+      "type": "site",
+      "tier": "A",
+      "score": 2,
       "major": false
     },
     {
       "title": "- Chemical & Engineering News",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOUV9xUkV6OWp4ZzhBV0x4RnRPZW5BaVBiZnlzMG5va0lmM3k3SUpKdW9Ba0xRT1p2RUh0VndWRDN4Q1lxYVBTSGhZSk5KSUdDOXAyMTFCUVZobjllNGliVFZhR3loNFhJZ203Vmh5bDJlblgyM0JBa2pfVURieGk2ZWZmTlQyZnR2bDFELWVrRVVhaXNtY2tydzJ6VExreWlxcWZZanJaeHRrc0RDSGJSeXlRQ0c0dUE?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUTBVUnFFN3QzZS1DVnhGV1JnaDBrUG9iYnJUS3hhNU00bFFDczdrUXQwa0tSMEhaOTBVdEdNREJxcExrbzAtanN0WHBoOElydTFsUzhmdnVlR0Z6Tl9aTk5pSkcySFhyQ1VkREZBdkYwV1lSQTRpTlA1Q1JlSVNubEFmRkZoTU9KRVZBTjY0LXdYXzNXUTBXX3o4cUhOekZ2RlY3bEVpeGJDZ3BvczRlSHZZbThSRGdLRlVRT3RydFVuMDRkeUpiUmRB?oc=5",
       "source": "Chemical & Engineering News",
-      "date": "2026-12-15T18:00:57.000Z",
+      "date": "2026-12-16T06:48:38.000Z",
       "region": "intl",
       "sid": "cen",
       "type": "site",
@@ -287,10 +377,10 @@
       "major": false
     },
     {
-      "title": "Kombucha’s chemical properties may reduce anxiety and depression in mice",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQd3F0UE54TXRYZGctV2xLWjk4NXNlYVR5ZWZvMmstZ0NNbm5POEhXbVFNVEo3TTJmWnpqN1NXRFM3U29yZ1Z2RDBIanVKdGRsUlpxYmFJUE5XS2RuMlJuNTdicTZERU1CeXNqYlVEUUw3VDFrNlMzbHQtWXlVTGV2SlgwNmx0Y0VPY2ZMalVLSm9PT0hmeW1qdkNCTzhCSmlzQThMNk4tcWJrVmNIZFJTcUJ3?oc=5",
+      "title": "PQ CORP - C&EN - American Chemical Society",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMldVVDMzalFZRTJtSnZUN1hHSlFkelZPbENIcDA5TTVfbVA5T1FCMzYwSnpLYzk2NHVQZkdQMDNXMEtkY1lrUlk3TG9JTndGaVJ1ejhQR1lGRzEwMzMxS2tTTXN3WUhuVS1BdjZMRmlicjRsa05JNUpyU1BzdW1rUV9NcWcwRFphdTRlbUsyR01GSjdUd3huVnQzVFc4UkJpVm5pWkV2a2tPWHkzRkE?oc=5",
       "source": "Chemical & Engineering News",
-      "date": "2026-12-15T17:51:39.000Z",
+      "date": "2026-12-16T06:20:37.000Z",
       "region": "intl",
       "sid": "cen",
       "type": "site",
@@ -299,108 +389,24 @@
       "major": false
     },
     {
-      "title": "ideaya biosciences - C&EN - American Chemical Society",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOTWRob19WS3E0a2N6bGlZcHJwYlRuRklzbHRPVDR3YWk1N0Fudm1iNGQxNURXS0QyelRwUkk3ei01ZGkyakFNdEVUSFloaEpXS290a2JRVndDQm9ZVndtWDZ6cHBMMEVXV19zZlhTUTdxY2dxU2dBQ25IR1FOLU80X2RON09WcUZDelNJeTh2WU10UVlGM3NrRHdWSUJiU21zUEd1TEVIZnB3VGJYUHdIZGR0Qzl0dGxWZGhMUw?oc=5",
-      "source": "Chemical & Engineering News",
-      "date": "2026-12-15T17:20:38.000Z",
+      "title": "Marathon Petroleum Completes $4.1 Billion Refinery Sale",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTlBmVF9Sc20ybVR4RDZBcVJ4QUVrMDllY1BGc3V3clZUMGdsc3pJVWxDLThMbVdtRDB0ZlR3LWZ2aWNodm5ZUFpNMTdjUDRCaUV3QjVJb0s4U2hxLW1iTlNxWk4temdtWWRHdnRCMmRGU3hzWHhWMmRmTUZlZ2wybzd5elQ1NWVyMXlseWstN24yd1lYVjFn?oc=5",
+      "source": "Gotrade",
+      "date": "2026-12-16T06:20:11.000Z",
       "region": "intl",
-      "sid": "cen",
-      "type": "site",
-      "tier": "B",
-      "score": 1,
-      "major": false
-    },
-    {
-      "title": "Neste celebrates 15 years of renewable fuels refining in Rotterdam",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQXFRLVFPTlk1bVVua0pURmFjemNzcWYydEhvdTZ2Q2NnSHM4YjNBdTQtaS03Wk1ZSE45ajFaNE5uc2Q5UjJVQU5mTzl2VnlrT041bUp3VGZENXJQdGNaVTRyV2VCWmpEX0g4YUZzUnlXTDBfNXM0aFUxREdLVTFCbWJQN2otb0QyVmRKdXMwRjR4cjRBLUZjeU5Xc2oxc0pJaWNxam1sUWl0aHpNaVFoZEIxNTNkT09YVmtEQQ?oc=5",
-      "source": "Hydrocarbon Processing",
-      "date": "2026-12-15T17:19:13.000Z",
-      "region": "intl",
-      "sid": "hp",
-      "type": "site",
-      "tier": "B",
-      "score": 1,
-      "major": false
-    },
-    {
-      "title": "glaxo smithkline - C&EN - American Chemical Society",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbDQwTjZoQTdqU2hjZGpIcFRaS2RCbzc2VmxkcUZUVzk1NnF1WjlMMHJ5ZmVHOEhiNjNyWkNPd01IUEVvWlBtV1pheTJ0M3dCN0pSVldIZTl2VFk4VDQyNHBtb0UyTll6dEpOM1haNGFwcXp5YWQ3TkRsU1NCVGVQN2JVUTk2MldrME9KMlk5enlhQkYxc1BYeEFGalVFZENOUEJzWHlPeGhnaktYeDNsVWp5LUlwVnpGdVE?oc=5",
-      "source": "Chemical & Engineering News",
-      "date": "2026-12-15T17:18:51.000Z",
-      "region": "intl",
-      "sid": "cen",
-      "type": "site",
-      "tier": "B",
-      "score": 1,
-      "major": false
-    },
-    {
-      "title": "Tanker carrying Russian diesel, redirected from U.S., to discharge in Brazil",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQd0VFZ3JtSjBWaFgwaVIwWkhSNWNOTEd5R24xXzl1bkdfcGNHUnh4dTZacUdiNVlNOEU1RUU5Ymp0a2I0cEZRZ2ZRRXVEVC10VFF6NnZsQ1pUX0F4ZzNfdWpIRGNhY1N3UDNFcV9iNkdjRjNzajFVclowWHRZQVhUcTJHc0tFMHJTZ085WDVzMDEwRkFFRC1EYkg3djBDVlJCTFY2TkN6ZXFkR2EzRVNxY3FYSms3SEFhSEVBcWFscGdlZw?oc=5",
-      "source": "Hydrocarbon Processing",
-      "date": "2026-12-15T17:04:43.000Z",
-      "region": "intl",
-      "sid": "hp",
-      "type": "site",
-      "tier": "B",
-      "score": 1,
-      "major": false
-    },
-    {
-      "title": "weimar univ - C&EN - American Chemical Society",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVGNKb3RaaFpEaG5fWEowT0ZCNGFzdFRkYlpIeFFidGJnejJuTHV5OHhhV3ozeUxlX3p1VFdoNXBkc0o5bDJWSnBlUVlSLWIxamlxc213UlpMUFlfMHM0azFpVjE2TlpWWmh1MEZ5T3JEd2tOLWkzdjEyRkJlZ0ZUSmhjaVIwSGVBaldONURvanBFTW9Hc2xja2o3TDNNRUVZQk9TdWlqelRfTUFiOHQzN1Zibw?oc=5",
-      "source": "Chemical & Engineering News",
-      "date": "2026-12-15T16:53:54.000Z",
-      "region": "intl",
-      "sid": "cen",
-      "type": "site",
-      "tier": "B",
-      "score": 1,
-      "major": false
-    },
-    {
-      "title": "Trump says U.S. working on deal to send oil to China",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQm9fWUhMNnp2a1ExdzZFMHZ6emJDUlRpUGVsM05YbVZzOGV6ZGVocFRqNGNlZ3FrSFE0UzMta1FSR3RaV2ZtdUVTTTRlRmhWVzMyV01OZGVoMC1vM3BzOHpiQ1NlRXhtd3JZY0NhWUs4d0FFWFdudUNkY19wTnVMYzJkY3diVkVvYVdnVWZvS0Z5Q0VWc2JMTXkta2tqS0FlTjNteQ?oc=5",
-      "source": "Hydrocarbon Processing",
-      "date": "2026-12-15T16:39:13.000Z",
-      "region": "cn",
-      "sid": "hp",
-      "type": "site",
-      "tier": "B",
-      "score": 1,
+      "sid": "q-intl-incident",
+      "type": "query",
+      "tier": "C",
+      "score": 0,
       "major": false
     },
     {
       "title": "unnatural products - C&EN - American Chemical Society",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQNzlEemJnZVdKVUxwMDJCeG9TOE14dk9jckZlSWVoR0R1WUJGdVRSUUFwY3ZYOUtwQTVOMUJRX05jT2I1TVlmMVp0N2xKb05YaEYzSC1TbmctYUVxN3I2MVNVd2d6TjZjRmZfb3lKWXl6bVpOc3pKT2ZGMjRXREZYNV9FUGdPeGZSSjVXZHZUTW85VjVvd1Fna191dWUzdUltQ1VqYXlLY05VS0VRaFBhdlhIR3lOSDVpTkQzQg?oc=5",
       "source": "Chemical & Engineering News",
-      "date": "2026-12-15T16:39:01.000Z",
+      "date": "2026-12-16T06:15:12.000Z",
       "region": "intl",
       "sid": "cen",
-      "type": "site",
-      "tier": "B",
-      "score": 1,
-      "major": false
-    },
-    {
-      "title": "svante - C&EN - American Chemical Society",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRmo4R2Yxd3BDbkVjREZsN3gtbjhzR1BvRmlHRENrQ0JaRUxzeVlWWTFKSEU1Mm5nV2FKWTMxc3A4QzhQcWoyNVdaSUtLbEhWd2l2alMxZndoY015MmhfaHctNVRaOFZzdFlMd0xranJEX1FSWDNLTDVPa09rajNxLUt1M2FmZHpuUnUyMnc1cDRCSkk3UG1vTjFsaXN3bjYtYndKR1dHYXUwTWhw?oc=5",
-      "source": "Chemical & Engineering News",
-      "date": "2026-12-15T16:36:36.000Z",
-      "region": "intl",
-      "sid": "cen",
-      "type": "site",
-      "tier": "B",
-      "score": 1,
-      "major": false
-    },
-    {
-      "title": "China's crude oil storage surged in November, but may ease",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxON1lZX01vb01mdlE4bEpSWTNrU3BPUnEtUW5TUXZ5aFUwdVlEc050Nmo4ZjZYRzB5YVhzTTFvanJTUkZRcW9YdE52SGhnMGlXZV9iZW9KbXV4TS1nTURxVk5YYVo4RDNrVzdEZTZYZ1kzdDU3YzlYUlFxYVBDR3h1WVd4ZjdDajZvZ3F4dWVZdGQ3TTQ3cUJ3QTVOSlM1amZnSWNxeW9GV1d6eWV3?oc=5",
-      "source": "Hydrocarbon Processing",
-      "date": "2026-12-15T16:34:13.000Z",
-      "region": "cn",
-      "sid": "hp",
       "type": "site",
       "tier": "B",
       "score": 1,
