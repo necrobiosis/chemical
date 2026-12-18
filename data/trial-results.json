@@ -12,16 +12,16 @@
     "replays": "success",
     "discovery": "success"
   },
-  "startedAt": "2026-12-17T05:59:13Z",
-  "finishedAt": "2026-12-17T05:59:36.449Z",
+  "startedAt": "2026-12-18T05:30:19Z",
+  "finishedAt": "2026-12-18T05:30:40.093Z",
   "trigger": "schedule",
-  "runId": "49988058440",
-  "runUrl": "https://github.com/necrobiosis/chemical/actions/runs/49988058440",
-  "codeSha": "d2cf20ad443e238909046dc5ad34f95ac4890344",
+  "runId": "50232693171",
+  "runUrl": "https://github.com/necrobiosis/chemical/actions/runs/50232693171",
+  "codeSha": "ce16ae9e808f96b0e641b47442e87112fdc60081",
   "news": {
-    "updated": "2026-12-17T05:59:31.682Z",
+    "updated": "2026-12-18T05:30:34.332Z",
     "count": 240,
-    "major": 53,
+    "major": 47,
     "sourcesOk": 37,
     "sourcesError": 0,
     "sourcesUnconfigured": 28
@@ -183,7 +183,7 @@
       "access": "免费公开回放；无需付费会员",
       "url": "https://www.icheme.org/knowledge-networks/knowledge-resources/safety-centre/webinars/the-danger-zone/",
       "sourceUrl": "https://www.icheme.org/knowledge-networks/knowledge-resources/safety-centre/webinars/",
-      "checkedAt": "2026-12-17"
+      "checkedAt": "2026-12-18"
     },
     {
       "id": "icheme-what-could-have-gone-right-case-study-on-longford",
@@ -198,7 +198,7 @@
       "access": "免费公开回放；无需付费会员",
       "url": "https://www.icheme.org/knowledge-networks/knowledge-resources/safety-centre/webinars/what-could-have-gone-right-case-study-on-longford/",
       "sourceUrl": "https://www.icheme.org/knowledge-networks/knowledge-resources/safety-centre/webinars/",
-      "checkedAt": "2026-12-17"
+      "checkedAt": "2026-12-18"
     },
     {
       "id": "icheme-risk-based-process-safety-rbps-leadership-and-culture-2",
@@ -213,7 +213,7 @@
       "access": "免费公开回放；无需付费会员",
       "url": "https://www.icheme.org/knowledge-networks/knowledge-resources/safety-centre/webinars/risk-based-process-safety-rbps-leadership-and-culture-2/",
       "sourceUrl": "https://www.icheme.org/knowledge-networks/knowledge-resources/safety-centre/webinars/",
-      "checkedAt": "2026-12-17"
+      "checkedAt": "2026-12-18"
     },
     {
       "id": "icheme-sharing-singapore-s-safety-case-insights",
@@ -228,7 +228,7 @@
       "access": "免费公开回放；无需付费会员",
       "url": "https://www.icheme.org/knowledge-networks/knowledge-resources/safety-centre/webinars/sharing-singapore-s-safety-case-insights/",
       "sourceUrl": "https://www.icheme.org/knowledge-networks/knowledge-resources/safety-centre/webinars/",
-      "checkedAt": "2026-12-17"
+      "checkedAt": "2026-12-18"
     },
     {
       "id": "icheme-the-risk-existed-before-the-label-a-process-safety-lens-across-mining-and-refining",
@@ -243,7 +243,7 @@
       "access": "免费公开回放；无需付费会员",
       "url": "https://www.icheme.org/knowledge-networks/knowledge-resources/safety-centre/webinars/the-risk-existed-before-the-label-a-process-safety-lens-across-mining-and-refining/",
       "sourceUrl": "https://www.icheme.org/knowledge-networks/knowledge-resources/safety-centre/webinars/",
-      "checkedAt": "2026-12-17"
+      "checkedAt": "2026-12-18"
     },
     {
       "id": "icheme-how-cybersecurity-threats-influence-control-systems-and-process-safety",
@@ -258,15 +258,15 @@
       "access": "免费公开回放；无需付费会员",
       "url": "https://www.icheme.org/knowledge-networks/knowledge-resources/safety-centre/webinars/how-cybersecurity-threats-influence-control-systems-and-process-safety/",
       "sourceUrl": "https://www.icheme.org/knowledge-networks/knowledge-resources/safety-centre/webinars/",
-      "checkedAt": "2026-12-17"
+      "checkedAt": "2026-12-18"
     }
   ],
   "latestNews": [
     {
-      "title": "Singapore petrochemical exports extend rebound; jump 29% in Nov",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNN0h4R0Y1QVVtWUM3dlFIY0s0dUJmSlAwSlZaRlNuR0E0M0RoRURvby1SUklnOF9PNmJSbjAzUm5VM2Q1Z2xQbGNld3k2RmkwTktyNkx2djVfWWl6NllxNEhqUEhBR095eUY1cXlRaTZMMmcwUnNrVk5RWkhLSkNxVUcxbFdscDlvTGxoOE9rai1NWXVLV0NEcGZTcFhHU2w3SzBDc1hpVWh0SGh2bk1TNkg3UHZ3X0ZSUTNMbVA1aXhvMUU?oc=5",
+      "title": "S Korea's SK Innovation to sell 50% of Incheon Petrochem for $680 million",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNU2ZwYkNFVHhGZWJnVnR3Y01LR2VIZFhFTUx1WFdRYk4xTlRORE0tdVNGUUE1WW5KNGxQMWQydFV2eThnQmZGbHZZS3p6dThhQ053WWlhcEQyYUtqY0hwNUpuYzdfVWg4MnpFZ1NwYm5mZFdBSG5VcU4zdDVqRmtVeWpEZ2RUODM0a0w1Q1R0VFZTVU5UdjJnMVpheHRfTElRRWhwY3FfX3duMHZMdU1GaUU4UDNpamtrd3ZlOWRGNDd0NHFlTEI5NnVqOUFpMEo2?oc=5",
       "source": "ICIS",
-      "date": "2026-12-17T04:48:46.000Z",
+      "date": "2026-12-18T03:58:37.000Z",
       "region": "asia",
       "sid": "icis",
       "type": "site",
@@ -275,22 +275,10 @@
       "major": false
     },
     {
-      "title": "DW News. . Thick black smoke billowed from a petrochemical plant east of Houston, Texas, prompting school closures and a shelter-in-place order. No injuries have been reported, according to local media. #dwnews #houston",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPbmIyeUVRSE9OQ1p6UFE3T3pYZThsdWgxaURJV3NCU05oRng0SFRNSFJfZ2VVclNQQ0FFTVRtLUVfNC12NjRJdGZqck14bFpRaU1nTDJYZGZWYUVfTXF6V2lkZzJQNFlwQlB5WVAwVHdMNWN0UVc5eVJuUDFEYVZ1SXljdFMxc2YxVGlESjJlblhRMUlFbXNvczYwWUlTZ09ocGZzSlBseHgxSW5PSU5vT3dFMVYydmlQWl8xMFFaLU1McGlXdm1uNWFIOFA4MEJkWUgtS2tSRzVEc3cwMEk0ak13?oc=5",
-      "source": "Facebook",
-      "date": "2026-12-17T04:15:09.000Z",
-      "region": "intl",
-      "sid": "q-intl-incident",
-      "type": "query",
-      "tier": "C",
-      "score": 1,
-      "major": false
-    },
-    {
       "title": "- Chemical & Engineering News",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOeGhRSjJhd3RneFNmdEVTWHBad3dkbmE0aHdGdVl4aWJnLVFab2dWWUlXd3hKMXNkYUhJVTAtc0MwMFFEN3BXMGtTbFVZb2JxdXNMVkNGT1ctSGRfLWdDdXZqZUYtbDJJZHFSREJhSjEtNDI1RFc3VTV0SmtydWc3SzA4WnpCcXRoU1dfYUM5RmZWcmdnRks4bmV2clZOTk5VQzg1ajd0Z0JPN2JzZl8zVi1LX2hFNm9TbmNzYWJiVXRFSXZ2?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMDBWYXhkc2lxSFNiUlZsT1RQMXJuY1lib3hzSXlJVm9MUV9WT2pMYlFFN3JlNWtLcHRVSU1HQjM0Y3AtY3VLTURQWkNDSUxtNzg2NTd5OXZPcGhZT1IxZXhIclI3Tnk3QTRxMUUxNVdsRG1mc3FxVWx1RmF6SjJGSUlzY1lpQzJCTVE2UXY3QzhrWHlYekx6dkRYS3NSUk1DSUpRYThoeTBqbWN4NllYV08yWWc?oc=5",
       "source": "Chemical & Engineering News",
-      "date": "2026-12-17T04:10:18.000Z",
+      "date": "2026-12-18T03:28:41.000Z",
       "region": "intl",
       "sid": "cen",
       "type": "site",
@@ -299,94 +287,22 @@
       "major": false
     },
     {
-      "title": "unnatural products - C&EN - American Chemical Society",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQNzlEemJnZVdKVUxwMDJCeG9TOE14dk9jckZlSWVoR0R1WUJGdVRSUUFwY3ZYOUtwQTVOMUJRX05jT2I1TVlmMVp0N2xKb05YaEYzSC1TbmctYUVxN3I2MVNVd2d6TjZjRmZfb3lKWXl6bVpOc3pKT2ZGMjRXREZYNV9FUGdPeGZSSjVXZHZUTW85VjVvd1Fna191dWUzdUltQ1VqYXlLY05VS0VRaFBhdlhIR3lOSDVpTkQzQg?oc=5",
+      "title": "jnana therapeutics - C&EN - American Chemical Society",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZjQ1blE3NXRaTXkxdUZuVDd2MThJSWtrMVJmVTlvSTJIaEVORk9fTTlHcWJvWlFtR1Q4SFAwdTQ5Rnd6T3N4dUluSERid1BuejhTeDdPelF6Q3N0TmVYc0o4MjBZcmh2elplUF83eWxCZ0kxLXNFT2RSa1AzRnFVN3JyVl9iOERDVTBGV2ZGc2R6SUZTbnRMOXBNdTFsOHE1MmlXQVVINGFhaThmTlF6cmtEcTFQRkQ3TjBVQg?oc=5",
       "source": "Chemical & Engineering News",
-      "date": "2026-12-17T04:00:21.000Z",
+      "date": "2026-12-18T03:15:39.000Z",
       "region": "intl",
       "sid": "cen",
       "type": "site",
       "tier": "B",
       "score": 1,
       "major": false
-    },
-    {
-      "title": "Oil prices extend gains as Middle East tanker attacks fan supply concerns",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNY3o5cV9hVjR0TVo2UVV0R0dmejV2aTREVzhIU1VyRmthVHFka0dDT2Zza0R6NGNsd3drWG40ZjgybnJFZnZyWDMzZ0l6bTRhYU0teEY4a1RCbkY1OUs2SWlzTEJIMkUzcmYyaVExd2Rkc2lRS09TcS1EMEs4MVY0VzFNMW03OXlmcEUwSTZQaGI4VHpNXzNTZ2tTdk9ocUdldVpOdlJzVVlBTklPX2N4TDd4VXJZV3Zk?oc=5",
-      "source": "Reuters",
-      "date": "2026-12-17T03:56:50.000Z",
-      "region": "intl",
-      "sid": "reuters",
-      "type": "site",
-      "tier": "B",
-      "score": 1,
-      "major": false
-    },
-    {
-      "title": "Fire hits Texas petrochemical plant, no injuries reported",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMlZjSFlHeWd3THQ0RGRmOEZHQmQzcWY1elNtbWtOLVo4aUsyZ1doczlHMDFFYWwwa1gwQTVsM0xsVHUzLWVLSzd2RFVUSnZoLTducGktUnYwYzdLUm51UnlPM1RsT0pQbExCSnJ2VHNJNTBaYWxGZXBGT1V4MWdIaDJnRDlGekZPaE90Qms0cUwyc3FSajFwTEdncnh3SG83V091OHY1c23SAbsBQVVfeXFMT0lRNWdUcHM3aV9BQV9xQXY5djBmSlZtenBSM1lXaGJyUk1sV3hZZTFFUUttSDVkMWtmQzdIMkp3TzR3Z0dNVW16WEF3d05hQjVfM3N6dzVDOUJhYWxJS1h6dXlBZkN6dXU1MWNWaC1INUM0UFEyNW11bzJtQjlQQ0dtQWVOYTk0TVlVelF6UFluSFFoQ1h5b1plNWNLb2pEWEpJQUtFQlVzQkRWOTlEVmhXLTlkNmNaa3pscw?oc=5",
-      "source": "Gulf News",
-      "date": "2026-12-17T03:43:02.000Z",
-      "region": "intl",
-      "sid": "q-intl-incident",
-      "type": "query",
-      "tier": "C",
-      "score": 1,
-      "major": false
-    },
-    {
-      "title": "BREAKING: Texas Jolted By Explosions & Fire At Chemical Plant; Black Smoke Visible Over 48 Km Away",
-      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPbVgtcXM2a3BmYzU2a3lRVEJ3dWJlRE9zRjJ4YmpIQkM5WWNlRmxBT3hKeTZNWHlsYWVObUxhbHVEdlB6akdGSTlINnZnUnJYQ2E3ajB3UnR4MmYyUGV6OFcxcXFMS08tYllEcWlLbTFpbHNxYXRIU2p5ZTBsbHk4T3dPQXBhbU1SZnR0UERiUVF0TkhSSzd1dGZWZDh0ZjFSLVFqaVJqZ1RBWG9CS2FYdXZiOWJoTjhPNjdZNXpHUElSTm9JQ0owallTbUV3Y29TaWhuUzIxeFR3aklzN1NuT1Z6LWFVd1BtVnQ0dndtbGpUdzdjZFVOS0xqRXlsWFlxMFFzWTRB0gGLAkFVX3lxTE11bjJJdDVYRGt2LUpQdGE4WGN5Q3NMR0tKV2tKdnE0NHp5YkNIQXNBaVFNMkUtMnk3QWVHUnNPWkVsdEhTdWJLV05VaDhUNkU1emlNOHIxOHpGMHNrYUV2d1VjSFVsTGFiYkhRZ09rcEZZeGhHc296OVZ3OTJ3M3FWX0E0ZzhEeE5MZmYybFRxTmRoUm43Vnhvbm00dGNnV1BTWElpenQ0a0c0MVFrS2RwMGYwLVVJcjhOYkRSM0NnMm5aS0U3QklDYl9fRy1YUEY2VFdIVzNQZGR1QWdEN3ZtR3BtRnI2MW9BQ0d1UkR3a2tabjRDaHZFVzhLX09aTzZwOVZYRjZYQ3dJWQ?oc=5",
-      "source": "The Times of India",
-      "date": "2026-12-17T03:36:02.000Z",
-      "region": "asia",
-      "sid": "q-asia-incident",
-      "type": "query",
-      "tier": "C",
-      "score": 3,
-      "major": true,
-      "link": "https://timesofindia.indiatimes.com/videos/international/breaking-texas-jolted-by-explosions-fire-at-chemical-plant-black-smoke-visible-over-48-km-away/videoshow/136808362.cms",
-      "linkV": 2,
-      "descV": 1,
-      "desc": "<p>A massive fire sent towering flames and thick black smoke over LyondellBasell’s Channelview petrochemical complex near Houston, prompting a major emergency response and shelter-in-place precautions for nearby communities. The Harris County Sheriff’s Office initially responded to reports of an explosion, while witnesses told local media they heard multiple blasts. LyondellBasell has described th",
-      "imgV": 2,
-      "img": "assets/feed-img/d46f64e44c736804.webp"
-    },
-    {
-      "title": "univ of miami - C&EN - American Chemical Society",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNMEZpUVBKUzZRNG9KMUtRZkp2Wi1rcWxraXNxWWdBVkQ3V2RCR1p0alZ5ZWo3NXdKMTl0b0ltNmVVV05mYzhPM2RCVnRvZmllSXc5OTJzdG5EaHQxenNDd0VhWGZRTlJ3MUZxbWJsUi1zOGN5U0FaLTU3azZ3VEZNWnlDT0EzT0NfT2hSN3JUTGtoZEhaeEt1RmUyTHRKZTF0VEIwazJWS1FBajAzNnlwVDRPcmlLWVFkYV9J?oc=5",
-      "source": "Chemical & Engineering News",
-      "date": "2026-12-17T03:32:29.000Z",
-      "region": "intl",
-      "sid": "cen",
-      "type": "site",
-      "tier": "B",
-      "score": 1,
-      "major": false
-    },
-    {
-      "title": "Explosion, Fire at TX Plant",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPbkRBSTVERURSQ2F5c1cyUUxiSnMwNk9QMTVRNXp6TGwwZmtLR2NtSTFvZ3M4VHpCT2RxWjZsNFhqUHpyakFkZUdIelRlTm0zU2ZfYUpYNHNSSE5aTm9oQWcyRmdUV2tmbW9hSnZUeHhhS1FhbWRGNUJuR2RkbW5KOEEyQ2xyRHR1YnVpZTRVMVY?oc=5",
-      "source": "Fire Engineering",
-      "date": "2026-12-17T03:16:52.000Z",
-      "region": "intl",
-      "sid": "q-intl-incident",
-      "type": "query",
-      "tier": "C",
-      "score": 3,
-      "major": true,
-      "link": "https://www.fireengineering.com/technical-rescue/industrial/explosion-fire-at-tx-plant/",
-      "linkV": 2,
-      "descV": 1,
-      "desc": "An explosion and fire Wednesday afternoon at the LyondellBasell plant in Channelview, Texas, prompted a shelter-in-place order for residents that was",
-      "imgV": 2,
-      "img": "assets/feed-img/7200280993c7c6b4.webp"
     },
     {
       "title": "univ of colorado boulder - C&EN - American Chemical Society",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPajUxM3dOSlB4M2FockhHamZPWXM2WGx3TFhYVFlxc3c2TGZyMVJ2cjc5dm9kWldXUTlZbVB3cUN3elNKWUFNc2RDS1dFcUhKblYtVGxKS0ZiVVkwX3AzaTlTbkd1VzhlNUdYMUc0bzZNWDE2TVhOMFF3SHo1Q0NlNkY3M1lSWE4zRFJuYWRybUlwSGlDMEQweGRPOFRGSnlQZVRBQVgzeDBVNHphZ29pQlpqWVVDTXNFS2pBWkhMVkc?oc=5",
       "source": "Chemical & Engineering News",
-      "date": "2026-12-17T03:01:25.000Z",
+      "date": "2026-12-18T03:01:30.000Z",
       "region": "intl",
       "sid": "cen",
       "type": "site",
@@ -395,24 +311,96 @@
       "major": false
     },
     {
-      "title": "Rupee set to retreat on Fed-driven dollar rally, higher oil",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQzZJVmgzZ3JVOUE1c01XX1pIcng0VWJFZDdkcGtrS0NReHd3bm5OQ1FjQmZfd0FQak1zUnowZ1Fsa1VBYVp3MmNrdTYwRTVaaTdxMWlpVUVJZkRZQnJuZGFDZ290YVhHdURnMnVYZEdlRmNCQk1tUkhhRDJ0dUh0YzBUQ1JzZEhaRmlvcGV6WUp0OTBaaEZ3VFR6N2FxY3A0MUE?oc=5",
-      "source": "Reuters",
-      "date": "2026-12-17T02:46:46.000Z",
+      "title": "recursion pharmaceuticals - C&EN - American Chemical Society",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOT3Zaclp0a3pkQUdTU3NrMWUwQ1VRUFZldUJjVTNMN3Rqam50dzJXbW13VVA0MUtKQnYyMTIyN09MbVJudWVXcnZOUjZjMnVVcWdvNWV3ZUtQVER1WmoxdTZQemEzR1NWZUd1bmdLRGFhdlJ1V19WbmNiSE5kMzFoOVpoTGlTRUtNVDZYY2FEMzRyc2NldmFubDJyTm5lOFlTdkhlNWs2d2tmend3anliaXAwY0hGd01wRzdCX0FJVHdURWVQTnc?oc=5",
+      "source": "Chemical & Engineering News",
+      "date": "2026-12-18T03:00:07.000Z",
       "region": "intl",
-      "sid": "reuters",
+      "sid": "cen",
       "type": "site",
       "tier": "B",
       "score": 1,
       "major": false
     },
     {
-      "title": "丙烯进出口专题：6月份进口量增加，出口量明显减少-卓创资讯",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ya0dSZnhpOU9Sb2tIeXc5Z0RJOGt4ZUJhbUpHS2I3ZGVrazFYT2dfR2RSQWIwZnRzRmZ0RnlCX25ucmtINWJwbVJEWFFmV1dIbFhFaWFucUdQUWc?oc=5",
+      "title": "technip energies italy spa - C&EN - American Chemical Society",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxObWg3c2dxR1AzekhYNkRESFFuWW1Vb2Z4bnNRZlNXUlVHaGNsRkg4UVZpaGNlSFpCMXdJVU1NWGFPeGJISENyTGNFUEprRFdWMFlhZTBTSUh5eThZYVpaZGJlVnJZdTlRY1FIMXZhWGVYaFNqdDFsLXFGTmdianBORUdHaF93dHZJdVZ0eGhjc0kxV3ZvS09DYXpoSU45WWd5V1BVc09KSTYyLVdHd216ZGdsVVJGUHd4ZnJrbndfWEJ1cks5bDlz?oc=5",
+      "source": "Chemical & Engineering News",
+      "date": "2026-12-18T02:59:45.000Z",
+      "region": "intl",
+      "sid": "cen",
+      "type": "site",
+      "tier": "B",
+      "score": 1,
+      "major": false
+    },
+    {
+      "title": "univ of miami - C&EN - American Chemical Society",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNMEZpUVBKUzZRNG9KMUtRZkp2Wi1rcWxraXNxWWdBVkQ3V2RCR1p0alZ5ZWo3NXdKMTl0b0ltNmVVV05mYzhPM2RCVnRvZmllSXc5OTJzdG5EaHQxenNDd0VhWGZRTlJ3MUZxbWJsUi1zOGN5U0FaLTU3azZ3VEZNWnlDT0EzT0NfT2hSN3JUTGtoZEhaeEt1RmUyTHRKZTF0VEIwazJWS1FBajAzNnlwVDRPcmlLWVFkYV9J?oc=5",
+      "source": "Chemical & Engineering News",
+      "date": "2026-12-18T02:57:04.000Z",
+      "region": "intl",
+      "sid": "cen",
+      "type": "site",
+      "tier": "B",
+      "score": 1,
+      "major": false
+    },
+    {
+      "title": "WATCH: Fire Erupts at Giant Texas Chemical Plant near Houston",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPSTE1cXpTODBHVmVIQzktaGNCN1o1WWdHNVF4c0lka0RyU1dRdjVfWnl2eDBnU3VUeWhMMEhHWDBxU3RiNy1lWnVnRDIwWlBTTmRpUS1jM195d0wwSmJma2xnZ3h0T1NYM2oxeENrUFREOFl5WFA3bmFTVDFHTXVnUzFHaUR1akNicjVnUWYyckE0OHNIVkt4UGZyNG83ZlBQRmVEQ0E2VDA2bWZhZFB2MjNad2JDWW9la19rOTJ2V2JLUWJ5YkZV?oc=5",
+      "source": "Breitbart",
+      "date": "2026-12-18T02:42:19.000Z",
+      "region": "intl",
+      "sid": "q-intl-incident",
+      "type": "query",
+      "tier": "C",
+      "score": 1,
+      "major": false
+    },
+    {
+      "title": "鲁南化工双氧水装置负荷提满-卓创资讯",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcng5b3Jza1VGM1ZUWEhfeVAyODdNLS1MSmNPb3JXUzFaTkg0SDkwTGtGTE9fTFdYdXphd1RRaW1mbWg1aUJzVVBIWDM2ZlM2NU1QRmpGYXdtNHdnMXJoTTkyMklORXJyNjVOalNQYnF0bXRFRVFlODJQQlJld040dTIxYTg?oc=5",
       "source": "卓创资讯",
-      "date": "2026-12-17T02:36:49.000Z",
+      "date": "2026-12-18T01:37:31.000Z",
       "region": "cn",
       "sid": "sci99",
+      "type": "site",
+      "tier": "B",
+      "score": 1,
+      "major": false
+    },
+    {
+      "title": "安徽国泰双氧水装置两套轮修-卓创资讯",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE43SVk0QjVMdkVvd3ZiX3RBalR2TTBaeGJOWU5HVlo0TmRJLXNtVWdjYW51TVJFNk5PT1ZRMld0cXR1TXM0YVJydXNxem10d1d5WjJNRUUtTnpEaUc3RG54V2w1cUFmMlRLdjN4YTJOeWlsSWIxcTZOVXoxMzh5YVk?oc=5",
+      "source": "卓创资讯",
+      "date": "2026-12-18T01:33:01.000Z",
+      "region": "cn",
+      "sid": "sci99",
+      "type": "site",
+      "tier": "B",
+      "score": 1,
+      "major": false
+    },
+    {
+      "title": "benjamin moore paints - C&EN - American Chemical Society",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdkFaanltRTVvQ0w1Xzk3eGx3blZEVlIyakVfR3U2UlNvQm50dmhmTnRVdlFzNHlIQktzUFB5bW5rMGNmajd3NHFVeElvV0NzaXJCZzdkaHhfUUxaVUJZS0MzclpsOG1MQ3FTR1pINlQzU2pMclJDakgyd3NFRWg1dDJRV2NLZFhkemdRMXE3NlREMnFYTjJMVUxJdHpCQmxMLUl2eEZabjBDb2JQVGQzb2EzbXkxNmEteFhhN3ZpRGM?oc=5",
+      "source": "Chemical & Engineering News",
+      "date": "2026-12-18T01:08:56.000Z",
+      "region": "intl",
+      "sid": "cen",
+      "type": "site",
+      "tier": "B",
+      "score": 1,
+      "major": false
+    },
+    {
+      "title": "SK Innovation board approves agreement to sell 50% of SK Incheon Petrochem to Vitol",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOVGV1ZXQ4Nkd1aUlBOW5KTXRaZUF6OHJmZWY0c3NJNm03QXlzc21hMmRBQXg1eVBpcGtzdGlsMS1JNVN1M05JY05jbGFIakVnb3RaYVNXbnJ1VlFuWm1sN0dmQkRoZW5iZFFCTkF4S05FNXlpQ3NYQUY1ZzdBMl9rTlBmWk1NWFBTMS1QTEV2UFh4NE0wWElRVnI1aElBQ1pIX1RUNzliaWJ4dWp1RGdQRDFNWW8yaWhISnJBWU9rcmZiTzJ1bDcwS0NLVjJ5VGM?oc=5",
+      "source": "Hydrocarbon Processing",
+      "date": "2026-12-18T00:37:35.000Z",
+      "region": "intl",
+      "sid": "hp",
       "type": "site",
       "tier": "B",
       "score": 1,
