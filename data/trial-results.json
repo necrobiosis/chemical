@@ -12,18 +12,18 @@
     "replays": "success",
     "discovery": "success"
   },
-  "startedAt": "2026-12-18T05:30:19Z",
-  "finishedAt": "2026-12-18T05:30:40.093Z",
+  "startedAt": "2026-12-19T05:21:55Z",
+  "finishedAt": "2026-12-19T05:22:11.447Z",
   "trigger": "schedule",
-  "runId": "50232693171",
-  "runUrl": "https://github.com/necrobiosis/chemical/actions/runs/50232693171",
-  "codeSha": "ce16ae9e808f96b0e641b47442e87112fdc60081",
+  "runId": "50448379521",
+  "runUrl": "https://github.com/necrobiosis/chemical/actions/runs/50448379521",
+  "codeSha": "828fe1c72a29b83a3740d68d2e1259baf95e91be",
   "news": {
-    "updated": "2026-12-18T05:30:34.332Z",
+    "updated": "2026-12-19T05:22:04.943Z",
     "count": 240,
-    "major": 47,
-    "sourcesOk": 37,
-    "sourcesError": 0,
+    "major": 34,
+    "sourcesOk": 36,
+    "sourcesError": 1,
     "sourcesUnconfigured": 28
   },
   "events": {
@@ -183,7 +183,7 @@
       "access": "免费公开回放；无需付费会员",
       "url": "https://www.icheme.org/knowledge-networks/knowledge-resources/safety-centre/webinars/the-danger-zone/",
       "sourceUrl": "https://www.icheme.org/knowledge-networks/knowledge-resources/safety-centre/webinars/",
-      "checkedAt": "2026-12-18"
+      "checkedAt": "2026-12-19"
     },
     {
       "id": "icheme-what-could-have-gone-right-case-study-on-longford",
@@ -198,7 +198,7 @@
       "access": "免费公开回放；无需付费会员",
       "url": "https://www.icheme.org/knowledge-networks/knowledge-resources/safety-centre/webinars/what-could-have-gone-right-case-study-on-longford/",
       "sourceUrl": "https://www.icheme.org/knowledge-networks/knowledge-resources/safety-centre/webinars/",
-      "checkedAt": "2026-12-18"
+      "checkedAt": "2026-12-19"
     },
     {
       "id": "icheme-risk-based-process-safety-rbps-leadership-and-culture-2",
@@ -213,7 +213,7 @@
       "access": "免费公开回放；无需付费会员",
       "url": "https://www.icheme.org/knowledge-networks/knowledge-resources/safety-centre/webinars/risk-based-process-safety-rbps-leadership-and-culture-2/",
       "sourceUrl": "https://www.icheme.org/knowledge-networks/knowledge-resources/safety-centre/webinars/",
-      "checkedAt": "2026-12-18"
+      "checkedAt": "2026-12-19"
     },
     {
       "id": "icheme-sharing-singapore-s-safety-case-insights",
@@ -228,7 +228,7 @@
       "access": "免费公开回放；无需付费会员",
       "url": "https://www.icheme.org/knowledge-networks/knowledge-resources/safety-centre/webinars/sharing-singapore-s-safety-case-insights/",
       "sourceUrl": "https://www.icheme.org/knowledge-networks/knowledge-resources/safety-centre/webinars/",
-      "checkedAt": "2026-12-18"
+      "checkedAt": "2026-12-19"
     },
     {
       "id": "icheme-the-risk-existed-before-the-label-a-process-safety-lens-across-mining-and-refining",
@@ -243,7 +243,7 @@
       "access": "免费公开回放；无需付费会员",
       "url": "https://www.icheme.org/knowledge-networks/knowledge-resources/safety-centre/webinars/the-risk-existed-before-the-label-a-process-safety-lens-across-mining-and-refining/",
       "sourceUrl": "https://www.icheme.org/knowledge-networks/knowledge-resources/safety-centre/webinars/",
-      "checkedAt": "2026-12-18"
+      "checkedAt": "2026-12-19"
     },
     {
       "id": "icheme-how-cybersecurity-threats-influence-control-systems-and-process-safety",
@@ -258,27 +258,27 @@
       "access": "免费公开回放；无需付费会员",
       "url": "https://www.icheme.org/knowledge-networks/knowledge-resources/safety-centre/webinars/how-cybersecurity-threats-influence-control-systems-and-process-safety/",
       "sourceUrl": "https://www.icheme.org/knowledge-networks/knowledge-resources/safety-centre/webinars/",
-      "checkedAt": "2026-12-18"
+      "checkedAt": "2026-12-19"
     }
   ],
   "latestNews": [
     {
-      "title": "S Korea's SK Innovation to sell 50% of Incheon Petrochem for $680 million",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNU2ZwYkNFVHhGZWJnVnR3Y01LR2VIZFhFTUx1WFdRYk4xTlRORE0tdVNGUUE1WW5KNGxQMWQydFV2eThnQmZGbHZZS3p6dThhQ053WWlhcEQyYUtqY0hwNUpuYzdfVWg4MnpFZ1NwYm5mZFdBSG5VcU4zdDVqRmtVeWpEZ2RUODM0a0w1Q1R0VFZTVU5UdjJnMVpheHRfTElRRWhwY3FfX3duMHZMdU1GaUU4UDNpamtrd3ZlOWRGNDd0NHFlTEI5NnVqOUFpMEo2?oc=5",
-      "source": "ICIS",
-      "date": "2026-12-18T03:58:37.000Z",
+      "title": "1 unconscious, 5 seriously injured after hotel fire in Daejeon",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1jS0ZQcGlwMkxfcktiT2JQRmVISWVWQXdOUjZoNXFMY2RfYk5BTGN4aDhlZ2p2a3BzcjBsT3NQNmltTE82cWx2bjBNNGltTmJsYkF2UVhuTQ?oc=5",
+      "source": "The Korea Herald",
+      "date": "2026-12-19T05:13:25.000Z",
       "region": "asia",
-      "sid": "icis",
+      "sid": "koreaherald",
       "type": "site",
       "tier": "B",
-      "score": 1,
+      "score": 2,
       "major": false
     },
     {
-      "title": "- Chemical & Engineering News",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMDBWYXhkc2lxSFNiUlZsT1RQMXJuY1lib3hzSXlJVm9MUV9WT2pMYlFFN3JlNWtLcHRVSU1HQjM0Y3AtY3VLTURQWkNDSUxtNzg2NTd5OXZPcGhZT1IxZXhIclI3Tnk3QTRxMUUxNVdsRG1mc3FxVWx1RmF6SjJGSUlzY1lpQzJCTVE2UXY3QzhrWHlYekx6dkRYS3NSUk1DSUpRYThoeTBqbWN4NllYV08yWWc?oc=5",
+      "title": "unnatural products - C&EN - American Chemical Society",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQNzlEemJnZVdKVUxwMDJCeG9TOE14dk9jckZlSWVoR0R1WUJGdVRSUUFwY3ZYOUtwQTVOMUJRX05jT2I1TVlmMVp0N2xKb05YaEYzSC1TbmctYUVxN3I2MVNVd2d6TjZjRmZfb3lKWXl6bVpOc3pKT2ZGMjRXREZYNV9FUGdPeGZSSjVXZHZUTW85VjVvd1Fna191dWUzdUltQ1VqYXlLY05VS0VRaFBhdlhIR3lOSDVpTkQzQg?oc=5",
       "source": "Chemical & Engineering News",
-      "date": "2026-12-18T03:28:41.000Z",
+      "date": "2026-12-19T04:11:27.000Z",
       "region": "intl",
       "sid": "cen",
       "type": "site",
@@ -287,96 +287,12 @@
       "major": false
     },
     {
-      "title": "jnana therapeutics - C&EN - American Chemical Society",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZjQ1blE3NXRaTXkxdUZuVDd2MThJSWtrMVJmVTlvSTJIaEVORk9fTTlHcWJvWlFtR1Q4SFAwdTQ5Rnd6T3N4dUluSERid1BuejhTeDdPelF6Q3N0TmVYc0o4MjBZcmh2elplUF83eWxCZ0kxLXNFT2RSa1AzRnFVN3JyVl9iOERDVTBGV2ZGc2R6SUZTbnRMOXBNdTFsOHE1MmlXQVVINGFhaThmTlF6cmtEcTFQRkQ3TjBVQg?oc=5",
+      "title": "cavinkare - C&EN - American Chemical Society",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRVJGVXYwR00wNTlnb0lZZ0kxRk80cWZpcERteWQ3cWk3enE1OTgwV0Q1a1hTdFNBcG9SRmFtajlNQ0x4QkFXQzZnRzU4U2NBYkhQamZyRDEtUmJsSHRsQjNvbVZRM2dvWkR3Sk9TUkc3N2dNMWFEWUtNZFFsZ2M5ak85b0Npd3QzSFVZU2c4SVRKeHQ4RGlUekJMNUh4engtbi1DTl80aFhXb0M1Q3QtZA?oc=5",
       "source": "Chemical & Engineering News",
-      "date": "2026-12-18T03:15:39.000Z",
+      "date": "2026-12-19T02:59:07.000Z",
       "region": "intl",
       "sid": "cen",
-      "type": "site",
-      "tier": "B",
-      "score": 1,
-      "major": false
-    },
-    {
-      "title": "univ of colorado boulder - C&EN - American Chemical Society",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPajUxM3dOSlB4M2FockhHamZPWXM2WGx3TFhYVFlxc3c2TGZyMVJ2cjc5dm9kWldXUTlZbVB3cUN3elNKWUFNc2RDS1dFcUhKblYtVGxKS0ZiVVkwX3AzaTlTbkd1VzhlNUdYMUc0bzZNWDE2TVhOMFF3SHo1Q0NlNkY3M1lSWE4zRFJuYWRybUlwSGlDMEQweGRPOFRGSnlQZVRBQVgzeDBVNHphZ29pQlpqWVVDTXNFS2pBWkhMVkc?oc=5",
-      "source": "Chemical & Engineering News",
-      "date": "2026-12-18T03:01:30.000Z",
-      "region": "intl",
-      "sid": "cen",
-      "type": "site",
-      "tier": "B",
-      "score": 1,
-      "major": false
-    },
-    {
-      "title": "recursion pharmaceuticals - C&EN - American Chemical Society",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOT3Zaclp0a3pkQUdTU3NrMWUwQ1VRUFZldUJjVTNMN3Rqam50dzJXbW13VVA0MUtKQnYyMTIyN09MbVJudWVXcnZOUjZjMnVVcWdvNWV3ZUtQVER1WmoxdTZQemEzR1NWZUd1bmdLRGFhdlJ1V19WbmNiSE5kMzFoOVpoTGlTRUtNVDZYY2FEMzRyc2NldmFubDJyTm5lOFlTdkhlNWs2d2tmend3anliaXAwY0hGd01wRzdCX0FJVHdURWVQTnc?oc=5",
-      "source": "Chemical & Engineering News",
-      "date": "2026-12-18T03:00:07.000Z",
-      "region": "intl",
-      "sid": "cen",
-      "type": "site",
-      "tier": "B",
-      "score": 1,
-      "major": false
-    },
-    {
-      "title": "technip energies italy spa - C&EN - American Chemical Society",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxObWg3c2dxR1AzekhYNkRESFFuWW1Vb2Z4bnNRZlNXUlVHaGNsRkg4UVZpaGNlSFpCMXdJVU1NWGFPeGJISENyTGNFUEprRFdWMFlhZTBTSUh5eThZYVpaZGJlVnJZdTlRY1FIMXZhWGVYaFNqdDFsLXFGTmdianBORUdHaF93dHZJdVZ0eGhjc0kxV3ZvS09DYXpoSU45WWd5V1BVc09KSTYyLVdHd216ZGdsVVJGUHd4ZnJrbndfWEJ1cks5bDlz?oc=5",
-      "source": "Chemical & Engineering News",
-      "date": "2026-12-18T02:59:45.000Z",
-      "region": "intl",
-      "sid": "cen",
-      "type": "site",
-      "tier": "B",
-      "score": 1,
-      "major": false
-    },
-    {
-      "title": "univ of miami - C&EN - American Chemical Society",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNMEZpUVBKUzZRNG9KMUtRZkp2Wi1rcWxraXNxWWdBVkQ3V2RCR1p0alZ5ZWo3NXdKMTl0b0ltNmVVV05mYzhPM2RCVnRvZmllSXc5OTJzdG5EaHQxenNDd0VhWGZRTlJ3MUZxbWJsUi1zOGN5U0FaLTU3azZ3VEZNWnlDT0EzT0NfT2hSN3JUTGtoZEhaeEt1RmUyTHRKZTF0VEIwazJWS1FBajAzNnlwVDRPcmlLWVFkYV9J?oc=5",
-      "source": "Chemical & Engineering News",
-      "date": "2026-12-18T02:57:04.000Z",
-      "region": "intl",
-      "sid": "cen",
-      "type": "site",
-      "tier": "B",
-      "score": 1,
-      "major": false
-    },
-    {
-      "title": "WATCH: Fire Erupts at Giant Texas Chemical Plant near Houston",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPSTE1cXpTODBHVmVIQzktaGNCN1o1WWdHNVF4c0lka0RyU1dRdjVfWnl2eDBnU3VUeWhMMEhHWDBxU3RiNy1lWnVnRDIwWlBTTmRpUS1jM195d0wwSmJma2xnZ3h0T1NYM2oxeENrUFREOFl5WFA3bmFTVDFHTXVnUzFHaUR1akNicjVnUWYyckE0OHNIVkt4UGZyNG83ZlBQRmVEQ0E2VDA2bWZhZFB2MjNad2JDWW9la19rOTJ2V2JLUWJ5YkZV?oc=5",
-      "source": "Breitbart",
-      "date": "2026-12-18T02:42:19.000Z",
-      "region": "intl",
-      "sid": "q-intl-incident",
-      "type": "query",
-      "tier": "C",
-      "score": 1,
-      "major": false
-    },
-    {
-      "title": "鲁南化工双氧水装置负荷提满-卓创资讯",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcng5b3Jza1VGM1ZUWEhfeVAyODdNLS1MSmNPb3JXUzFaTkg0SDkwTGtGTE9fTFdYdXphd1RRaW1mbWg1aUJzVVBIWDM2ZlM2NU1QRmpGYXdtNHdnMXJoTTkyMklORXJyNjVOalNQYnF0bXRFRVFlODJQQlJld040dTIxYTg?oc=5",
-      "source": "卓创资讯",
-      "date": "2026-12-18T01:37:31.000Z",
-      "region": "cn",
-      "sid": "sci99",
-      "type": "site",
-      "tier": "B",
-      "score": 1,
-      "major": false
-    },
-    {
-      "title": "安徽国泰双氧水装置两套轮修-卓创资讯",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE43SVk0QjVMdkVvd3ZiX3RBalR2TTBaeGJOWU5HVlo0TmRJLXNtVWdjYW51TVJFNk5PT1ZRMld0cXR1TXM0YVJydXNxem10d1d5WjJNRUUtTnpEaUc3RG54V2w1cUFmMlRLdjN4YTJOeWlsSWIxcTZOVXoxMzh5YVk?oc=5",
-      "source": "卓创资讯",
-      "date": "2026-12-18T01:33:01.000Z",
-      "region": "cn",
-      "sid": "sci99",
       "type": "site",
       "tier": "B",
       "score": 1,
@@ -386,7 +302,7 @@
       "title": "benjamin moore paints - C&EN - American Chemical Society",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdkFaanltRTVvQ0w1Xzk3eGx3blZEVlIyakVfR3U2UlNvQm50dmhmTnRVdlFzNHlIQktzUFB5bW5rMGNmajd3NHFVeElvV0NzaXJCZzdkaHhfUUxaVUJZS0MzclpsOG1MQ3FTR1pINlQzU2pMclJDakgyd3NFRWg1dDJRV2NLZFhkemdRMXE3NlREMnFYTjJMVUxJdHpCQmxMLUl2eEZabjBDb2JQVGQzb2EzbXkxNmEteFhhN3ZpRGM?oc=5",
       "source": "Chemical & Engineering News",
-      "date": "2026-12-18T01:08:56.000Z",
+      "date": "2026-12-19T02:58:38.000Z",
       "region": "intl",
       "sid": "cen",
       "type": "site",
@@ -395,12 +311,96 @@
       "major": false
     },
     {
-      "title": "SK Innovation board approves agreement to sell 50% of SK Incheon Petrochem to Vitol",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOVGV1ZXQ4Nkd1aUlBOW5KTXRaZUF6OHJmZWY0c3NJNm03QXlzc21hMmRBQXg1eVBpcGtzdGlsMS1JNVN1M05JY05jbGFIakVnb3RaYVNXbnJ1VlFuWm1sN0dmQkRoZW5iZFFCTkF4S05FNXlpQ3NYQUY1ZzdBMl9rTlBmWk1NWFBTMS1QTEV2UFh4NE0wWElRVnI1aElBQ1pIX1RUNzliaWJ4dWp1RGdQRDFNWW8yaWhISnJBWU9rcmZiTzJ1bDcwS0NLVjJ5VGM?oc=5",
-      "source": "Hydrocarbon Processing",
-      "date": "2026-12-18T00:37:35.000Z",
+      "title": "- Chemical & Engineering News",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOUV9xUkV6OWp4ZzhBV0x4RnRPZW5BaVBiZnlzMG5va0lmM3k3SUpKdW9Ba0xRT1p2RUh0VndWRDN4Q1lxYVBTSGhZSk5KSUdDOXAyMTFCUVZobjllNGliVFZhR3loNFhJZ203Vmh5bDJlblgyM0JBa2pfVURieGk2ZWZmTlQyZnR2bDFELWVrRVVhaXNtY2tydzJ6VExreWlxcWZZanJaeHRrc0RDSGJSeXlRQ0c0dUE?oc=5",
+      "source": "Chemical & Engineering News",
+      "date": "2026-12-19T02:56:58.000Z",
       "region": "intl",
-      "sid": "hp",
+      "sid": "cen",
+      "type": "site",
+      "tier": "B",
+      "score": 1,
+      "major": false
+    },
+    {
+      "title": "emcure pharmaceuticals - C&EN - American Chemical Society",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUUVEYmU5OTMyVF9XTEZaalZpQVZHakY4bXh6RjVaZnhrdDRJS003cEdqZGxmMXhuWnd0OXpJb1hPak5mZFFLTlRLR1V4SkhjNmFUbEVWVXBFSXVESVQ4OVQ2MnBiTGQ4ZEpKVDhtZTN6N3dISl9JRVJ3bTRDZWUwZ2hrWEQyUFZvVFV4QUM0ZW9ZTmktQ2RGMnVUaFItVUdveXJiUkltWDNZdUY1cm5WT0lJci1BVWY1VDY5UXhYVGRPQQ?oc=5",
+      "source": "Chemical & Engineering News",
+      "date": "2026-12-19T02:40:18.000Z",
+      "region": "intl",
+      "sid": "cen",
+      "type": "site",
+      "tier": "B",
+      "score": 1,
+      "major": false
+    },
+    {
+      "title": "PQ CORP - C&EN - American Chemical Society",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMldVVDMzalFZRTJtSnZUN1hHSlFkelZPbENIcDA5TTVfbVA5T1FCMzYwSnpLYzk2NHVQZkdQMDNXMEtkY1lrUlk3TG9JTndGaVJ1ejhQR1lGRzEwMzMxS2tTTXN3WUhuVS1BdjZMRmlicjRsa05JNUpyU1BzdW1rUV9NcWcwRFphdTRlbUsyR01GSjdUd3huVnQzVFc4UkJpVm5pWkV2a2tPWHkzRkE?oc=5",
+      "source": "Chemical & Engineering News",
+      "date": "2026-12-19T01:47:27.000Z",
+      "region": "intl",
+      "sid": "cen",
+      "type": "site",
+      "tier": "B",
+      "score": 1,
+      "major": false
+    },
+    {
+      "title": "地方动态",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5QbTVPV1R6dDZrcXphckxFbnpYNFdoeU5UTEh6N2pkUDhVNGZTcWdaRmpGOGg2NlpiazBuUklvT0l5cnlaQUxxZ2NVS2dNaDBlTG1uaERyM0VQRFF0d2pXb2F6dU92a2VXMjJFRXdPNy10Qjd1dE00S2tYY0M4UQ?oc=5",
+      "source": "中华人民共和国应急管理部",
+      "date": "2026-12-19T01:22:36.000Z",
+      "region": "cn",
+      "sid": "mem",
+      "type": "site",
+      "tier": "A",
+      "score": 2,
+      "major": false
+    },
+    {
+      "title": "ideaya biosciences - C&EN - American Chemical Society",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOTWRob19WS3E0a2N6bGlZcHJwYlRuRklzbHRPVDR3YWk1N0Fudm1iNGQxNURXS0QyelRwUkk3ei01ZGkyakFNdEVUSFloaEpXS290a2JRVndDQm9ZVndtWDZ6cHBMMEVXV19zZlhTUTdxY2dxU2dBQ25IR1FOLU80X2RON09WcUZDelNJeTh2WU10UVlGM3NrRHdWSUJiU21zUEd1TEVIZnB3VGJYUHdIZGR0Qzl0dGxWZGhMUw?oc=5",
+      "source": "Chemical & Engineering News",
+      "date": "2026-12-19T00:28:49.000Z",
+      "region": "intl",
+      "sid": "cen",
+      "type": "site",
+      "tier": "B",
+      "score": 1,
+      "major": false
+    },
+    {
+      "title": "Log In - C&EN - American Chemical Society",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFAxY25CQnhFQXNkNGtDSzVpcEZrWjRZOGFMOHQ5UFVhME84YnZ5OXdqMnlWWnczTnRycUZTSHo2LXdOR3pOb28wZDhB?oc=5",
+      "source": "Chemical & Engineering News",
+      "date": "2026-12-19T00:19:03.000Z",
+      "region": "intl",
+      "sid": "cen",
+      "type": "site",
+      "tier": "B",
+      "score": 1,
+      "major": false
+    },
+    {
+      "title": "septerna - C&EN - American Chemical Society",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQM3Y4MktwODM4N09BYkdFUUlaYzk5ZUU4WGVFa2U3OG10SWU0V2RnVnZ6dlhKcUtTeE41RTVYQVNEdkh6bFc4RENtWmFMSVpwNWNBX0xvXzRIei1NZHIzX01rUU9LOVRRUXZTR2RfNFhhbzRjdzNEYk5TRXM3c19lYmJGaDB4OWJHTS1peVR2aHR5eDcxN2FDMU9hWFhWQ080MTd5a0JhMzJZTUZncDhr?oc=5",
+      "source": "Chemical & Engineering News",
+      "date": "2026-12-18T23:59:39.000Z",
+      "region": "intl",
+      "sid": "cen",
+      "type": "site",
+      "tier": "B",
+      "score": 1,
+      "major": false
+    },
+    {
+      "title": "svante - C&EN - American Chemical Society",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRmo4R2Yxd3BDbkVjREZsN3gtbjhzR1BvRmlHRENrQ0JaRUxzeVlWWTFKSEU1Mm5nV2FKWTMxc3A4QzhQcWoyNVdaSUtLbEhWd2l2alMxZndoY015MmhfaHctNVRaOFZzdFlMd0xranJEX1FSWDNLTDVPa09rajNxLUt1M2FmZHpuUnUyMnc1cDRCSkk3UG1vTjFsaXN3bjYtYndKR1dHYXUwTWhw?oc=5",
+      "source": "Chemical & Engineering News",
+      "date": "2026-12-18T23:58:16.000Z",
+      "region": "intl",
+      "sid": "cen",
       "type": "site",
       "tier": "B",
       "score": 1,
