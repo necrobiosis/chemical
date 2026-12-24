@@ -12,16 +12,16 @@
     "replays": "success",
     "discovery": "success"
   },
-  "startedAt": "2026-12-23T06:08:29Z",
-  "finishedAt": "2026-12-23T06:08:50.365Z",
+  "startedAt": "2026-12-24T06:15:01Z",
+  "finishedAt": "2026-12-24T06:15:49.712Z",
   "trigger": "schedule",
-  "runId": "51262767180",
-  "runUrl": "https://github.com/necrobiosis/chemical/actions/runs/51262767180",
-  "codeSha": "d547a10b2959bbf7c8b0ef54e01ac846b8fae840",
+  "runId": "51524792034",
+  "runUrl": "https://github.com/necrobiosis/chemical/actions/runs/51524792034",
+  "codeSha": "cccbe995367b1a005835e40e8b3dc253c9b22930",
   "news": {
-    "updated": "2026-12-23T06:08:46.030Z",
+    "updated": "2026-12-24T06:15:45.569Z",
     "count": 240,
-    "major": 19,
+    "major": 38,
     "sourcesOk": 37,
     "sourcesError": 0,
     "sourcesUnconfigured": 28
@@ -183,7 +183,7 @@
       "access": "免费公开回放；无需付费会员",
       "url": "https://www.icheme.org/knowledge-networks/knowledge-resources/safety-centre/webinars/the-danger-zone/",
       "sourceUrl": "https://www.icheme.org/knowledge-networks/knowledge-resources/safety-centre/webinars/",
-      "checkedAt": "2026-12-23"
+      "checkedAt": "2026-12-24"
     },
     {
       "id": "icheme-what-could-have-gone-right-case-study-on-longford",
@@ -198,7 +198,7 @@
       "access": "免费公开回放；无需付费会员",
       "url": "https://www.icheme.org/knowledge-networks/knowledge-resources/safety-centre/webinars/what-could-have-gone-right-case-study-on-longford/",
       "sourceUrl": "https://www.icheme.org/knowledge-networks/knowledge-resources/safety-centre/webinars/",
-      "checkedAt": "2026-12-23"
+      "checkedAt": "2026-12-24"
     },
     {
       "id": "icheme-risk-based-process-safety-rbps-leadership-and-culture-2",
@@ -213,7 +213,7 @@
       "access": "免费公开回放；无需付费会员",
       "url": "https://www.icheme.org/knowledge-networks/knowledge-resources/safety-centre/webinars/risk-based-process-safety-rbps-leadership-and-culture-2/",
       "sourceUrl": "https://www.icheme.org/knowledge-networks/knowledge-resources/safety-centre/webinars/",
-      "checkedAt": "2026-12-23"
+      "checkedAt": "2026-12-24"
     },
     {
       "id": "icheme-sharing-singapore-s-safety-case-insights",
@@ -228,7 +228,7 @@
       "access": "免费公开回放；无需付费会员",
       "url": "https://www.icheme.org/knowledge-networks/knowledge-resources/safety-centre/webinars/sharing-singapore-s-safety-case-insights/",
       "sourceUrl": "https://www.icheme.org/knowledge-networks/knowledge-resources/safety-centre/webinars/",
-      "checkedAt": "2026-12-23"
+      "checkedAt": "2026-12-24"
     },
     {
       "id": "icheme-the-risk-existed-before-the-label-a-process-safety-lens-across-mining-and-refining",
@@ -243,7 +243,7 @@
       "access": "免费公开回放；无需付费会员",
       "url": "https://www.icheme.org/knowledge-networks/knowledge-resources/safety-centre/webinars/the-risk-existed-before-the-label-a-process-safety-lens-across-mining-and-refining/",
       "sourceUrl": "https://www.icheme.org/knowledge-networks/knowledge-resources/safety-centre/webinars/",
-      "checkedAt": "2026-12-23"
+      "checkedAt": "2026-12-24"
     },
     {
       "id": "icheme-how-cybersecurity-threats-influence-control-systems-and-process-safety",
@@ -258,152 +258,152 @@
       "access": "免费公开回放；无需付费会员",
       "url": "https://www.icheme.org/knowledge-networks/knowledge-resources/safety-centre/webinars/how-cybersecurity-threats-influence-control-systems-and-process-safety/",
       "sourceUrl": "https://www.icheme.org/knowledge-networks/knowledge-resources/safety-centre/webinars/",
-      "checkedAt": "2026-12-23"
+      "checkedAt": "2026-12-24"
     }
   ],
   "latestNews": [
     {
-      "title": "ICIS news: Latest global chemical & energy news",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5uOXBTZTNvWmZ4dlp4ekZITkp6Um9BX1lFTWtiSUYwUldwdzh6dl9OazRwV0tQYk1GSGc1S1djZ25EZ3RXWVI2SThpVFZzWWxXNHBXNV9YRzZRX0xRTjNYekNSR040Y0J0Z1l6TF92MA?oc=5",
-      "source": "ICIS",
-      "date": "2026-12-23T03:35:42.000Z",
-      "region": "intl",
-      "sid": "icis",
-      "type": "site",
-      "tier": "B",
-      "score": 1,
-      "major": false
-    },
-    {
-      "title": "univ of miami - C&EN - American Chemical Society",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNMEZpUVBKUzZRNG9KMUtRZkp2Wi1rcWxraXNxWWdBVkQ3V2RCR1p0alZ5ZWo3NXdKMTl0b0ltNmVVV05mYzhPM2RCVnRvZmllSXc5OTJzdG5EaHQxenNDd0VhWGZRTlJ3MUZxbWJsUi1zOGN5U0FaLTU3azZ3VEZNWnlDT0EzT0NfT2hSN3JUTGtoZEhaeEt1RmUyTHRKZTF0VEIwazJWS1FBajAzNnlwVDRPcmlLWVFkYV9J?oc=5",
-      "source": "Chemical & Engineering News",
-      "date": "2026-12-23T02:41:12.000Z",
-      "region": "intl",
-      "sid": "cen",
-      "type": "site",
-      "tier": "B",
-      "score": 1,
-      "major": false
-    },
-    {
-      "title": "COMMODITIES 2027: Clean tanker freight remains elevated on fragile foundations",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNeTF1SkJfV0FTU194SUNPUmFBN295RV9jSUl2SUV6RGptTzVGYWNvUUNtRHNBck1kZmRrTng1M0N6YUpyelRIbWx0NUF0M1NhS09RUy1YbDU5MFIyTG42TG5ocVp0WnJHTVI3eDU3TkJzOHVfcmF5SHRSUFFqRkdjRFgyZW5iak1UTDczQ2pHMUdrOEJUSGdZZGRyYmNrMThhaWJJdGFLVG1iYmF5R1hUUVR6OWpWMFVPRFYyQ1hKWlJ0TzhnUVpMZ1lZc1IwQnU4eGVMVDZKQnctTUNCd0x0amNlLU9TVTQ0OXc?oc=5",
-      "source": "S&P Global",
-      "date": "2026-12-23T02:37:30.000Z",
-      "region": "intl",
-      "sid": "spglobal",
-      "type": "site",
-      "tier": "B",
-      "score": 1,
-      "major": false
-    },
-    {
-      "title": "- Chemical & Engineering News",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUTBVUnFFN3QzZS1DVnhGV1JnaDBrUG9iYnJUS3hhNU00bFFDczdrUXQwa0tSMEhaOTBVdEdNREJxcExrbzAtanN0WHBoOElydTFsUzhmdnVlR0Z6Tl9aTk5pSkcySFhyQ1VkREZBdkYwV1lSQTRpTlA1Q1JlSVNubEFmRkZoTU9KRVZBTjY0LXdYXzNXUTBXX3o4cUhOekZ2RlY3bEVpeGJDZ3BvczRlSHZZbThSRGdLRlVRT3RydFVuMDRkeUpiUmRB?oc=5",
-      "source": "Chemical & Engineering News",
-      "date": "2026-12-23T02:36:31.000Z",
-      "region": "intl",
-      "sid": "cen",
-      "type": "site",
-      "tier": "B",
-      "score": 1,
-      "major": false
-    },
-    {
-      "title": "Oil surge poised to test bullish bets on Indian rupee",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOU1dNRWh3dmVzVGFTMzIxcGFMNlhFOU9xVFFSQmJVakdpb1RQT2pNc0ZvQlNxelpZM3QtNHJxVmM2cEVhMW9DTU5ZaHNFSm41UGR4VXZMRmdOTm5vQ2JuY2RNNEVuRXdXRUNiY0NrS09iVTJiRmRiLUR0VlJzVGRkVk10R3p5Mm53OTVXcm12OFdnQnVMdG9wZXpoTQ?oc=5",
-      "source": "Reuters",
-      "date": "2026-12-23T02:33:43.000Z",
-      "region": "asia",
-      "sid": "reuters",
-      "type": "site",
-      "tier": "B",
-      "score": 1,
-      "major": false
-    },
-    {
-      "title": "重庆天原双氧水装置快讯-卓创资讯",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5CNF9PM2lXbGxKa3dBVzByenZvOHlrcVFWc3JMVlAzdW1heDgxTjVmU1I3UmZteENkZFFLWlNfYV9rRVoyN2N5RFN3RFVFRFA0d09fbGhzMFdEZDhVNmZQUGpjQVZ0WXFpUklyWWVLc0tjREc3RUtVRUFZRG1vc3M?oc=5",
-      "source": "卓创资讯",
-      "date": "2026-12-23T02:18:09.000Z",
-      "region": "cn",
-      "sid": "sci99",
-      "type": "site",
-      "tier": "B",
-      "score": 1,
-      "major": false
-    },
-    {
-      "title": "四川泸天化稀硝酸装置快讯-卓创资讯",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1NQkk5bGl5Q2w2SEY1YkVmVy1zaldRLUJYVE53NFpJdm9kelRMTWJSTm5xZkZSemtEanlZN1BlSDN5bEI0LWFvWTM3dWlLejBMbXFZWEJxZTBxTjNONjZR?oc=5",
-      "source": "卓创资讯",
-      "date": "2026-12-23T02:12:09.000Z",
-      "region": "cn",
-      "sid": "sci99",
-      "type": "site",
-      "tier": "B",
-      "score": 1,
-      "major": false
-    },
-    {
-      "title": "Oil prices fall slightly after Trump says no Iran attack plan",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSm03RGZUdlRybC1fcC0tMmJPMzc4eTBkN1o5NFFWMlpXUHZKdncxQXdCcDRXWldyM2NkNmJjMFVPcmVCU0hhV1B5N09FNTFlOFpZZWtDcVFVTElDRGx4WGVaajZwcFFhYld3VG92TEVWblFfM2xNMUw1VURsVVQyYTNBc2p1ZmViMHlFY0ZCbXMzajZuNl9fU0lPWlFwQzNJaVdFMzkwc2xxbEN3d0JYRGE5dw?oc=5",
-      "source": "Reuters",
-      "date": "2026-12-23T01:58:06.000Z",
-      "region": "intl",
-      "sid": "reuters",
-      "type": "site",
-      "tier": "B",
-      "score": 1,
-      "major": false
-    },
-    {
-      "title": "Pollution board report to NGT flags lapses before Tiruvallur ammonia leak",
-      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQaUhtclpKbjV4VEtBUEN6OTVBNzUyTEM3ME5pNkFsZjlIZjg0ZzlFMVVuUXBmQ1J0TnVpRGFDSkpxaTJIMEFjaU5ueHN0YjNHTU80VUNwcGxwSzJ6NXFDc2RFWmozX3MySmhubDhnXy04SGkwWkd6YnhIRngtSnFpMHVaSjNnVF8ydk84U2ZxVGZacEdiQUtaMFBEa0dyZXpQczk2U1NUb1AydXpPNVNBdWFKU0VkMEE4R3UtZ0hTM1dWTFdOQ1l0R0dadmNwMnd4Y09tMTZ1aDQ2dlJRNjBmcnFLUm1GaE9ldUxxbXYyb2tkS252T21pT0xR?oc=5",
-      "source": "Decode Civils",
-      "date": "2026-12-23T01:30:03.000Z",
+      "title": "Five missing after China chemical plant blast",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMWd2VHNSRVpEam4wMnFmYzBrSDUzczJLSHRGWWwyaUY1SUVuUzlRSkNrUHNuWWNoZmI2VTl4eGRscWx5a0M4MHpnTjRQU1lSVnd3S0psME9BNWhnU0I5eWN3Nkl6Si1WRzUteGtyNHZBNEk0MHVlbUNrYlc4TlBpb3NWWHNFcWs4SjVLTlNUS1d5TE90TGtWLV9rd2pmN2lDOEHSAacBQVVfeXFMTW9zQUVUdXNsM0RaS0tUNWRtenBVMUQxakNnT2hrVVJUZHA3OHRvQzAtSm45YjI5VS1US0RsQzJrQmltdUJLN2dRZ21Gc0FIenZSWG1iU2V0MkNrNWtGRmpYMWZucHMwbkRjZE9wbU9vWnQ3ZEtiM2dJZ1NSbFdyeF9Ubl9NUXRPZWl1TmozNDUzZHJoWFdsNnVDVUV2bHJkRkRyRlFfeDg?oc=5",
+      "source": "Malay Mail",
+      "date": "2026-12-24T05:59:07.000Z",
       "region": "asia",
       "sid": "q-asia-incident",
       "type": "query",
       "tier": "C",
-      "score": 1,
+      "score": 2,
       "major": false
     },
     {
-      "title": "US chemical recycling expansion faces setbacks",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPWGswNkdQTXlib2E1QnJyWDBNNGFWcUZBRC13TzBpb2tlLTg0ZTh1MHdZN2Fna2QteVVBVHdhbVpSdlQzSmNPYWZHS0pVbm1abm1PR2VtOG5xTGxxYVNMMFlRTGVsVmNkeG5VT1hIRTctQTVxR01OUDRHRnpaRU96TmdNT1RJRTNYUmw1cnJWZG9nUnhNR2FvZE1kbnBDcG9SdTVaZjhfZk9TMnFKNWEzTmRHSEVYNzJzTWdwZnd3?oc=5",
-      "source": "Argus Media",
-      "date": "2026-12-23T01:14:32.000Z",
-      "region": "intl",
-      "sid": "argus",
+      "title": "专题·山西新绛一化工厂发生爆炸",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9KcFB0ZWVZVDl1WEVFdFpSTkp5U0s1dGFCQURoeUZPUUEzU09PdlhXS0EwMFVDWkFkZEN5NC1wMWx5RnVUMW5CMmpkckxtUDRjd3E5RVptVWtUQQ?oc=5",
+      "source": "QQ News",
+      "date": "2026-12-24T05:28:05.000Z",
+      "region": "cn",
+      "sid": "q-cn-incident",
+      "type": "query",
+      "tier": "C",
+      "score": 2,
+      "major": false
+    },
+    {
+      "title": "山西新绛德鑫化工厂爆炸致5人失联：有二次爆炸风险，当地已转移1000多人",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQTnN3QlNHaElxYmsweWI5VWpqdjVUSEhPYWFfNFRZWnNuNi1KS1BISWg3NW40U0ZOZENHbElIRkx0X0NoaUU3dGpZdG5kNDFMVUxfUkpiVTlMUFZGdVJENlc1LS1mVWVraGpuZXpUcXBPSjU0M08ySFlQSGR1cURFcVJjdWxlNmNHdllGTA?oc=5",
+      "source": "搜狐网",
+      "date": "2026-12-24T05:25:00.000Z",
+      "region": "cn",
+      "sid": "q-cn-incident",
+      "type": "query",
+      "tier": "C",
+      "score": 2,
+      "major": false
+    },
+    {
+      "title": "新绛化工厂爆炸：罐体受损、浓烟未灭，爆炸声大到“无法形容”",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE8tV0FjQmMzVTllb09WRkE4MHdvVmdiT2pBLWIyelVPQXQ4TTJVQV9BanFDazA5bEZEZ3ZWc1JvYkthRXp5SFRjOGlYWHc?oc=5",
+      "source": "凤凰网",
+      "date": "2026-12-24T05:21:18.000Z",
+      "region": "cn",
+      "sid": "q-cn-incident",
+      "type": "query",
+      "tier": "C",
+      "score": 2,
+      "major": false
+    },
+    {
+      "title": "山西新绛化工厂爆炸：村民房屋被碎片击穿 周边车辆受损严重 #山西新绛化工厂爆炸#村民房屋被新绛化工厂爆炸碎片击穿 （来源 央视新闻 编辑 周航）",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVzY2Xy0xT3B5ZVJ4VFFtNHdlV1ZQYllaNENfNDhhMmpyVm9YNmpqd1RuRVh0b1NfNXdJTmhtRnlQZmo4VXJKVEt2Rng1aDdOc2loMWF0TTh6S0N0RlJmWVZzbFRTRXpFTlBscVEtMzJXWnZOWGJzUmxPWG9jeDBLbTBFbmNjTDVN?oc=5",
+      "source": "搜狐网",
+      "date": "2026-12-24T05:05:55.000Z",
+      "region": "cn",
+      "sid": "q-cn-incident",
+      "type": "query",
+      "tier": "C",
+      "score": 2,
+      "major": false
+    },
+    {
+      "title": "视频丨山西新绛化工厂爆炸：村民房屋被击穿，周边车辆受损大",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE0wQlJwcGREVjE0emdQVkhfb2VGRjBVV0ZtYmhxTDRaQVZvR3N3RXY3RTNpdzNVdTk4OWtDN212cFE3TWZtNlV6UTRnWFhCdDY3SmVRem5wbkJhdUV5d3dMbHVHalVZLTJBVXl1N2w0NDRZUQ?oc=5",
+      "source": "京报网",
+      "date": "2026-12-24T04:59:00.000Z",
+      "region": "cn",
+      "sid": "q-cn-incident",
+      "type": "query",
+      "tier": "C",
+      "score": 2,
+      "major": false
+    },
+    {
+      "title": "山西新绛化工厂爆炸：村民房屋被碎片击穿 周边车辆受损严重",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBzNG5XcmgzN2V0YzhOWnU3NVU1S1hINlhVOXVqQ0FZekJMemRsMFMzX3pObG10b1ZicUFrMFd6YzRBeVFEakFXX1RGX3llS2hieG1fcHJTUFIxMlQ1NUE?oc=5",
+      "source": "京报网",
+      "date": "2026-12-24T04:57:36.000Z",
+      "region": "cn",
+      "sid": "q-cn-incident",
+      "type": "query",
+      "tier": "C",
+      "score": 2,
+      "major": false
+    },
+    {
+      "title": "化工厂老板、经理、总工3人被警方控制，正在接受调查；昨晚山西新绛爆炸已造成5人失联、1人轻伤",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9yNkUzVGgtdHNhMlBPeGN4S1VRbTcxNjRodXRtLTVrR2FqMWtRb0NfaV9ZbjcyTXFteGhPbHRlM1hfV0FkZ3ZEYUc3eWNINFdUN2xacExoYU81TjBtdmhNMw?oc=5",
+      "source": "ThePaper.cn",
+      "date": "2026-12-24T04:40:00.000Z",
+      "region": "cn",
+      "sid": "q-cn-incident",
+      "type": "query",
+      "tier": "C",
+      "score": 2,
+      "major": false
+    },
+    {
+      "title": "5 missing after explosion at chemical plant in northern China",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOY1N0akk0UUlRYWhHUGJKelFpR3JFdHNJajhVQjZldHZvVmtreTZPWFlxQXRxeFZidmZOclNiS25wOUpRSmx4Yy1NWWk4NmdFNF8wazZGejV6NVdZU2hsd2Z0Sld0eVhwQXpnY2FYSGxVQlNySFE3ZlpKWVplRWUyV2JJSzlxZmZXNFpGa2ZpZjRkVUJqNmVuS3IzWHVBemdjOTdSWU4yZFNycUXSAbABQVVfeXFMT3pSUUtibWllMFd5bXY1RGtFeVZtQXNlTXhtYnR4clFkQUkzelBkQXkwYmFjS1JMQ3R6V09WRUtMWEpPMVJvdnNpcU5VYzhsVXE2MGNXRlZ6QV9IN2VKZHQwOW1fT3h0UnhYOGxBWkNvNmVUUUpKNloyZW1OV3RGdFU5ckpneTE1TzdpVmZTYnRyUTVqLU9DX3BuSG1iX1FWMmRzMy1XdVV6QjlSNGswMUo?oc=5",
+      "source": "Firstpost",
+      "date": "2026-12-24T04:32:30.000Z",
+      "region": "asia",
+      "sid": "q-asia-incident",
+      "type": "query",
+      "tier": "C",
+      "score": 2,
+      "major": false
+    },
+    {
+      "title": "安全宣传进企业活动在山东济南举行",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE10YUV0NV9leXJSeVctR095NjlET1JsTXdkRndlMHBlNXk0NlNlQS0yOWpZYVl5elNqZGFnTHVTMFpZMXctZjRBdGk0X3VrV1paLTRPb2NtUjE4OUp2Qm5sNmtrdXNZZFFRSUEzZGhBcTNTdHM?oc=5",
+      "source": "中华人民共和国应急管理部",
+      "date": "2026-12-24T04:29:00.000Z",
+      "region": "cn",
+      "sid": "mem",
+      "type": "site",
+      "tier": "A",
+      "score": 2,
+      "major": false
+    },
+    {
+      "title": "国内主要浓硝酸厂家装置动态一览表（20261224）-卓创资讯",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE11a2EtNzFOdHlTWFBhQndpRXdNMGxPLU5aSEhoOFMycW1Nd2JvRXVPT0FiUjF2dVlyWUNRTVR2YlhXMDdiaVNBLTJyZEpVSGNBb0FRZWRINnU0XzVIRG44?oc=5",
+      "source": "卓创资讯",
+      "date": "2026-12-24T04:27:47.000Z",
+      "region": "cn",
+      "sid": "sci99",
       "type": "site",
       "tier": "B",
       "score": 1,
       "major": false
     },
     {
-      "title": "黑龙江消防救援机动总队扎实开展冬季实战化练兵",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAyMnpQNC0teDAtM1YtNTZPcEhMcGpSQU8zOGZrTjNsNW9ad3BmWTV1RkhieW5vYTlqbllfakJjQjlfVndFVHdreVdPbmE3RHd6eHJZa0JVMFNEdURZUHl0QlFlRDMtVjZwb2pReQ?oc=5",
-      "source": "中华人民共和国应急管理部",
-      "date": "2026-12-23T01:05:00.000Z",
-      "region": "cn",
-      "sid": "mem",
+      "title": "Oil falls on Trump comments ruling out immediate Iran action",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRGNNWTJFb0VDQUZrQTJmYjJoQ0RGMUJSbU5ZQzliQXowcnpnMlRlWVk5dXhNaVEzaUluWkw2OExTSFdsVm91Tm0zZmx5dy1Valpxb1JzLWNQWVVQNk42M3JQTW41cjdveUg1ajJNb3hTRmxqc1YxRG1sU2ZJYnFxQnJEdTVJdU53UlhDbnNmZ1hNbTJDRXY1ZnM3U3daOWkyYUFoUTNOazhycDhhX2V5ZmRna1oySTUtc09XMVlDWDE1cF9oNlVKbnBpaw?oc=5",
+      "source": "Reuters",
+      "date": "2026-12-24T04:03:40.000Z",
+      "region": "intl",
+      "sid": "reuters",
       "type": "site",
-      "tier": "A",
-      "score": 2,
-      "major": false
-    },
-    {
-      "title": "河北消防救援机动总队张家口支队掀起冬季大练兵热潮",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9UOFQxWDVEN1Y5OXRHQTJfU05ZbHM4dnQyeFlUaXprZFpuc2N3QS1FVUlId3BYOUtXZVk4TG9CbFZhNFNwLTJvMTdKTUZWQnVDdHJTZFd4LVk0SHNUWmFtbDIxNkNJNHg0R0tqTw?oc=5",
-      "source": "中华人民共和国应急管理部",
-      "date": "2026-12-23T00:59:00.000Z",
-      "region": "cn",
-      "sid": "mem",
-      "type": "site",
-      "tier": "A",
-      "score": 2,
+      "tier": "B",
+      "score": 1,
       "major": false
     }
   ]
