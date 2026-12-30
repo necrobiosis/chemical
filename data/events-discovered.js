@@ -1,7 +1,7 @@
 // 自动发现并核验的免费线上直播，失败时保留上次已核实记录。
 window.DISCOVERED_EVENTS = {
-  "updated": "2026-12-29T07:16:46.820Z",
-  "attemptedAt": "2026-12-29T07:16:44.485Z",
+  "updated": "2026-12-30T06:39:37.937Z",
+  "attemptedAt": "2026-12-30T06:39:36.359Z",
   "source": "https://www.icheme.org/training-events/whats-on-events-directory/",
   "scanned": 1,
   "error": null,
