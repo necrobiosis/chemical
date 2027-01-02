@@ -12,16 +12,16 @@
     "replays": "success",
     "discovery": "success"
   },
-  "startedAt": "2027-01-01T07:03:34Z",
-  "finishedAt": "2027-01-01T07:03:47.845Z",
+  "startedAt": "2027-01-02T06:34:24Z",
+  "finishedAt": "2027-01-02T06:34:51.035Z",
   "trigger": "schedule",
-  "runId": "53104306813",
-  "runUrl": "https://github.com/necrobiosis/chemical/actions/runs/53104306813",
-  "codeSha": "088e77bfd518eb5121e7881f9c06106d1c190c3f",
+  "runId": "53260823712",
+  "runUrl": "https://github.com/necrobiosis/chemical/actions/runs/53260823712",
+  "codeSha": "5d918931c8b4c8def75b8d86d9ce6024c13127ea",
   "news": {
-    "updated": "2027-01-01T07:03:41.540Z",
+    "updated": "2027-01-02T06:34:46.804Z",
     "count": 240,
-    "major": 21,
+    "major": 20,
     "sourcesOk": 37,
     "sourcesError": 0,
     "sourcesUnconfigured": 28
@@ -183,7 +183,7 @@
       "access": "免费公开回放；无需付费会员",
       "url": "https://www.icheme.org/knowledge-networks/knowledge-resources/safety-centre/webinars/the-danger-zone/",
       "sourceUrl": "https://www.icheme.org/knowledge-networks/knowledge-resources/safety-centre/webinars/",
-      "checkedAt": "2027-01-01"
+      "checkedAt": "2027-01-02"
     },
     {
       "id": "icheme-what-could-have-gone-right-case-study-on-longford",
@@ -198,7 +198,7 @@
       "access": "免费公开回放；无需付费会员",
       "url": "https://www.icheme.org/knowledge-networks/knowledge-resources/safety-centre/webinars/what-could-have-gone-right-case-study-on-longford/",
       "sourceUrl": "https://www.icheme.org/knowledge-networks/knowledge-resources/safety-centre/webinars/",
-      "checkedAt": "2027-01-01"
+      "checkedAt": "2027-01-02"
     },
     {
       "id": "icheme-risk-based-process-safety-rbps-leadership-and-culture-2",
@@ -213,7 +213,7 @@
       "access": "免费公开回放；无需付费会员",
       "url": "https://www.icheme.org/knowledge-networks/knowledge-resources/safety-centre/webinars/risk-based-process-safety-rbps-leadership-and-culture-2/",
       "sourceUrl": "https://www.icheme.org/knowledge-networks/knowledge-resources/safety-centre/webinars/",
-      "checkedAt": "2027-01-01"
+      "checkedAt": "2027-01-02"
     },
     {
       "id": "icheme-sharing-singapore-s-safety-case-insights",
@@ -228,7 +228,7 @@
       "access": "免费公开回放；无需付费会员",
       "url": "https://www.icheme.org/knowledge-networks/knowledge-resources/safety-centre/webinars/sharing-singapore-s-safety-case-insights/",
       "sourceUrl": "https://www.icheme.org/knowledge-networks/knowledge-resources/safety-centre/webinars/",
-      "checkedAt": "2027-01-01"
+      "checkedAt": "2027-01-02"
     },
     {
       "id": "icheme-the-risk-existed-before-the-label-a-process-safety-lens-across-mining-and-refining",
@@ -243,7 +243,7 @@
       "access": "免费公开回放；无需付费会员",
       "url": "https://www.icheme.org/knowledge-networks/knowledge-resources/safety-centre/webinars/the-risk-existed-before-the-label-a-process-safety-lens-across-mining-and-refining/",
       "sourceUrl": "https://www.icheme.org/knowledge-networks/knowledge-resources/safety-centre/webinars/",
-      "checkedAt": "2027-01-01"
+      "checkedAt": "2027-01-02"
     },
     {
       "id": "icheme-how-cybersecurity-threats-influence-control-systems-and-process-safety",
@@ -258,15 +258,39 @@
       "access": "免费公开回放；无需付费会员",
       "url": "https://www.icheme.org/knowledge-networks/knowledge-resources/safety-centre/webinars/how-cybersecurity-threats-influence-control-systems-and-process-safety/",
       "sourceUrl": "https://www.icheme.org/knowledge-networks/knowledge-resources/safety-centre/webinars/",
-      "checkedAt": "2027-01-01"
+      "checkedAt": "2027-01-02"
     }
   ],
   "latestNews": [
     {
-      "title": "- Chemical & Engineering News",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPR2lqQ0pEbU50RnZwUGtaYlVVT0IyMzNLNjE5OGdQMHliME9veU5hV2dHUlZnYjFwSkIzeTViN3VDeldDWVl0V0laVnpmN1RJYXVWX0tBbGFjVldMTnZyYjJXVGNibk5ZYmduODRKR2FmbWF3ck1ERWstSzd3NVhtN1gwTWFQeU50R2EwNXJJTU9ZYm9kdklBQVpPR3V4VVM1Z3N2cG5JNWYyQlRPZ09OSm1hamRScTNCWVE?oc=5",
+      "title": "葵涌有工人维修煤气喉时发生爆炸 两名男工人烧伤",
+      "url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxPRXVZOGdpY2M5X21ubEF0eUc5Q1doLUNLTk1BeHh6MUJ4NUtCMEJaMXJzQTdMcjZKd0ZVOUxqbk9Ca2h5cldLYkRTd2xyREVpNzVrYjh3djNBdk95MkdqSTR2amVvcFMxa290RkZnN2l0bWdVZ1RCc2V2Yzc3dG5WZ3NUaWdUemZqak11YkdSU1JlNTc3bWtFdldVVnVaQ3o0NE5ZUlI5OHg5VmZ1d1dSb1NEUnVVMk1BbHlaN0E4anQzeGVtUlpJQTl2V3k3VUFCaVJZQzJKS0M4RGNmdjRUakphSGlwS19KQ2FhcnZ5LWlzb2sxZ0JjUHpmVUxyYlpwWmloNTBCLVFQMkQ2LW1lTHFkeUFJT3dEcWFna0NSU0R0TTFiZTFSczNZcjg1VmYwTlgwY05lVktJdk9tZmJFZHRNQjRiZUhWUXlicTRTQQ?oc=5",
+      "source": "TVB",
+      "date": "2027-01-02T04:36:00.000Z",
+      "region": "cn",
+      "sid": "q-cn-incident",
+      "type": "query",
+      "tier": "C",
+      "score": 2,
+      "major": false
+    },
+    {
+      "title": "US Intel report suggest Iran was weeks away from having material to arm Chemical Weapon",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQb2JGTE9BTUpwOHZKZmE4SUY2bjRjeV9WYW9BM2M5Mm5kWVVWX1VSUmM0Zmlid214YkxkVVpPdHdMemtaZkpDNm44clpHREcyM2lPa3dsbEVkSDhsQ01nd0szdEZCVEU1Y2R0Vk52VGtlS1U4MlhIdlVaZzBNajAteXJHMFRqbnFxb055aUVKaWtaWXdXRU5JMGUyd3RGdVdQRnB4TlRodF96TmpoLWZKUWpKMzVCTktMZFQzazFTZXFCS2NNSEpFT2E1UdIBzwFBVV95cUxQXy1vYXUwQ3VtMFZaaTVrOTBuUUYtYzVHRm1aTHNlS184dGRrYjZadS1jTGhxZXl6Q04xZ0FDS3FlTy1adUhOMENTNDFSY3NEMm9HV0JRQW5CU28wZmlhNWdZTEZ1eHlSTkVGUEU0VzNVX2poVWt6Z3dRV1IyUXlTVGtiV2ZScUg4M21lSWxVSnV5aFNmTEhhQzZMVGQxQ0lWNU9OWmY0ZnRUcjJrZl80MVFiVTFwTmlmaThwNXF1U2JiVVVGXzlLTEMzd3lSaEk?oc=5",
+      "source": "The Tribune",
+      "date": "2027-01-02T04:17:07.000Z",
+      "region": "asia",
+      "sid": "q-asia-incident",
+      "type": "query",
+      "tier": "C",
+      "score": 0,
+      "major": false
+    },
+    {
+      "title": "emcure pharmaceuticals - C&EN - American Chemical Society",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUUVEYmU5OTMyVF9XTEZaalZpQVZHakY4bXh6RjVaZnhrdDRJS003cEdqZGxmMXhuWnd0OXpJb1hPak5mZFFLTlRLR1V4SkhjNmFUbEVWVXBFSXVESVQ4OVQ2MnBiTGQ4ZEpKVDhtZTN6N3dISl9JRVJ3bTRDZWUwZ2hrWEQyUFZvVFV4QUM0ZW9ZTmktQ2RGMnVUaFItVUdveXJiUkltWDNZdUY1cm5WT0lJci1BVWY1VDY5UXhYVGRPQQ?oc=5",
       "source": "Chemical & Engineering News",
-      "date": "2027-01-01T05:11:58.000Z",
+      "date": "2027-01-02T03:46:39.000Z",
       "region": "intl",
       "sid": "cen",
       "type": "site",
@@ -275,10 +299,10 @@
       "major": false
     },
     {
-      "title": "Carcinogenic Benzene Leak Shuts Down Israeli Chemical Plant in Haifa Bay",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOeVRpZGx2WUZ6cWpmd1puckpXUkQ3TVAwakt0STBqZE5jX2JTNk03cUxxbkpNdjd4bjFadzhqM0EyOFNaNHZHcW1qdGJHQWMweTZRWlQyODJvbmljVHAybGt1Y2w0S0cyYjlEVVpBakFxbEJZNU1kQlRZRjdISGVVcEpCYUt1YnEwWVd2OTQyRDZtaWhUMEZPZjlCaGhIRVlsMG5FbnhtbEg4UzR6clhZUHNCajk2dUpIQTRfQXVFVEt0NzjSAcgBQVVfeXFMUDdWdXJta3FTMUhodTFGM2FaaGRDMHBKZlN6bS1sM1pFVTRTaER2M0lwRVJJa09nMEd0c1NPMmhRTk1XS1NzX2E4R2pTQUdNRzl5UEhfX0tPQ2dEeUg2S0RFRFY5b09Xd1p5RGZwRnVkS2NBbHBmN0VCZ2ZyREJkYXFwZExMUFNaY2N5SHFGR282eVN5WUNsTkRTUlp2a29oTDA1Z1dxM2xodms4Nm9iQ0x2d3pRaTE0TmU5TzZ1RGVEZFZEX2xKd2w?oc=5",
-      "source": "Tasnim",
-      "date": "2027-01-01T04:49:17.000Z",
+      "title": "Iran's leadership under fire as US, Israel launch sweeping strikes, target Khamenei",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYk4xU0hqRUloNnhvcW5VSjhfYzFmcGlsZ2pKUVFuYXJUbXNqTjBwTS1jbExwbXVWa0VXTzdFS09VdWNGNkc5bU54eVY4U0JKT2VfMG1XeWhWNlBMNXVMUE8taWt2bHFtdG81b0dIclM0bE5hbDNITjRocWZWQlVrWGZlNXIzVlA4eDJnbjR0WElLTm9ueGtMaG9TSEdFalF0VDVSYVNuRXg?oc=5",
+      "source": "Geo News",
+      "date": "2027-01-02T02:35:34.000Z",
       "region": "intl",
       "sid": "q-intl-incident",
       "type": "query",
@@ -287,10 +311,10 @@
       "major": false
     },
     {
-      "title": "emcure pharmaceuticals - C&EN - American Chemical Society",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUUVEYmU5OTMyVF9XTEZaalZpQVZHakY4bXh6RjVaZnhrdDRJS003cEdqZGxmMXhuWnd0OXpJb1hPak5mZFFLTlRLR1V4SkhjNmFUbEVWVXBFSXVESVQ4OVQ2MnBiTGQ4ZEpKVDhtZTN6N3dISl9JRVJ3bTRDZWUwZ2hrWEQyUFZvVFV4QUM0ZW9ZTmktQ2RGMnVUaFItVUdveXJiUkltWDNZdUY1cm5WT0lJci1BVWY1VDY5UXhYVGRPQQ?oc=5",
+      "title": "PQ CORP - C&EN - American Chemical Society",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMldVVDMzalFZRTJtSnZUN1hHSlFkelZPbENIcDA5TTVfbVA5T1FCMzYwSnpLYzk2NHVQZkdQMDNXMEtkY1lrUlk3TG9JTndGaVJ1ejhQR1lGRzEwMzMxS2tTTXN3WUhuVS1BdjZMRmlicjRsa05JNUpyU1BzdW1rUV9NcWcwRFphdTRlbUsyR01GSjdUd3huVnQzVFc4UkJpVm5pWkV2a2tPWHkzRkE?oc=5",
       "source": "Chemical & Engineering News",
-      "date": "2027-01-01T04:48:18.000Z",
+      "date": "2027-01-02T02:30:32.000Z",
       "region": "intl",
       "sid": "cen",
       "type": "site",
@@ -299,10 +323,10 @@
       "major": false
     },
     {
-      "title": "ideaya biosciences - C&EN - American Chemical Society",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOTWRob19WS3E0a2N6bGlZcHJwYlRuRklzbHRPVDR3YWk1N0Fudm1iNGQxNURXS0QyelRwUkk3ei01ZGkyakFNdEVUSFloaEpXS290a2JRVndDQm9ZVndtWDZ6cHBMMEVXV19zZlhTUTdxY2dxU2dBQ25IR1FOLU80X2RON09WcUZDelNJeTh2WU10UVlGM3NrRHdWSUJiU21zUEd1TEVIZnB3VGJYUHdIZGR0Qzl0dGxWZGhMUw?oc=5",
+      "title": "- Chemical & Engineering News",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdTdWb1djbHBxSlBEaFZLdnNXcVFibndXc2dYREJjcUVYNWtwaXZKY2hfaDU5bGR5S2M0bEYwdFo3Qk5MN2FNbXEwQUd6N2RtbUJreUc4eE1WLW9CMXR5b2thX0Zua1c5YmdNcVVpZlRfeUE0clpMX1RvNDYyOTNNYzRFY2l5NWg5NWN3U1A2Qi1iMUMtdEZLV25PeW92T1pPbVdjYWVtQTlhZmtMZnI5MVYyY09GOV96Z09BakJYRXc?oc=5",
       "source": "Chemical & Engineering News",
-      "date": "2027-01-01T04:37:53.000Z",
+      "date": "2027-01-02T01:12:12.000Z",
       "region": "intl",
       "sid": "cen",
       "type": "site",
@@ -311,46 +335,22 @@
       "major": false
     },
     {
-      "title": "corden pharma group - C&EN - American Chemical Society",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZkJjY3c3dkRuYnZFaFJhNDBfXzJDQ1JoWldNbmd3cFJBb1BpYzVUdUdkMkRXbUoyWDR5SXdQUnFrUlNmQkY0bGtCWkRkYmFxR05aZVhHRXVOU2d3MEtnQTBHalV1ckJHUWZINEZKY295TEZ2SGgweGlGT1ZjMGNidW43cGN4V0xUeEVrNlBOWnpLQS1JWTdLZUNZSG4xX2pJUnFVZmJvYkFkT0I2cV9QVEpjRE5yekd0dW1BSXBn?oc=5",
-      "source": "Chemical & Engineering News",
-      "date": "2027-01-01T02:59:01.000Z",
-      "region": "intl",
-      "sid": "cen",
+      "title": "山西焦化甲醇装置动态",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB4NzNvMDF5NnVSRm5EU1JKdGpva1VsNExGLTBtNGNYSXNNUU02ejF0WEx0eTBIYm5nbHBpbXFMWDVFbVMwWFo0MV95Q0RqNnhSb3hqNUZJNzM2RXRVRmpvNnJzWnZxOUxmRW1BZ2M1a0NRemtDTnc?oc=5",
+      "source": "卓创资讯",
+      "date": "2027-01-02T00:56:40.000Z",
+      "region": "cn",
+      "sid": "sci99",
       "type": "site",
       "tier": "B",
       "score": 1,
       "major": false
     },
     {
-      "title": "macquarie univ - C&EN - American Chemical Society",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQeHVUX3Q4SWhjbjJwamozckZqajc3TExWQm13aWdHbU9lTmN1VjMtY1o2a3VCV1MxS2lDMnVYX2hHY1ZYc1ZMYzNjODBwU042M0hvcjdkUTZoVUhwOTRWakt0bTFTako4b0xraUp4RXJQMVJEMmFzcktBRGFGUFd2bFVQdDU1dVNuVDZuVVNBVkQwNzFSelhUNmcyY2RYTVVGSG96ejVSb3dBcmRTX3pDei1oTkVxcW4xTG5jMURlUQ?oc=5",
-      "source": "Chemical & Engineering News",
-      "date": "2027-01-01T02:46:15.000Z",
-      "region": "intl",
-      "sid": "cen",
-      "type": "site",
-      "tier": "B",
-      "score": 1,
-      "major": false
-    },
-    {
-      "title": "svante - C&EN - American Chemical Society",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRmo4R2Yxd3BDbkVjREZsN3gtbjhzR1BvRmlHRENrQ0JaRUxzeVlWWTFKSEU1Mm5nV2FKWTMxc3A4QzhQcWoyNVdaSUtLbEhWd2l2alMxZndoY015MmhfaHctNVRaOFZzdFlMd0xranJEX1FSWDNLTDVPa09rajNxLUt1M2FmZHpuUnUyMnc1cDRCSkk3UG1vTjFsaXN3bjYtYndKR1dHYXUwTWhw?oc=5",
-      "source": "Chemical & Engineering News",
-      "date": "2027-01-01T02:37:59.000Z",
-      "region": "intl",
-      "sid": "cen",
-      "type": "site",
-      "tier": "B",
-      "score": 1,
-      "major": false
-    },
-    {
-      "title": "江西省应急管理厅部署中央安全生产考核巡查反馈问题整改和安全生产风险隐患大排查大整治专项行动工作",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE91RldCLTRkOVdfLU9KaWZCSE9xLVVmdVNZdU5vMTVHazFCcWkwT0Y3eVJ5d2p3YlNCUDhfcTYxVzZYRERaZkU2NDVZaXl0YkZ3MS1BTVNPb0VyZE1hTFUyT1BSZDRMMnk2VV9fSQ?oc=5",
+      "title": "陕西省应急管理厅开展入井安全检查并召开1月煤矿安全研判会议",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5NNFV5S2M1dlBGV1M3ZmFFSk1hZ0lVdEVBRUpsR09zcGZlWFluZDJiX2FzREw5QmdZMFJJcnZYb2o2YTdNUVotUUQxSk85RW9XYVVkU1BydG1GWXhaOGNvZjE1dHoyNkh3T09pRQ?oc=5",
       "source": "中华人民共和国应急管理部",
-      "date": "2027-01-01T02:36:00.000Z",
+      "date": "2027-01-02T00:46:00.000Z",
       "region": "cn",
       "sid": "mem",
       "type": "site",
@@ -359,10 +359,10 @@
       "major": false
     },
     {
-      "title": "四川省省长施小琳在成都调研检查节前安全生产和消防安全工作",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ZRENtZWtkZVJwZTVtLVhIQzNBd21KU2JfZjBjR1Z6NnpleDZoN1NqQWJpZDduem41YzltQVhfcDZ0cWFmTG1tX1FmNUhWSDdhUDFXV0F4VlpXdXJxcThGQUI2U1JYWXVaZlJHaA?oc=5",
+      "title": "山东省淄博市“六个持续”发力 织密安全生产防护网",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5jWEZKdXBLVmFjMEdSc3JXVkpXZEs0c3RuUFU0WUhZdjNOZEVBY3d3cVVKY2IzdVpOY1dhb3BJdzdmVnh5TC1IalRORHR3ZjllRl9lYUtkUmQ1NTZQb0dpRmd1VUJHTllFX0NiMQ?oc=5",
       "source": "中华人民共和国应急管理部",
-      "date": "2027-01-01T02:35:00.000Z",
+      "date": "2027-01-02T00:43:00.000Z",
       "region": "cn",
       "sid": "mem",
       "type": "site",
@@ -371,10 +371,10 @@
       "major": false
     },
     {
-      "title": "新疆维吾尔自治区应急管理厅公布曝光2026年第4批安全生产典型违法案例",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5JTTlBVm5SUy1HMlJ6UTJTVmJNWVA4UnlmVElKR1k0ZDRhRExDYmh4cTJzc3E5R0gzTGFZSGxPWHlqRnZfbDd5cl9IVDdMa2tmRlVRbDd4aGNJTDUtQzJDSDdNUnVTV0ROSlV4Uw?oc=5",
+      "title": "云南省迪庆州消防救援支队筑牢旅游景区消防安全防线",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1yY3FaaDUxZjBOaEJ6UGZPUlc4MFY1cFdfa0lWSlEtUHkwTms5MXh0dVFOWWE0ODlDdVRmOE51aTk2YUNWQmhFaDBHdmJaSUdZeFFLenpJRnl0QmszV2NvZDZYTTBiXzNtY3NCbg?oc=5",
       "source": "中华人民共和国应急管理部",
-      "date": "2027-01-01T02:34:00.000Z",
+      "date": "2027-01-02T00:41:00.000Z",
       "region": "cn",
       "sid": "mem",
       "type": "site",
@@ -383,26 +383,26 @@
       "major": false
     },
     {
-      "title": "新疆维吾尔自治区应急管理厅公布4起安全生产举报奖励典型案例",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0yWDVWUmI4aUFOcUtCTXZGandiT1VaMWJNVC16ZG15blFESGJCaVlPcEkxMGFCUXdyaDU0WWZkU1RFcl9neW9BNjhRQUpfY3FybUxJakZjRElvdkczRjRzeGlWS1RRai04WjdycA?oc=5",
-      "source": "中华人民共和国应急管理部",
-      "date": "2027-01-01T02:33:00.000Z",
-      "region": "cn",
-      "sid": "mem",
-      "type": "site",
-      "tier": "A",
+      "title": "Explosions Reported at a Petrochemical Plant in Iran as Trump Threatens the Country's Energy Infrastructure",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPOGdpXzRfSVN4X2kxNTFZdlM4TnBGNUIxRVJmYm92bVNkNlFJWGRJTVZubl96VmtyNnRORHhYOE5DTXRFemlYMEtCVFBGMFNfaXRCZjNDc0JSbXFycDNfXzRxZFItN1lxV2FfemZ0WEZNdWp0QlMzbElUeGFmU2xBSktXTFFlT05NWm9WX3NydW0?oc=5",
+      "source": "International Business Times",
+      "date": "2027-01-01T23:47:40.000Z",
+      "region": "asia",
+      "sid": "q-asia-incident",
+      "type": "query",
+      "tier": "C",
       "score": 2,
       "major": false
     },
     {
-      "title": "aleksia therapeutics - C&EN - American Chemical Society",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOOGpiV3pXNlhoNk4ycjBhTGw3NnpYV0ZuZGNRQURVVnVpb2FJWWJNLXBGWDgtVmx4eXp5eHA4S2pqcmQzS2pzZEp5blBYX3NzX0NCT0xyWGxsWnk2UEZzOFJaOHIxbnVjS3UxMWxkVnl0YXNxdm9iX1RVLTNoTzl2VmlmZnUxSHd0RmNSbGEwRURHZHY0d3M1b0Zaa3NTdG1ucjJnNjEyb1RGTFN4YVJwakdjdmp4eC1OUWNkYlU0QQ?oc=5",
-      "source": "Chemical & Engineering News",
-      "date": "2027-01-01T02:32:59.000Z",
-      "region": "intl",
-      "sid": "cen",
-      "type": "site",
-      "tier": "B",
+      "title": "National Green Tribunal Appoints Team To Look Into Vizag Gas Leak, Fines LG Polymers",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNN1NZQ2JkWG53QmJYM0czejJlN0ZrcXZERWZ5UXJDWEFWNmxldEpsUmNUTjBSRDNVdTdXOC01Yk95LXZrN0Q1T2NEVXFWNWRWdm55aXFZRDBDM3NhUjNqVDh1dW13bWMtOXJ2S2hJRXBtNGhxUmhCM0drVHU5X19WcGFncl9xbENfd05meC1QVDViWTJhU2hxanoyaDZmS25zRDlNb0R6MlRCVkNuSVVIdkdvc3dYOFkzdXpoYzJmYUlmNkNmS1VYYWpYS1VkejZ4YkNnLV9zZ0dPQVE?oc=5",
+      "source": "NDTV Profit",
+      "date": "2027-01-01T23:08:35.000Z",
+      "region": "asia",
+      "sid": "q-asia-incident",
+      "type": "query",
+      "tier": "C",
       "score": 1,
       "major": false
     }
